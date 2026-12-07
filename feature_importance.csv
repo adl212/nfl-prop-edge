@@ -1,0 +1,1306 @@
+stat_type,week,feature,importance
+Pass+Rush Yds,13,position,0.40637256556693
+Pass+Rush Yds,13,attempts_last,0.22224657939170653
+Pass+Rush Yds,13,attempts_mean_5,0.05133487818778694
+Pass+Rush Yds,13,opponent_team,0.04024519618996351
+Pass+Rush Yds,13,team,0.03275089742314699
+Pass+Rush Yds,13,target_last,0.03058452628251878
+Pass+Rush Yds,13,carries_mean_5,0.026440818697495795
+Pass+Rush Yds,13,target_mean_all,0.022667092055435295
+Pass+Rush Yds,13,carries_last,0.017241472922693
+Pass+Rush Yds,13,passing_yards_last,0.013193826607661422
+Pass+Rush Yds,13,target_mean_5,0.01110876945459277
+Pass+Rush Yds,13,week,0.010994706649988308
+Pass+Rush Yds,13,rushing_yards_mean_5,0.009480455258276892
+Pass+Rush Yds,13,target_mean_3,0.009372629521151535
+Pass+Rush Yds,13,passing_yards_mean_5,0.008869232889873103
+Pass+Rush Yds,13,completions_last,0.008206411523916319
+Pass+Rush Yds,13,target_std_5,0.006984256894099895
+Pass+Rush Yds,13,fantasy_points_last,0.00687924561388388
+Pass+Rush Yds,13,fantasy_points_mean_5,0.006402970959479651
+Pass+Rush Yds,13,completions_mean_5,0.006202867916103015
+Pass+Rush Yds,13,fantasy_points_ppr_last,0.006042141192424247
+Pass+Rush Yds,13,receiving_yards_last,0.00583929819794659
+Pass+Rush Yds,13,fantasy_points_ppr_mean_5,0.005265884267636806
+Pass+Rush Yds,13,passing_interceptions_mean_5,0.004652686563989897
+Pass+Rush Yds,13,passing_tds_mean_5,0.00445254161109608
+Pass+Rush Yds,13,passing_interceptions_last,0.004054632165884315
+Pass+Rush Yds,13,sacks_suffered_mean_5,0.003382740183425701
+Pass+Rush Yds,13,receptions_mean_5,0.0029741985265358192
+Pass+Rush Yds,13,passing_tds_last,0.002858035123797995
+Pass+Rush Yds,13,rushing_tds_mean_5,0.0028097311456180135
+Pass+Rush Yds,13,sacks_suffered_last,0.002564951159942743
+Pass+Rush Yds,13,rushing_yards_last,0.0025205880733616625
+Pass+Rush Yds,13,targets_mean_5,0.002233693912363363
+Pass+Rush Yds,13,history_games,0.0014840073886378965
+Pass+Rush Yds,13,receiving_yards_mean_5,0.0012854704806352414
+Pass+Rush Yds,13,season,0.0
+Pass+Rush Yds,13,rushing_tds_last,0.0
+Pass+Rush Yds,13,receptions_last,0.0
+Pass+Rush Yds,13,targets_last,0.0
+Pass+Rush Yds,13,receiving_tds_last,0.0
+Pass+Rush Yds,13,receiving_tds_mean_5,0.0
+Pass+Rush Yds,13,fg_made_last,0.0
+Pass+Rush Yds,13,fg_made_mean_5,0.0
+Pass+Rush Yds,13,pat_made_last,0.0
+Pass+Rush Yds,13,pat_made_mean_5,0.0
+Pass Yards,13,position,0.3887878914016244
+Pass Yards,13,attempts_last,0.19946710065812778
+Pass Yards,13,passing_yards_last,0.07544197441130597
+Pass Yards,13,team,0.045273127076518295
+Pass Yards,13,target_mean_all,0.04154627189791739
+Pass Yards,13,attempts_mean_5,0.036272877402279344
+Pass Yards,13,opponent_team,0.0356492239675589
+Pass Yards,13,target_last,0.033773498085594385
+Pass Yards,13,target_mean_5,0.016251777011548202
+Pass Yards,13,passing_yards_mean_5,0.01379382385594659
+Pass Yards,13,completions_last,0.011539312536897488
+Pass Yards,13,target_std_5,0.008105306276059343
+Pass Yards,13,fantasy_points_ppr_last,0.007740185902823052
+Pass Yards,13,fantasy_points_last,0.007708353761622348
+Pass Yards,13,completions_mean_5,0.007393596055588322
+Pass Yards,13,targets_mean_5,0.006388855419948906
+Pass Yards,13,receiving_yards_last,0.006331143686019077
+Pass Yards,13,week,0.006066644339054825
+Pass Yards,13,rushing_tds_mean_5,0.005484318578051566
+Pass Yards,13,carries_last,0.005251422732586888
+Pass Yards,13,fantasy_points_mean_5,0.005009921000530391
+Pass Yards,13,carries_mean_5,0.00472928509233751
+Pass Yards,13,passing_tds_mean_5,0.004688517842001812
+Pass Yards,13,passing_interceptions_last,0.004337322604453079
+Pass Yards,13,sacks_suffered_last,0.0042835410519438955
+Pass Yards,13,sacks_suffered_mean_5,0.004030788011417535
+Pass Yards,13,rushing_yards_mean_5,0.004023495755369275
+Pass Yards,13,passing_interceptions_mean_5,0.0039850004665443976
+Pass Yards,13,rushing_yards_last,0.0038073674422025383
+Pass Yards,13,target_mean_3,0.0026002208335852844
+Pass Yards,13,history_games,0.00023060335120065505
+Pass Yards,13,receiving_tds_last,7.231491340584334e-06
+Pass Yards,13,season,0.0
+Pass Yards,13,passing_tds_last,0.0
+Pass Yards,13,rushing_tds_last,0.0
+Pass Yards,13,receptions_last,0.0
+Pass Yards,13,receptions_mean_5,0.0
+Pass Yards,13,targets_last,0.0
+Pass Yards,13,receiving_yards_mean_5,0.0
+Pass Yards,13,receiving_tds_mean_5,0.0
+Pass Yards,13,fantasy_points_ppr_mean_5,0.0
+Pass Yards,13,fg_made_last,0.0
+Pass Yards,13,fg_made_mean_5,0.0
+Pass Yards,13,pat_made_last,0.0
+Pass Yards,13,pat_made_mean_5,0.0
+Receiving Yards,13,target_mean_all,0.23436400047821385
+Receiving Yards,13,target_mean_5,0.20185399049892266
+Receiving Yards,13,targets_mean_5,0.13544418404225456
+Receiving Yards,13,team,0.0839245730990089
+Receiving Yards,13,opponent_team,0.06958228317216
+Receiving Yards,13,position,0.05032758321223004
+Receiving Yards,13,receptions_mean_5,0.03695004904657763
+Receiving Yards,13,target_mean_3,0.024107571767588445
+Receiving Yards,13,fantasy_points_ppr_mean_5,0.017164609054420882
+Receiving Yards,13,targets_last,0.017059302556066996
+Receiving Yards,13,rushing_yards_mean_5,0.014584211483265901
+Receiving Yards,13,week,0.014250501865702165
+Receiving Yards,13,history_games,0.0117520085209802
+Receiving Yards,13,receiving_tds_mean_5,0.00959823395716074
+Receiving Yards,13,target_std_5,0.008933387034793752
+Receiving Yards,13,fantasy_points_last,0.008925427952660842
+Receiving Yards,13,receiving_yards_last,0.008197535153276855
+Receiving Yards,13,receptions_last,0.008043308146348498
+Receiving Yards,13,receiving_yards_mean_5,0.007907005372363036
+Receiving Yards,13,fantasy_points_ppr_last,0.007450476668050001
+Receiving Yards,13,carries_mean_5,0.0068414839503117214
+Receiving Yards,13,carries_last,0.0062634670191098986
+Receiving Yards,13,target_last,0.005341673339719991
+Receiving Yards,13,rushing_tds_mean_5,0.0050056465917623074
+Receiving Yards,13,rushing_yards_last,0.00337139235973693
+Receiving Yards,13,receiving_tds_last,0.0027560936573131924
+Receiving Yards,13,season,0.0
+Receiving Yards,13,passing_yards_last,0.0
+Receiving Yards,13,passing_yards_mean_5,0.0
+Receiving Yards,13,attempts_last,0.0
+Receiving Yards,13,attempts_mean_5,0.0
+Receiving Yards,13,completions_last,0.0
+Receiving Yards,13,completions_mean_5,0.0
+Receiving Yards,13,passing_tds_last,0.0
+Receiving Yards,13,passing_tds_mean_5,0.0
+Receiving Yards,13,passing_interceptions_last,0.0
+Receiving Yards,13,passing_interceptions_mean_5,0.0
+Receiving Yards,13,rushing_tds_last,0.0
+Receiving Yards,13,fantasy_points_mean_5,0.0
+Receiving Yards,13,fg_made_last,0.0
+Receiving Yards,13,fg_made_mean_5,0.0
+Receiving Yards,13,pat_made_last,0.0
+Receiving Yards,13,pat_made_mean_5,0.0
+Receiving Yards,13,sacks_suffered_last,0.0
+Receiving Yards,13,sacks_suffered_mean_5,0.0
+Passer Rating,13,opponent_team,0.1993605238174904
+Passer Rating,13,team,0.15809959596152487
+Passer Rating,13,passing_tds_last,0.051243321788818214
+Passer Rating,13,target_mean_5,0.043939432239305694
+Passer Rating,13,fantasy_points_last,0.04262437873936983
+Passer Rating,13,fantasy_points_mean_5,0.03133100891313668
+Passer Rating,13,target_mean_all,0.02956677110279969
+Passer Rating,13,passing_tds_mean_5,0.02509979431053891
+Passer Rating,13,position,0.02226167455927862
+Passer Rating,13,target_last,0.021323706104183243
+Passer Rating,13,attempts_mean_5,0.021034172828445042
+Passer Rating,13,completions_mean_5,0.019982091285478787
+Passer Rating,13,fantasy_points_ppr_last,0.019598444142039293
+Passer Rating,13,rushing_yards_mean_5,0.019470422683393867
+Passer Rating,13,passing_yards_mean_5,0.01858533285933085
+Passer Rating,13,passing_yards_last,0.01792767944949782
+Passer Rating,13,receiving_yards_mean_5,0.01781201664092459
+Passer Rating,13,week,0.01751621183921908
+Passer Rating,13,carries_last,0.017485016259504053
+Passer Rating,13,rushing_yards_last,0.017155523658973246
+Passer Rating,13,receptions_last,0.01697393252797266
+Passer Rating,13,sacks_suffered_last,0.01691617749213412
+Passer Rating,13,carries_mean_5,0.016838289125680597
+Passer Rating,13,sacks_suffered_mean_5,0.016677088370315334
+Passer Rating,13,target_std_5,0.016510817495056097
+Passer Rating,13,rushing_tds_mean_5,0.01618437031922281
+Passer Rating,13,completions_last,0.014997501259376426
+Passer Rating,13,target_mean_3,0.013967389615069043
+Passer Rating,13,attempts_last,0.013569784740760515
+Passer Rating,13,passing_interceptions_mean_5,0.013485357558771428
+Passer Rating,13,history_games,0.012944367197916865
+Passer Rating,13,fantasy_points_ppr_mean_5,0.012568348517381771
+Passer Rating,13,passing_interceptions_last,0.006949456597089585
+Passer Rating,13,season,0.0
+Passer Rating,13,rushing_tds_last,0.0
+Passer Rating,13,receptions_mean_5,0.0
+Passer Rating,13,targets_last,0.0
+Passer Rating,13,targets_mean_5,0.0
+Passer Rating,13,receiving_yards_last,0.0
+Passer Rating,13,receiving_tds_last,0.0
+Passer Rating,13,receiving_tds_mean_5,0.0
+Passer Rating,13,fg_made_last,0.0
+Passer Rating,13,fg_made_mean_5,0.0
+Passer Rating,13,pat_made_last,0.0
+Passer Rating,13,pat_made_mean_5,0.0
+Rush+Rec Yds,13,target_mean_all,0.2786875944718261
+Rush+Rec Yds,13,target_mean_5,0.18576849873773701
+Rush+Rec Yds,13,receptions_mean_5,0.09812118792988969
+Rush+Rec Yds,13,position,0.0577505268981005
+Rush+Rec Yds,13,opponent_team,0.038304467897006
+Rush+Rec Yds,13,fantasy_points_ppr_mean_5,0.02946029397667889
+Rush+Rec Yds,13,target_mean_3,0.025493612343778844
+Rush+Rec Yds,13,team,0.024539814284214586
+Rush+Rec Yds,13,targets_mean_5,0.02101702601672494
+Rush+Rec Yds,13,carries_last,0.02094691791641825
+Rush+Rec Yds,13,target_last,0.019651843104493447
+Rush+Rec Yds,13,fantasy_points_mean_5,0.01903375970608039
+Rush+Rec Yds,13,targets_last,0.017473488930148436
+Rush+Rec Yds,13,attempts_mean_5,0.017365695793432574
+Rush+Rec Yds,13,week,0.016206463691339778
+Rush+Rec Yds,13,rushing_yards_last,0.015339429388480787
+Rush+Rec Yds,13,rushing_yards_mean_5,0.014282611103948574
+Rush+Rec Yds,13,rushing_tds_mean_5,0.011899520564094107
+Rush+Rec Yds,13,passing_yards_last,0.010282184860426405
+Rush+Rec Yds,13,fantasy_points_last,0.009727921272337958
+Rush+Rec Yds,13,receiving_yards_mean_5,0.009174583418882538
+Rush+Rec Yds,13,history_games,0.009162495783266814
+Rush+Rec Yds,13,sacks_suffered_last,0.009098887383165236
+Rush+Rec Yds,13,target_std_5,0.008362580035269835
+Rush+Rec Yds,13,carries_mean_5,0.007996670848712065
+Rush+Rec Yds,13,fantasy_points_ppr_last,0.006627388720195606
+Rush+Rec Yds,13,receiving_tds_mean_5,0.00624424587517022
+Rush+Rec Yds,13,receptions_last,0.006097766530284112
+Rush+Rec Yds,13,receiving_yards_last,0.0058825225178962826
+Rush+Rec Yds,13,season,0.0
+Rush+Rec Yds,13,passing_yards_mean_5,0.0
+Rush+Rec Yds,13,attempts_last,0.0
+Rush+Rec Yds,13,completions_last,0.0
+Rush+Rec Yds,13,completions_mean_5,0.0
+Rush+Rec Yds,13,passing_tds_last,0.0
+Rush+Rec Yds,13,passing_tds_mean_5,0.0
+Rush+Rec Yds,13,passing_interceptions_last,0.0
+Rush+Rec Yds,13,passing_interceptions_mean_5,0.0
+Rush+Rec Yds,13,rushing_tds_last,0.0
+Rush+Rec Yds,13,receiving_tds_last,0.0
+Rush+Rec Yds,13,fg_made_last,0.0
+Rush+Rec Yds,13,fg_made_mean_5,0.0
+Rush+Rec Yds,13,pat_made_last,0.0
+Rush+Rec Yds,13,pat_made_mean_5,0.0
+Rush+Rec Yds,13,sacks_suffered_mean_5,0.0
+Rush Yards,13,carries_mean_5,0.2697034859002379
+Rush Yards,13,target_mean_all,0.17587836626648515
+Rush Yards,13,carries_last,0.10354382862607173
+Rush Yards,13,team,0.06696368730277606
+Rush Yards,13,opponent_team,0.051414941851687324
+Rush Yards,13,target_mean_3,0.04610994972272513
+Rush Yards,13,position,0.04525757161130382
+Rush Yards,13,week,0.01871790049314457
+Rush Yards,13,target_mean_5,0.017521067128992453
+Rush Yards,13,targets_mean_5,0.017170558279340806
+Rush Yards,13,receptions_mean_5,0.016107220697132028
+Rush Yards,13,receptions_last,0.014741555308825786
+Rush Yards,13,fantasy_points_ppr_mean_5,0.013279184175370596
+Rush Yards,13,target_last,0.013108453184428537
+Rush Yards,13,fantasy_points_ppr_last,0.012067459894115843
+Rush Yards,13,history_games,0.011677095093660057
+Rush Yards,13,fantasy_points_mean_5,0.01046241665710794
+Rush Yards,13,rushing_tds_mean_5,0.009251715899394107
+Rush Yards,13,target_std_5,0.008647978571285941
+Rush Yards,13,targets_last,0.007992927230386413
+Rush Yards,13,fantasy_points_last,0.007984752080575483
+Rush Yards,13,receiving_yards_mean_5,0.00794561231685321
+Rush Yards,13,receiving_yards_last,0.007873286734810948
+Rush Yards,13,attempts_last,0.006725856309468419
+Rush Yards,13,sacks_suffered_last,0.006475462311354753
+Rush Yards,13,passing_interceptions_mean_5,0.006448288646099753
+Rush Yards,13,rushing_tds_last,0.0062643938758227
+Rush Yards,13,attempts_mean_5,0.00573256210326275
+Rush Yards,13,receiving_tds_mean_5,0.00399569154875515
+Rush Yards,13,rushing_yards_last,0.0031800231475537124
+Rush Yards,13,completions_mean_5,0.002814219419620289
+Rush Yards,13,rushing_yards_mean_5,0.00277083212633545
+Rush Yards,13,passing_interceptions_last,0.0017613588674515854
+Rush Yards,13,passing_tds_mean_5,0.0004102966175635915
+Rush Yards,13,season,0.0
+Rush Yards,13,passing_yards_last,0.0
+Rush Yards,13,passing_yards_mean_5,0.0
+Rush Yards,13,completions_last,0.0
+Rush Yards,13,passing_tds_last,0.0
+Rush Yards,13,receiving_tds_last,0.0
+Rush Yards,13,fg_made_last,0.0
+Rush Yards,13,fg_made_mean_5,0.0
+Rush Yards,13,pat_made_last,0.0
+Rush Yards,13,pat_made_mean_5,0.0
+Rush Yards,13,sacks_suffered_mean_5,0.0
+Completion Percentage,13,opponent_team,0.22838822435757808
+Completion Percentage,13,team,0.15367525405767302
+Completion Percentage,13,position,0.08166671543522665
+Completion Percentage,13,attempts_mean_5,0.031050191481001074
+Completion Percentage,13,receptions_last,0.029773836273466903
+Completion Percentage,13,week,0.022163975476198576
+Completion Percentage,13,receiving_tds_mean_5,0.021694521854119703
+Completion Percentage,13,fantasy_points_mean_5,0.021548805264787814
+Completion Percentage,13,receiving_yards_last,0.02126558448839889
+Completion Percentage,13,history_games,0.020978180211100615
+Completion Percentage,13,target_std_5,0.020490584425683776
+Completion Percentage,13,targets_mean_5,0.020166752398036357
+Completion Percentage,13,attempts_last,0.019328729738140527
+Completion Percentage,13,receiving_tds_last,0.019258314302531845
+Completion Percentage,13,passing_yards_mean_5,0.019075966934534196
+Completion Percentage,13,fantasy_points_ppr_mean_5,0.018847018048615334
+Completion Percentage,13,targets_last,0.018616847267506564
+Completion Percentage,13,completions_mean_5,0.018309516412858228
+Completion Percentage,13,fantasy_points_ppr_last,0.016353282702911136
+Completion Percentage,13,fantasy_points_last,0.01602505483281222
+Completion Percentage,13,passing_interceptions_mean_5,0.01553924625537513
+Completion Percentage,13,receptions_mean_5,0.015357699824773306
+Completion Percentage,13,carries_last,0.015140144738971316
+Completion Percentage,13,target_mean_5,0.014133725922926029
+Completion Percentage,13,target_mean_3,0.013668048813800723
+Completion Percentage,13,completions_last,0.012315210604223227
+Completion Percentage,13,rushing_yards_last,0.011866054225870622
+Completion Percentage,13,target_last,0.011552937995521288
+Completion Percentage,13,rushing_tds_mean_5,0.01022281381169583
+Completion Percentage,13,carries_mean_5,0.009782035611032566
+Completion Percentage,13,sacks_suffered_mean_5,0.009749091938355258
+Completion Percentage,13,target_mean_all,0.009543147650825057
+Completion Percentage,13,passing_tds_last,0.00929632761643123
+Completion Percentage,13,rushing_yards_mean_5,0.009135244204970158
+Completion Percentage,13,sacks_suffered_last,0.006859942182235696
+Completion Percentage,13,passing_yards_last,0.0041002807199570545
+Completion Percentage,13,passing_tds_mean_5,0.001996485005038741
+Completion Percentage,13,passing_interceptions_last,0.0010642069148152705
+Completion Percentage,13,season,0.0
+Completion Percentage,13,rushing_tds_last,0.0
+Completion Percentage,13,receiving_yards_mean_5,0.0
+Completion Percentage,13,fg_made_last,0.0
+Completion Percentage,13,fg_made_mean_5,0.0
+Completion Percentage,13,pat_made_last,0.0
+Completion Percentage,13,pat_made_mean_5,0.0
+Pass Attempts,13,position,0.5727058760191712
+Pass Attempts,13,target_last,0.12668453756529324
+Pass Attempts,13,opponent_team,0.045436523276699226
+Pass Attempts,13,passing_yards_last,0.029659889179542268
+Pass Attempts,13,team,0.029526771240252436
+Pass Attempts,13,target_mean_all,0.026253144567974798
+Pass Attempts,13,passing_yards_mean_5,0.023713994030949103
+Pass Attempts,13,attempts_mean_5,0.012811774062997487
+Pass Attempts,13,target_mean_5,0.0096317245526915
+Pass Attempts,13,target_std_5,0.008248974959554987
+Pass Attempts,13,receiving_yards_last,0.008019742004157563
+Pass Attempts,13,week,0.007434642759914998
+Pass Attempts,13,carries_last,0.007412191831207457
+Pass Attempts,13,rushing_yards_last,0.0071212433854983635
+Pass Attempts,13,passing_interceptions_mean_5,0.0067741948592070144
+Pass Attempts,13,receptions_mean_5,0.0065997613923548405
+Pass Attempts,13,fantasy_points_ppr_last,0.00633703760992788
+Pass Attempts,13,fantasy_points_last,0.006203520405344088
+Pass Attempts,13,sacks_suffered_last,0.006150798231899834
+Pass Attempts,13,fantasy_points_ppr_mean_5,0.005663598690011738
+Pass Attempts,13,target_mean_3,0.005185948930255726
+Pass Attempts,13,completions_last,0.005171775131321826
+Pass Attempts,13,carries_mean_5,0.005166397674521488
+Pass Attempts,13,fantasy_points_mean_5,0.00473002692719384
+Pass Attempts,13,rushing_yards_mean_5,0.004702876078891061
+Pass Attempts,13,targets_mean_5,0.004612102391553528
+Pass Attempts,13,passing_interceptions_last,0.003696568252383837
+Pass Attempts,13,completions_mean_5,0.0035844672770782167
+Pass Attempts,13,sacks_suffered_mean_5,0.003418289053918144
+Pass Attempts,13,passing_tds_mean_5,0.0031143928955026604
+Pass Attempts,13,passing_tds_last,0.0016403368984907222
+Pass Attempts,13,history_games,0.0013002015799979368
+Pass Attempts,13,rushing_tds_mean_5,0.0012850227675431387
+Pass Attempts,13,receiving_tds_last,1.1026566493278816e-06
+Pass Attempts,13,targets_last,5.508600485572025e-07
+Pass Attempts,13,season,0.0
+Pass Attempts,13,attempts_last,0.0
+Pass Attempts,13,rushing_tds_last,0.0
+Pass Attempts,13,receptions_last,0.0
+Pass Attempts,13,receiving_yards_mean_5,0.0
+Pass Attempts,13,receiving_tds_mean_5,0.0
+Pass Attempts,13,fg_made_last,0.0
+Pass Attempts,13,fg_made_mean_5,0.0
+Pass Attempts,13,pat_made_last,0.0
+Pass Attempts,13,pat_made_mean_5,0.0
+Fantasy Score,13,target_mean_all,0.2740878690614759
+Fantasy Score,13,target_mean_5,0.12317991535533913
+Fantasy Score,13,target_mean_3,0.09454724233443046
+Fantasy Score,13,position,0.07551174679717365
+Fantasy Score,13,fantasy_points_ppr_last,0.060942807643809896
+Fantasy Score,13,team,0.0491473699327584
+Fantasy Score,13,fantasy_points_mean_5,0.03558419195552276
+Fantasy Score,13,opponent_team,0.029729425351462526
+Fantasy Score,13,target_last,0.020488861788651825
+Fantasy Score,13,fantasy_points_last,0.019853001247980038
+Fantasy Score,13,week,0.015877695211287866
+Fantasy Score,13,completions_last,0.01495076188291935
+Fantasy Score,13,targets_mean_5,0.01266633545092348
+Fantasy Score,13,target_std_5,0.012491502906071613
+Fantasy Score,13,attempts_last,0.011572029472145839
+Fantasy Score,13,targets_last,0.011396761068292825
+Fantasy Score,13,carries_mean_5,0.010825124537704853
+Fantasy Score,13,receptions_mean_5,0.010557954145872414
+Fantasy Score,13,rushing_yards_mean_5,0.009335256957608912
+Fantasy Score,13,completions_mean_5,0.009259319702530544
+Fantasy Score,13,rushing_yards_last,0.009226118049985762
+Fantasy Score,13,attempts_mean_5,0.00916048122343882
+Fantasy Score,13,sacks_suffered_mean_5,0.009009407650762828
+Fantasy Score,13,carries_last,0.00886346659722216
+Fantasy Score,13,history_games,0.008850999912202118
+Fantasy Score,13,rushing_tds_mean_5,0.008507699481502342
+Fantasy Score,13,receiving_tds_mean_5,0.007829942460006442
+Fantasy Score,13,receiving_tds_last,0.007449651290552111
+Fantasy Score,13,receiving_yards_mean_5,0.006109002088409324
+Fantasy Score,13,passing_yards_last,0.005487005216735616
+Fantasy Score,13,receptions_last,0.005351939217802673
+Fantasy Score,13,passing_interceptions_mean_5,0.005222273493267511
+Fantasy Score,13,passing_yards_mean_5,0.004122557926865569
+Fantasy Score,13,receiving_yards_last,0.002804282587284428
+Fantasy Score,13,season,0.0
+Fantasy Score,13,passing_tds_last,0.0
+Fantasy Score,13,passing_tds_mean_5,0.0
+Fantasy Score,13,passing_interceptions_last,0.0
+Fantasy Score,13,rushing_tds_last,0.0
+Fantasy Score,13,fantasy_points_ppr_mean_5,0.0
+Fantasy Score,13,fg_made_last,0.0
+Fantasy Score,13,fg_made_mean_5,0.0
+Fantasy Score,13,pat_made_last,0.0
+Fantasy Score,13,pat_made_mean_5,0.0
+Fantasy Score,13,sacks_suffered_last,0.0
+Pass Completions,13,position,0.4859061878887642
+Pass Completions,13,attempts_last,0.1487457320316454
+Pass Completions,13,target_mean_3,0.052387834127921584
+Pass Completions,13,passing_yards_last,0.043144152007074686
+Pass Completions,13,target_last,0.03930722589522738
+Pass Completions,13,opponent_team,0.0364457445897929
+Pass Completions,13,attempts_mean_5,0.02561184044890794
+Pass Completions,13,team,0.025464665956904067
+Pass Completions,13,target_mean_all,0.01507220246321052
+Pass Completions,13,passing_yards_mean_5,0.011396467801571396
+Pass Completions,13,carries_last,0.010561715918875727
+Pass Completions,13,completions_mean_5,0.01008260074078376
+Pass Completions,13,target_std_5,0.00946122976326321
+Pass Completions,13,week,0.007303653359166177
+Pass Completions,13,rushing_yards_last,0.0072207637865374825
+Pass Completions,13,receiving_yards_last,0.006592575527701434
+Pass Completions,13,carries_mean_5,0.006564590215372277
+Pass Completions,13,sacks_suffered_last,0.006275272991981239
+Pass Completions,13,rushing_yards_mean_5,0.005743594432904829
+Pass Completions,13,receptions_mean_5,0.00571201514672369
+Pass Completions,13,passing_interceptions_mean_5,0.004549454012575475
+Pass Completions,13,rushing_tds_mean_5,0.004441627346435332
+Pass Completions,13,passing_interceptions_last,0.004193611951341983
+Pass Completions,13,sacks_suffered_mean_5,0.0041742278687381396
+Pass Completions,13,passing_tds_mean_5,0.0037221000908264816
+Pass Completions,13,fantasy_points_last,0.0035841665595106368
+Pass Completions,13,targets_mean_5,0.0032032323395554474
+Pass Completions,13,target_mean_5,0.0031149625163584965
+Pass Completions,13,history_games,0.0029697015717817204
+Pass Completions,13,fantasy_points_ppr_last,0.002816695282934405
+Pass Completions,13,fantasy_points_ppr_mean_5,0.002461295599928354
+Pass Completions,13,passing_tds_last,0.0017638043679815286
+Pass Completions,13,receiving_tds_last,5.055397702121738e-06
+Pass Completions,13,season,0.0
+Pass Completions,13,completions_last,0.0
+Pass Completions,13,rushing_tds_last,0.0
+Pass Completions,13,receptions_last,0.0
+Pass Completions,13,targets_last,0.0
+Pass Completions,13,receiving_yards_mean_5,0.0
+Pass Completions,13,receiving_tds_mean_5,0.0
+Pass Completions,13,fantasy_points_mean_5,0.0
+Pass Completions,13,fg_made_last,0.0
+Pass Completions,13,fg_made_mean_5,0.0
+Pass Completions,13,pat_made_last,0.0
+Pass Completions,13,pat_made_mean_5,0.0
+Rush Attempts,13,target_mean_5,0.3608296999295443
+Rush Attempts,13,target_mean_all,0.14105250675147854
+Rush Attempts,13,target_mean_3,0.07305221639634217
+Rush Attempts,13,position,0.05271019874546561
+Rush Attempts,13,rushing_yards_mean_5,0.048341109138265385
+Rush Attempts,13,carries_mean_5,0.045744708325034765
+Rush Attempts,13,team,0.03777354220860308
+Rush Attempts,13,opponent_team,0.03541361445391771
+Rush Attempts,13,target_last,0.02783194887887246
+Rush Attempts,13,carries_last,0.019868635674798463
+Rush Attempts,13,rushing_yards_last,0.015408096705271539
+Rush Attempts,13,week,0.01413489486050456
+Rush Attempts,13,targets_mean_5,0.011749634199149183
+Rush Attempts,13,attempts_mean_5,0.010438473506911291
+Rush Attempts,13,fantasy_points_mean_5,0.010123468530821265
+Rush Attempts,13,fantasy_points_ppr_last,0.009553710495740452
+Rush Attempts,13,attempts_last,0.008751099453150245
+Rush Attempts,13,history_games,0.006796515900314907
+Rush Attempts,13,rushing_tds_mean_5,0.005911054397176769
+Rush Attempts,13,fantasy_points_last,0.005595217284323033
+Rush Attempts,13,receptions_mean_5,0.005561581170807079
+Rush Attempts,13,target_std_5,0.00551605672400769
+Rush Attempts,13,passing_tds_mean_5,0.005311610453485735
+Rush Attempts,13,passing_yards_last,0.005294921152080396
+Rush Attempts,13,fantasy_points_ppr_mean_5,0.0052569162041396405
+Rush Attempts,13,rushing_tds_last,0.004735571578634966
+Rush Attempts,13,receptions_last,0.004138792614629835
+Rush Attempts,13,receiving_yards_mean_5,0.004069576251622276
+Rush Attempts,13,sacks_suffered_last,0.004051799631054508
+Rush Attempts,13,targets_last,0.003991549110939204
+Rush Attempts,13,completions_mean_5,0.00381747071001821
+Rush Attempts,13,receiving_tds_mean_5,0.002956963763734463
+Rush Attempts,13,receiving_yards_last,0.002924023115387283
+Rush Attempts,13,sacks_suffered_mean_5,0.0011218852015843672
+Rush Attempts,13,passing_yards_mean_5,0.0001709364821886691
+Rush Attempts,13,season,0.0
+Rush Attempts,13,completions_last,0.0
+Rush Attempts,13,passing_tds_last,0.0
+Rush Attempts,13,passing_interceptions_last,0.0
+Rush Attempts,13,passing_interceptions_mean_5,0.0
+Rush Attempts,13,receiving_tds_last,0.0
+Rush Attempts,13,fg_made_last,0.0
+Rush Attempts,13,fg_made_mean_5,0.0
+Rush Attempts,13,pat_made_last,0.0
+Rush Attempts,13,pat_made_mean_5,0.0
+Rec Targets,13,target_mean_all,0.28149109395371713
+Rec Targets,13,target_mean_5,0.17671372676664654
+Rec Targets,13,receptions_mean_5,0.13273916901061417
+Rec Targets,13,position,0.06509918989836072
+Rec Targets,13,opponent_team,0.05872882464215789
+Rec Targets,13,receiving_yards_mean_5,0.0462316773264884
+Rec Targets,13,target_mean_3,0.0416534935859258
+Rec Targets,13,target_last,0.03099540217629871
+Rec Targets,13,team,0.023704625374897013
+Rec Targets,13,week,0.014017903284167885
+Rec Targets,13,fantasy_points_ppr_mean_5,0.01350681307951256
+Rec Targets,13,history_games,0.011831188897221677
+Rec Targets,13,rushing_yards_mean_5,0.0110883698336783
+Rec Targets,13,targets_mean_5,0.010711548387129895
+Rec Targets,13,target_std_5,0.008982981317330488
+Rec Targets,13,rushing_yards_last,0.008488814172975923
+Rec Targets,13,receiving_tds_mean_5,0.008332525226780772
+Rec Targets,13,fantasy_points_ppr_last,0.007445995192436662
+Rec Targets,13,fantasy_points_last,0.006345600460844427
+Rec Targets,13,fantasy_points_mean_5,0.006332130744200878
+Rec Targets,13,receiving_yards_last,0.006271951946890648
+Rec Targets,13,carries_mean_5,0.006041474319718744
+Rec Targets,13,targets_last,0.005439503341754347
+Rec Targets,13,rushing_tds_mean_5,0.005205532324059734
+Rec Targets,13,receptions_last,0.0046585121648133965
+Rec Targets,13,receiving_tds_last,0.004422366043528863
+Rec Targets,13,carries_last,0.0035195865278484137
+Rec Targets,13,season,0.0
+Rec Targets,13,passing_yards_last,0.0
+Rec Targets,13,passing_yards_mean_5,0.0
+Rec Targets,13,attempts_last,0.0
+Rec Targets,13,attempts_mean_5,0.0
+Rec Targets,13,completions_last,0.0
+Rec Targets,13,completions_mean_5,0.0
+Rec Targets,13,passing_tds_last,0.0
+Rec Targets,13,passing_tds_mean_5,0.0
+Rec Targets,13,passing_interceptions_last,0.0
+Rec Targets,13,passing_interceptions_mean_5,0.0
+Rec Targets,13,rushing_tds_last,0.0
+Rec Targets,13,fg_made_last,0.0
+Rec Targets,13,fg_made_mean_5,0.0
+Rec Targets,13,pat_made_last,0.0
+Rec Targets,13,pat_made_mean_5,0.0
+Rec Targets,13,sacks_suffered_last,0.0
+Rec Targets,13,sacks_suffered_mean_5,0.0
+Kicking Points,13,position,0.603661009746694
+Kicking Points,13,target_mean_3,0.12100989241643753
+Kicking Points,13,opponent_team,0.07880330293135909
+Kicking Points,13,target_mean_5,0.06738275217205546
+Kicking Points,13,team,0.06371166942703983
+Kicking Points,13,pat_made_mean_5,0.025796510002273787
+Kicking Points,13,target_mean_all,0.00880899829647469
+Kicking Points,13,target_std_5,0.007822262039261414
+Kicking Points,13,pat_made_last,0.006789897495639783
+Kicking Points,13,target_last,0.006741953010013224
+Kicking Points,13,fg_made_last,0.003887438173586813
+Kicking Points,13,fg_made_mean_5,0.0037360854511510463
+Kicking Points,13,week,0.0010229621438398837
+Kicking Points,13,history_games,0.0008252666941733815
+Kicking Points,13,season,0.0
+Kicking Points,13,passing_yards_last,0.0
+Kicking Points,13,passing_yards_mean_5,0.0
+Kicking Points,13,attempts_last,0.0
+Kicking Points,13,attempts_mean_5,0.0
+Kicking Points,13,completions_last,0.0
+Kicking Points,13,completions_mean_5,0.0
+Kicking Points,13,passing_tds_last,0.0
+Kicking Points,13,passing_tds_mean_5,0.0
+Kicking Points,13,passing_interceptions_last,0.0
+Kicking Points,13,passing_interceptions_mean_5,0.0
+Kicking Points,13,carries_last,0.0
+Kicking Points,13,carries_mean_5,0.0
+Kicking Points,13,rushing_yards_last,0.0
+Kicking Points,13,rushing_yards_mean_5,0.0
+Kicking Points,13,rushing_tds_last,0.0
+Kicking Points,13,rushing_tds_mean_5,0.0
+Kicking Points,13,receptions_last,0.0
+Kicking Points,13,receptions_mean_5,0.0
+Kicking Points,13,targets_last,0.0
+Kicking Points,13,targets_mean_5,0.0
+Kicking Points,13,receiving_yards_last,0.0
+Kicking Points,13,receiving_yards_mean_5,0.0
+Kicking Points,13,receiving_tds_last,0.0
+Kicking Points,13,receiving_tds_mean_5,0.0
+Kicking Points,13,fantasy_points_last,0.0
+Kicking Points,13,fantasy_points_mean_5,0.0
+Kicking Points,13,fantasy_points_ppr_last,0.0
+Kicking Points,13,fantasy_points_ppr_mean_5,0.0
+Kicking Points,13,sacks_suffered_last,0.0
+Kicking Points,13,sacks_suffered_mean_5,0.0
+Receptions,13,target_mean_all,0.3380682525087414
+Receptions,13,target_mean_5,0.1711514918885444
+Receptions,13,targets_mean_5,0.10382581676250761
+Receptions,13,position,0.07515706434177902
+Receptions,13,opponent_team,0.06768241894271554
+Receptions,13,team,0.05275119580283903
+Receptions,13,receiving_yards_mean_5,0.034830071615931844
+Receptions,13,targets_last,0.029828370117499177
+Receptions,13,week,0.014527276401865272
+Receptions,13,history_games,0.011646026940670316
+Receptions,13,target_mean_3,0.009833758861764949
+Receptions,13,fantasy_points_ppr_mean_5,0.009701838879504335
+Receptions,13,fantasy_points_mean_5,0.008594496319723253
+Receptions,13,receiving_yards_last,0.008189143750262062
+Receptions,13,rushing_yards_mean_5,0.00728573243240191
+Receptions,13,carries_mean_5,0.006650212332330478
+Receptions,13,rushing_yards_last,0.005815299790981595
+Receptions,13,target_std_5,0.0057897186877345075
+Receptions,13,rushing_tds_mean_5,0.005442015452269724
+Receptions,13,rushing_tds_last,0.0054266500265148475
+Receptions,13,fantasy_points_ppr_last,0.005074886690217965
+Receptions,13,carries_last,0.005010174205697268
+Receptions,13,target_last,0.004745440637150716
+Receptions,13,receiving_tds_last,0.004711745385836267
+Receptions,13,receptions_last,0.004271013733817494
+Receptions,13,fantasy_points_last,0.003989887490699044
+Receptions,13,season,0.0
+Receptions,13,passing_yards_last,0.0
+Receptions,13,passing_yards_mean_5,0.0
+Receptions,13,attempts_last,0.0
+Receptions,13,attempts_mean_5,0.0
+Receptions,13,completions_last,0.0
+Receptions,13,completions_mean_5,0.0
+Receptions,13,passing_tds_last,0.0
+Receptions,13,passing_tds_mean_5,0.0
+Receptions,13,passing_interceptions_last,0.0
+Receptions,13,passing_interceptions_mean_5,0.0
+Receptions,13,receptions_mean_5,0.0
+Receptions,13,receiving_tds_mean_5,0.0
+Receptions,13,fg_made_last,0.0
+Receptions,13,fg_made_mean_5,0.0
+Receptions,13,pat_made_last,0.0
+Receptions,13,pat_made_mean_5,0.0
+Receptions,13,sacks_suffered_last,0.0
+Receptions,13,sacks_suffered_mean_5,0.0
+Rush Yards Per Carry,13,team,0.15242091195487156
+Rush Yards Per Carry,13,opponent_team,0.1292024730470424
+Rush Yards Per Carry,13,position,0.0789070048421856
+Rush Yards Per Carry,13,targets_mean_5,0.038131593770511535
+Rush Yards Per Carry,13,history_games,0.03665134956025207
+Rush Yards Per Carry,13,receiving_yards_mean_5,0.02957772497424706
+Rush Yards Per Carry,13,targets_last,0.02920862504665073
+Rush Yards Per Carry,13,receptions_mean_5,0.027479795921564527
+Rush Yards Per Carry,13,fantasy_points_mean_5,0.024831993490808623
+Rush Yards Per Carry,13,target_std_5,0.024069676104428797
+Rush Yards Per Carry,13,fantasy_points_last,0.023152978951300855
+Rush Yards Per Carry,13,carries_last,0.022944725894892073
+Rush Yards Per Carry,13,rushing_yards_mean_5,0.022781355139339477
+Rush Yards Per Carry,13,target_last,0.02204260021585103
+Rush Yards Per Carry,13,passing_yards_last,0.020950231397689492
+Rush Yards Per Carry,13,completions_mean_5,0.020155377323421386
+Rush Yards Per Carry,13,target_mean_3,0.01950097601708409
+Rush Yards Per Carry,13,target_mean_all,0.019496716147310765
+Rush Yards Per Carry,13,completions_last,0.019350768575780778
+Rush Yards Per Carry,13,target_mean_5,0.019184004080513708
+Rush Yards Per Carry,13,receiving_yards_last,0.019105124777863566
+Rush Yards Per Carry,13,sacks_suffered_mean_5,0.01838126356609682
+Rush Yards Per Carry,13,week,0.017896457975864137
+Rush Yards Per Carry,13,fantasy_points_ppr_last,0.01585390909288015
+Rush Yards Per Carry,13,fantasy_points_ppr_mean_5,0.01574826357744351
+Rush Yards Per Carry,13,attempts_mean_5,0.014607533037028069
+Rush Yards Per Carry,13,passing_interceptions_mean_5,0.01458477803086897
+Rush Yards Per Carry,13,receptions_last,0.01356765356307832
+Rush Yards Per Carry,13,rushing_yards_last,0.012272811476836216
+Rush Yards Per Carry,13,attempts_last,0.012084193495729373
+Rush Yards Per Carry,13,carries_mean_5,0.011583758448886287
+Rush Yards Per Carry,13,receiving_tds_mean_5,0.011042289326351725
+Rush Yards Per Carry,13,passing_interceptions_last,0.01061417800206817
+Rush Yards Per Carry,13,passing_tds_mean_5,0.010420259863794731
+Rush Yards Per Carry,13,passing_tds_last,0.008628037468981626
+Rush Yards Per Carry,13,rushing_tds_mean_5,0.008297614439464987
+Rush Yards Per Carry,13,receiving_tds_last,0.005270991401016751
+Rush Yards Per Carry,13,season,0.0
+Rush Yards Per Carry,13,passing_yards_mean_5,0.0
+Rush Yards Per Carry,13,rushing_tds_last,0.0
+Rush Yards Per Carry,13,fg_made_last,0.0
+Rush Yards Per Carry,13,fg_made_mean_5,0.0
+Rush Yards Per Carry,13,pat_made_last,0.0
+Rush Yards Per Carry,13,pat_made_mean_5,0.0
+Rush Yards Per Carry,13,sacks_suffered_last,0.0
+Pass TDs,13,position,0.2548612054407781
+Pass TDs,13,completions_last,0.1220716764733969
+Pass TDs,13,opponent_team,0.08156620599942052
+Pass TDs,13,completions_mean_5,0.07411939682174139
+Pass TDs,13,passing_yards_mean_5,0.05998196478266981
+Pass TDs,13,team,0.05502992217982808
+Pass TDs,13,attempts_last,0.032378059017734814
+Pass TDs,13,attempts_mean_5,0.03138002766551669
+Pass TDs,13,target_mean_all,0.02577306527387094
+Pass TDs,13,fantasy_points_last,0.023352917382706336
+Pass TDs,13,fantasy_points_ppr_last,0.023344840953305055
+Pass TDs,13,receiving_yards_mean_5,0.01702604636312328
+Pass TDs,13,passing_interceptions_mean_5,0.01582772291451468
+Pass TDs,13,rushing_yards_mean_5,0.014560202198319005
+Pass TDs,13,carries_mean_5,0.014123166039813175
+Pass TDs,13,target_std_5,0.014045951016147265
+Pass TDs,13,target_mean_3,0.014015406429538201
+Pass TDs,13,sacks_suffered_mean_5,0.01390652550687864
+Pass TDs,13,sacks_suffered_last,0.013408549186767251
+Pass TDs,13,target_last,0.013012282605460506
+Pass TDs,13,week,0.01217247737140442
+Pass TDs,13,passing_yards_last,0.011650421706024339
+Pass TDs,13,rushing_yards_last,0.011420196901958913
+Pass TDs,13,rushing_tds_last,0.011047693016244151
+Pass TDs,13,carries_last,0.009976994288511232
+Pass TDs,13,target_mean_5,0.007610887786951494
+Pass TDs,13,fantasy_points_ppr_mean_5,0.007237235114836077
+Pass TDs,13,history_games,0.0068641160905581755
+Pass TDs,13,passing_tds_last,0.004065539705095292
+Pass TDs,13,fantasy_points_mean_5,0.003961378725263877
+Pass TDs,13,receptions_mean_5,0.00020792504162137887
+Pass TDs,13,season,0.0
+Pass TDs,13,passing_tds_mean_5,0.0
+Pass TDs,13,passing_interceptions_last,0.0
+Pass TDs,13,rushing_tds_mean_5,0.0
+Pass TDs,13,receptions_last,0.0
+Pass TDs,13,targets_last,0.0
+Pass TDs,13,targets_mean_5,0.0
+Pass TDs,13,receiving_yards_last,0.0
+Pass TDs,13,receiving_tds_last,0.0
+Pass TDs,13,receiving_tds_mean_5,0.0
+Pass TDs,13,fg_made_last,0.0
+Pass TDs,13,fg_made_mean_5,0.0
+Pass TDs,13,pat_made_last,0.0
+Pass TDs,13,pat_made_mean_5,0.0
+Sacks Taken,13,position,0.334099480124795
+Sacks Taken,13,completions_last,0.0952935615618649
+Sacks Taken,13,opponent_team,0.08215580384187936
+Sacks Taken,13,attempts_last,0.07621211007693077
+Sacks Taken,13,team,0.06351229787394004
+Sacks Taken,13,completions_mean_5,0.05461594974072486
+Sacks Taken,13,fantasy_points_last,0.025282126564187102
+Sacks Taken,13,rushing_yards_last,0.02341887787045655
+Sacks Taken,13,passing_yards_last,0.020542802812511158
+Sacks Taken,13,target_mean_all,0.018270029220546647
+Sacks Taken,13,fantasy_points_ppr_mean_5,0.015140418349009033
+Sacks Taken,13,sacks_suffered_mean_5,0.01284046317568927
+Sacks Taken,13,passing_yards_mean_5,0.012683431941059989
+Sacks Taken,13,carries_last,0.01244220448692747
+Sacks Taken,13,passing_interceptions_last,0.012075269902438355
+Sacks Taken,13,carries_mean_5,0.012032726154823429
+Sacks Taken,13,passing_interceptions_mean_5,0.012003171563487599
+Sacks Taken,13,passing_tds_last,0.011558910194980627
+Sacks Taken,13,target_std_5,0.011313565363640834
+Sacks Taken,13,target_mean_3,0.010708289493751466
+Sacks Taken,13,fantasy_points_mean_5,0.009942188180967166
+Sacks Taken,13,passing_tds_mean_5,0.00937292003669755
+Sacks Taken,13,fantasy_points_ppr_last,0.008919379901143283
+Sacks Taken,13,target_last,0.008558652581772125
+Sacks Taken,13,attempts_mean_5,0.008300033609438142
+Sacks Taken,13,target_mean_5,0.00766078215983861
+Sacks Taken,13,rushing_yards_mean_5,0.0075333599989171615
+Sacks Taken,13,rushing_tds_mean_5,0.005793556252951831
+Sacks Taken,13,week,0.005773854589045176
+Sacks Taken,13,history_games,0.004553673439260868
+Sacks Taken,13,rushing_tds_last,0.004480735047326408
+Sacks Taken,13,receptions_last,0.0025264516650836326
+Sacks Taken,13,targets_mean_5,0.00022015763367314847
+Sacks Taken,13,receptions_mean_5,0.00015085915604324103
+Sacks Taken,13,receiving_yards_last,1.1905434197166804e-05
+Sacks Taken,13,season,0.0
+Sacks Taken,13,targets_last,0.0
+Sacks Taken,13,receiving_yards_mean_5,0.0
+Sacks Taken,13,receiving_tds_last,0.0
+Sacks Taken,13,receiving_tds_mean_5,0.0
+Sacks Taken,13,fg_made_last,0.0
+Sacks Taken,13,fg_made_mean_5,0.0
+Sacks Taken,13,pat_made_last,0.0
+Sacks Taken,13,pat_made_mean_5,0.0
+Sacks Taken,13,sacks_suffered_last,0.0
+INT,13,position,0.22192347076658983
+INT,13,opponent_team,0.15512510192097295
+INT,13,team,0.08963729793714298
+INT,13,attempts_last,0.08166540170536603
+INT,13,sacks_suffered_mean_5,0.03925350549470449
+INT,13,fantasy_points_mean_5,0.028412785263236637
+INT,13,sacks_suffered_last,0.028227046002839547
+INT,13,attempts_mean_5,0.024985130547971506
+INT,13,fantasy_points_ppr_last,0.021909642447407403
+INT,13,carries_last,0.01997288439139916
+INT,13,completions_mean_5,0.019806421646835215
+INT,13,target_std_5,0.019774460516756857
+INT,13,fantasy_points_ppr_mean_5,0.019216426896940125
+INT,13,rushing_yards_last,0.019130300042595864
+INT,13,target_mean_5,0.018882925850425777
+INT,13,passing_interceptions_mean_5,0.016815737922478206
+INT,13,target_mean_all,0.016602936289046064
+INT,13,passing_yards_last,0.014782829186639562
+INT,13,rushing_tds_mean_5,0.01390047270484494
+INT,13,target_last,0.013334382212940442
+INT,13,carries_mean_5,0.013165909674137057
+INT,13,passing_tds_mean_5,0.012881694221297943
+INT,13,fantasy_points_last,0.012792571302047157
+INT,13,week,0.012633304887459186
+INT,13,target_mean_3,0.011940866510710572
+INT,13,rushing_tds_last,0.011148172183970552
+INT,13,rushing_yards_mean_5,0.010821813450719532
+INT,13,passing_tds_last,0.010332803876436553
+INT,13,passing_yards_mean_5,0.010141163755844333
+INT,13,completions_last,0.009304065828665012
+INT,13,history_games,0.0014784745615785163
+INT,13,season,0.0
+INT,13,passing_interceptions_last,0.0
+INT,13,receptions_last,0.0
+INT,13,receptions_mean_5,0.0
+INT,13,targets_last,0.0
+INT,13,targets_mean_5,0.0
+INT,13,receiving_yards_last,0.0
+INT,13,receiving_yards_mean_5,0.0
+INT,13,receiving_tds_last,0.0
+INT,13,receiving_tds_mean_5,0.0
+INT,13,fg_made_last,0.0
+INT,13,fg_made_mean_5,0.0
+INT,13,pat_made_last,0.0
+INT,13,pat_made_mean_5,0.0
+Rush TDs,13,carries_mean_5,0.16872307685694227
+Rush TDs,13,team,0.1289070567354442
+Rush TDs,13,opponent_team,0.11994663622221594
+Rush TDs,13,rushing_yards_mean_5,0.0679163784895592
+Rush TDs,13,position,0.03280337625872894
+Rush TDs,13,target_last,0.03211590280402715
+Rush TDs,13,target_mean_all,0.030295088936590036
+Rush TDs,13,fantasy_points_mean_5,0.03004410309025755
+Rush TDs,13,receiving_yards_mean_5,0.029329821515201766
+Rush TDs,13,receptions_mean_5,0.029026467400413303
+Rush TDs,13,carries_last,0.026980612470969625
+Rush TDs,13,fantasy_points_ppr_mean_5,0.025545865338952527
+Rush TDs,13,history_games,0.0254582465109899
+Rush TDs,13,rushing_yards_last,0.021226037328267066
+Rush TDs,13,targets_mean_5,0.020611824501371657
+Rush TDs,13,receiving_yards_last,0.019346237214147965
+Rush TDs,13,target_std_5,0.01606428253288613
+Rush TDs,13,receptions_last,0.015166509921235399
+Rush TDs,13,week,0.014063746691319679
+Rush TDs,13,target_mean_5,0.013927832268526504
+Rush TDs,13,fantasy_points_last,0.013743083946453778
+Rush TDs,13,receiving_tds_mean_5,0.01365029162158073
+Rush TDs,13,targets_last,0.013240835650983697
+Rush TDs,13,fantasy_points_ppr_last,0.01214669460547782
+Rush TDs,13,attempts_mean_5,0.011048524658507591
+Rush TDs,13,rushing_tds_last,0.01038822347128707
+Rush TDs,13,target_mean_3,0.009459291600206643
+Rush TDs,13,passing_tds_mean_5,0.008579596891081235
+Rush TDs,13,passing_yards_last,0.008569182842034912
+Rush TDs,13,sacks_suffered_mean_5,0.007309901074312931
+Rush TDs,13,completions_last,0.007071116485050371
+Rush TDs,13,attempts_last,0.006513868003524159
+Rush TDs,13,rushing_tds_mean_5,0.005839589527081029
+Rush TDs,13,completions_mean_5,0.0049406965343712075
+Rush TDs,13,season,0.0
+Rush TDs,13,passing_yards_mean_5,0.0
+Rush TDs,13,passing_tds_last,0.0
+Rush TDs,13,passing_interceptions_last,0.0
+Rush TDs,13,passing_interceptions_mean_5,0.0
+Rush TDs,13,receiving_tds_last,0.0
+Rush TDs,13,fg_made_last,0.0
+Rush TDs,13,fg_made_mean_5,0.0
+Rush TDs,13,pat_made_last,0.0
+Rush TDs,13,pat_made_mean_5,0.0
+Rush TDs,13,sacks_suffered_last,0.0
+Pass Yards,14,position,0.4453876295380546
+Pass Yards,14,attempts_last,0.12040653321519482
+Pass Yards,14,target_mean_5,0.10824813986353968
+Pass Yards,14,completions_last,0.035659322887252744
+Pass Yards,14,passing_yards_last,0.03369266771509286
+Pass Yards,14,attempts_mean_5,0.033663372033410285
+Pass Yards,14,target_last,0.03357106306896312
+Pass Yards,14,team,0.03195976335671659
+Pass Yards,14,opponent_team,0.024409070172803034
+Pass Yards,14,passing_yards_mean_5,0.016361535774239547
+Pass Yards,14,target_mean_all,0.010166542179614777
+Pass Yards,14,completions_mean_5,0.009721251729594278
+Pass Yards,14,fantasy_points_ppr_last,0.008729838401259502
+Pass Yards,14,target_std_5,0.006934514445038577
+Pass Yards,14,rushing_yards_mean_5,0.0068216674903731666
+Pass Yards,14,fantasy_points_mean_5,0.006457812814195689
+Pass Yards,14,target_mean_3,0.006221576333760888
+Pass Yards,14,receiving_yards_last,0.00590869293996157
+Pass Yards,14,fantasy_points_last,0.00583938624516207
+Pass Yards,14,week,0.005674971496034393
+Pass Yards,14,targets_mean_5,0.005479260118756216
+Pass Yards,14,carries_last,0.005289615376475505
+Pass Yards,14,sacks_suffered_mean_5,0.0048322461388284116
+Pass Yards,14,rushing_yards_last,0.004806466199718055
+Pass Yards,14,carries_mean_5,0.0044175603443143965
+Pass Yards,14,sacks_suffered_last,0.0043965962740360786
+Pass Yards,14,passing_tds_mean_5,0.004186092235262315
+Pass Yards,14,passing_interceptions_mean_5,0.004127666647308515
+Pass Yards,14,passing_interceptions_last,0.00386617689065729
+Pass Yards,14,fantasy_points_ppr_mean_5,0.0016932493764951727
+Pass Yards,14,rushing_tds_mean_5,0.0006705895950115064
+Pass Yards,14,history_games,0.00039070572351536197
+Pass Yards,14,receiving_tds_last,7.688612319401173e-06
+Pass Yards,14,receiving_yards_mean_5,7.347670395859086e-07
+Pass Yards,14,season,0.0
+Pass Yards,14,passing_tds_last,0.0
+Pass Yards,14,rushing_tds_last,0.0
+Pass Yards,14,receptions_last,0.0
+Pass Yards,14,receptions_mean_5,0.0
+Pass Yards,14,targets_last,0.0
+Pass Yards,14,receiving_tds_mean_5,0.0
+Pass Yards,14,fg_made_last,0.0
+Pass Yards,14,fg_made_mean_5,0.0
+Pass Yards,14,pat_made_last,0.0
+Pass Yards,14,pat_made_mean_5,0.0
+Pass+Rush Yds,14,position,0.41118137200912097
+Pass+Rush Yds,14,passing_yards_mean_5,0.11551378193159502
+Pass+Rush Yds,14,attempts_last,0.11063119314944785
+Pass+Rush Yds,14,attempts_mean_5,0.059577067730906014
+Pass+Rush Yds,14,opponent_team,0.04104952802589514
+Pass+Rush Yds,14,carries_mean_5,0.030918624845487054
+Pass+Rush Yds,14,target_last,0.02821623976927349
+Pass+Rush Yds,14,team,0.027305463648681864
+Pass+Rush Yds,14,passing_yards_last,0.023331108476601994
+Pass+Rush Yds,14,rushing_yards_mean_5,0.022277752885630747
+Pass+Rush Yds,14,target_mean_3,0.016364642678459395
+Pass+Rush Yds,14,carries_last,0.012643375846281368
+Pass+Rush Yds,14,completions_last,0.011549267443763042
+Pass+Rush Yds,14,week,0.008410945189428802
+Pass+Rush Yds,14,target_mean_all,0.008090795616966578
+Pass+Rush Yds,14,target_std_5,0.007502293371886923
+Pass+Rush Yds,14,completions_mean_5,0.006346919778957662
+Pass+Rush Yds,14,fantasy_points_mean_5,0.0055920330374628945
+Pass+Rush Yds,14,fantasy_points_ppr_last,0.005471554360188677
+Pass+Rush Yds,14,receiving_yards_last,0.005448425430658854
+Pass+Rush Yds,14,history_games,0.0047893652589002245
+Pass+Rush Yds,14,passing_interceptions_last,0.004647231470010011
+Pass+Rush Yds,14,rushing_yards_last,0.004226221529502495
+Pass+Rush Yds,14,passing_tds_mean_5,0.004012969623427673
+Pass+Rush Yds,14,sacks_suffered_mean_5,0.0036544581771999
+Pass+Rush Yds,14,sacks_suffered_last,0.0036024030681818977
+Pass+Rush Yds,14,fantasy_points_last,0.0033933092844013954
+Pass+Rush Yds,14,fantasy_points_ppr_mean_5,0.003069878895474127
+Pass+Rush Yds,14,target_mean_5,0.0025685393594052654
+Pass+Rush Yds,14,passing_interceptions_mean_5,0.0022525954066867178
+Pass+Rush Yds,14,receptions_mean_5,0.0018151232926107651
+Pass+Rush Yds,14,targets_mean_5,0.001808380051786078
+Pass+Rush Yds,14,passing_tds_last,0.001639021726096976
+Pass+Rush Yds,14,rushing_tds_mean_5,0.0010981176296221407
+Pass+Rush Yds,14,season,0.0
+Pass+Rush Yds,14,rushing_tds_last,0.0
+Pass+Rush Yds,14,receptions_last,0.0
+Pass+Rush Yds,14,targets_last,0.0
+Pass+Rush Yds,14,receiving_yards_mean_5,0.0
+Pass+Rush Yds,14,receiving_tds_last,0.0
+Pass+Rush Yds,14,receiving_tds_mean_5,0.0
+Pass+Rush Yds,14,fg_made_last,0.0
+Pass+Rush Yds,14,fg_made_mean_5,0.0
+Pass+Rush Yds,14,pat_made_last,0.0
+Pass+Rush Yds,14,pat_made_mean_5,0.0
+Rush+Rec Yds,14,target_mean_all,0.3152281048849487
+Rush+Rec Yds,14,target_mean_5,0.12919487071148575
+Rush+Rec Yds,14,receptions_mean_5,0.0875212103943538
+Rush+Rec Yds,14,target_mean_3,0.0818496347235978
+Rush+Rec Yds,14,position,0.05586791369679189
+Rush+Rec Yds,14,fantasy_points_ppr_mean_5,0.03816032040692896
+Rush+Rec Yds,14,opponent_team,0.03560528697968022
+Rush+Rec Yds,14,team,0.023122168866099947
+Rush+Rec Yds,14,fantasy_points_mean_5,0.021421212722939637
+Rush+Rec Yds,14,targets_mean_5,0.020225513745309332
+Rush+Rec Yds,14,carries_last,0.017456825838849718
+Rush+Rec Yds,14,week,0.015620491481964004
+Rush+Rec Yds,14,rushing_yards_last,0.014572307481032151
+Rush+Rec Yds,14,target_last,0.013044967328240134
+Rush+Rec Yds,14,rushing_tds_mean_5,0.012426886719117767
+Rush+Rec Yds,14,sacks_suffered_mean_5,0.01211334021027511
+Rush+Rec Yds,14,rushing_yards_mean_5,0.011944542650081724
+Rush+Rec Yds,14,attempts_mean_5,0.011147639724563473
+Rush+Rec Yds,14,passing_yards_last,0.010595656941268274
+Rush+Rec Yds,14,fantasy_points_last,0.010204493077662302
+Rush+Rec Yds,14,target_std_5,0.009033994757601986
+Rush+Rec Yds,14,attempts_last,0.008663297638914826
+Rush+Rec Yds,14,history_games,0.008657004692272287
+Rush+Rec Yds,14,carries_mean_5,0.007979884751122338
+Rush+Rec Yds,14,receptions_last,0.006497227127195548
+Rush+Rec Yds,14,sacks_suffered_last,0.005811850080091367
+Rush+Rec Yds,14,targets_last,0.0058025866800943265
+Rush+Rec Yds,14,receiving_yards_last,0.005224221856542139
+Rush+Rec Yds,14,receiving_yards_mean_5,0.005006543830974534
+Rush+Rec Yds,14,season,0.0
+Rush+Rec Yds,14,passing_yards_mean_5,0.0
+Rush+Rec Yds,14,completions_last,0.0
+Rush+Rec Yds,14,completions_mean_5,0.0
+Rush+Rec Yds,14,passing_tds_last,0.0
+Rush+Rec Yds,14,passing_tds_mean_5,0.0
+Rush+Rec Yds,14,passing_interceptions_last,0.0
+Rush+Rec Yds,14,passing_interceptions_mean_5,0.0
+Rush+Rec Yds,14,rushing_tds_last,0.0
+Rush+Rec Yds,14,receiving_tds_last,0.0
+Rush+Rec Yds,14,receiving_tds_mean_5,0.0
+Rush+Rec Yds,14,fantasy_points_ppr_last,0.0
+Rush+Rec Yds,14,fg_made_last,0.0
+Rush+Rec Yds,14,fg_made_mean_5,0.0
+Rush+Rec Yds,14,pat_made_last,0.0
+Rush+Rec Yds,14,pat_made_mean_5,0.0
+Receiving Yards,14,target_mean_all,0.2828175881976893
+Receiving Yards,14,targets_mean_5,0.18675006004259626
+Receiving Yards,14,target_mean_5,0.08666880746051037
+Receiving Yards,14,opponent_team,0.07509481221900782
+Receiving Yards,14,position,0.05958374947501466
+Receiving Yards,14,team,0.059269292032092365
+Receiving Yards,14,targets_last,0.029136710293362247
+Receiving Yards,14,receptions_mean_5,0.026137658036038396
+Receiving Yards,14,fantasy_points_ppr_mean_5,0.0198030685544362
+Receiving Yards,14,rushing_yards_mean_5,0.016896971598696433
+Receiving Yards,14,receiving_yards_last,0.016280691267106087
+Receiving Yards,14,week,0.015586916519229695
+Receiving Yards,14,target_mean_3,0.014174876034941124
+Receiving Yards,14,history_games,0.012123580423603056
+Receiving Yards,14,carries_mean_5,0.011744969876032877
+Receiving Yards,14,fantasy_points_last,0.011112452867478131
+Receiving Yards,14,receiving_tds_mean_5,0.01051216706899474
+Receiving Yards,14,carries_last,0.009925349125598087
+Receiving Yards,14,target_std_5,0.00952464388235833
+Receiving Yards,14,receptions_last,0.009435275103832054
+Receiving Yards,14,fantasy_points_ppr_last,0.007374855791342112
+Receiving Yards,14,fantasy_points_mean_5,0.006889300546485066
+Receiving Yards,14,target_last,0.00663090138562231
+Receiving Yards,14,receiving_tds_last,0.006487073522233501
+Receiving Yards,14,rushing_yards_last,0.005597030467686602
+Receiving Yards,14,rushing_tds_mean_5,0.004441198208012148
+Receiving Yards,14,season,0.0
+Receiving Yards,14,passing_yards_last,0.0
+Receiving Yards,14,passing_yards_mean_5,0.0
+Receiving Yards,14,attempts_last,0.0
+Receiving Yards,14,attempts_mean_5,0.0
+Receiving Yards,14,completions_last,0.0
+Receiving Yards,14,completions_mean_5,0.0
+Receiving Yards,14,passing_tds_last,0.0
+Receiving Yards,14,passing_tds_mean_5,0.0
+Receiving Yards,14,passing_interceptions_last,0.0
+Receiving Yards,14,passing_interceptions_mean_5,0.0
+Receiving Yards,14,rushing_tds_last,0.0
+Receiving Yards,14,receiving_yards_mean_5,0.0
+Receiving Yards,14,fg_made_last,0.0
+Receiving Yards,14,fg_made_mean_5,0.0
+Receiving Yards,14,pat_made_last,0.0
+Receiving Yards,14,pat_made_mean_5,0.0
+Receiving Yards,14,sacks_suffered_last,0.0
+Receiving Yards,14,sacks_suffered_mean_5,0.0
+Rush Yards,14,carries_mean_5,0.2947698887836027
+Rush Yards,14,target_mean_all,0.12477698415324853
+Rush Yards,14,team,0.10032303427031469
+Rush Yards,14,opponent_team,0.07262706243326401
+Rush Yards,14,carries_last,0.06055015441149302
+Rush Yards,14,position,0.04151144516746013
+Rush Yards,14,target_mean_5,0.04074408564274549
+Rush Yards,14,target_mean_3,0.03777129647723546
+Rush Yards,14,week,0.020830933402324222
+Rush Yards,14,target_last,0.01970787942783118
+Rush Yards,14,targets_mean_5,0.017363000992631092
+Rush Yards,14,receptions_mean_5,0.014139635758346442
+Rush Yards,14,receptions_last,0.013335453600973634
+Rush Yards,14,target_std_5,0.01208062772420502
+Rush Yards,14,fantasy_points_ppr_mean_5,0.011385838718535093
+Rush Yards,14,receiving_yards_last,0.010120799958218261
+Rush Yards,14,receiving_yards_mean_5,0.009891840818135754
+Rush Yards,14,fantasy_points_mean_5,0.009886869418137541
+Rush Yards,14,receiving_tds_mean_5,0.009650130940440748
+Rush Yards,14,history_games,0.009011399172929752
+Rush Yards,14,fantasy_points_ppr_last,0.008883301338281182
+Rush Yards,14,rushing_tds_mean_5,0.008654782713784878
+Rush Yards,14,rushing_yards_last,0.008602455422608495
+Rush Yards,14,rushing_tds_last,0.008044353839856808
+Rush Yards,14,fantasy_points_last,0.007906500401052887
+Rush Yards,14,targets_last,0.007422485530526334
+Rush Yards,14,sacks_suffered_last,0.0073919288362698085
+Rush Yards,14,passing_tds_mean_5,0.004797822887408891
+Rush Yards,14,attempts_mean_5,0.0036015564797743298
+Rush Yards,14,completions_mean_5,0.0028434619850394973
+Rush Yards,14,sacks_suffered_mean_5,0.001372989293324091
+Rush Yards,14,season,0.0
+Rush Yards,14,passing_yards_last,0.0
+Rush Yards,14,passing_yards_mean_5,0.0
+Rush Yards,14,attempts_last,0.0
+Rush Yards,14,completions_last,0.0
+Rush Yards,14,passing_tds_last,0.0
+Rush Yards,14,passing_interceptions_last,0.0
+Rush Yards,14,passing_interceptions_mean_5,0.0
+Rush Yards,14,rushing_yards_mean_5,0.0
+Rush Yards,14,receiving_tds_last,0.0
+Rush Yards,14,fg_made_last,0.0
+Rush Yards,14,fg_made_mean_5,0.0
+Rush Yards,14,pat_made_last,0.0
+Rush Yards,14,pat_made_mean_5,0.0
+Pass Attempts,14,position,0.523815078026964
+Pass Attempts,14,target_last,0.1530607667835212
+Pass Attempts,14,team,0.039262857327419486
+Pass Attempts,14,target_mean_3,0.037073273867919414
+Pass Attempts,14,passing_yards_last,0.034833983203426726
+Pass Attempts,14,completions_last,0.03144905026787973
+Pass Attempts,14,passing_yards_mean_5,0.024009094067198915
+Pass Attempts,14,opponent_team,0.020795079316215777
+Pass Attempts,14,target_mean_5,0.015694128627211545
+Pass Attempts,14,attempts_last,0.013007842234539678
+Pass Attempts,14,target_mean_all,0.012670964226886981
+Pass Attempts,14,fantasy_points_last,0.00763026591857526
+Pass Attempts,14,carries_last,0.007219132629411569
+Pass Attempts,14,sacks_suffered_last,0.007092333058633303
+Pass Attempts,14,attempts_mean_5,0.006893047719267131
+Pass Attempts,14,receiving_yards_last,0.00685067161004949
+Pass Attempts,14,week,0.0058923313505816685
+Pass Attempts,14,passing_interceptions_mean_5,0.005822177613761878
+Pass Attempts,14,rushing_yards_last,0.005589457793375216
+Pass Attempts,14,passing_interceptions_last,0.005520925023525235
+Pass Attempts,14,completions_mean_5,0.005465326927481746
+Pass Attempts,14,carries_mean_5,0.005401519222797711
+Pass Attempts,14,rushing_yards_mean_5,0.005068866160079541
+Pass Attempts,14,fantasy_points_mean_5,0.003863293280287946
+Pass Attempts,14,target_std_5,0.0034746593479413447
+Pass Attempts,14,passing_tds_mean_5,0.0032135700444458903
+Pass Attempts,14,receptions_mean_5,0.003155051786418008
+Pass Attempts,14,sacks_suffered_mean_5,0.0029501014445608227
+Pass Attempts,14,fantasy_points_ppr_mean_5,0.0015260412162197564
+Pass Attempts,14,history_games,0.0010027544517607618
+Pass Attempts,14,fantasy_points_ppr_last,0.0006938256096899632
+Pass Attempts,14,receiving_tds_last,1.3391127377518774e-06
+Pass Attempts,14,receiving_tds_mean_5,7.957340953782288e-07
+Pass Attempts,14,targets_mean_5,3.9499511916546683e-07
+Pass Attempts,14,season,0.0
+Pass Attempts,14,passing_tds_last,0.0
+Pass Attempts,14,rushing_tds_last,0.0
+Pass Attempts,14,rushing_tds_mean_5,0.0
+Pass Attempts,14,receptions_last,0.0
+Pass Attempts,14,targets_last,0.0
+Pass Attempts,14,receiving_yards_mean_5,0.0
+Pass Attempts,14,fg_made_last,0.0
+Pass Attempts,14,fg_made_mean_5,0.0
+Pass Attempts,14,pat_made_last,0.0
+Pass Attempts,14,pat_made_mean_5,0.0
+Pass Completions,14,position,0.4395162378794518
+Pass Completions,14,attempts_last,0.1605414766293349
+Pass Completions,14,completions_last,0.06561096831628639
+Pass Completions,14,attempts_mean_5,0.05588826227618865
+Pass Completions,14,passing_yards_last,0.05113715363583035
+Pass Completions,14,team,0.040521271094671484
+Pass Completions,14,target_last,0.031960018339503495
+Pass Completions,14,opponent_team,0.03046713680097181
+Pass Completions,14,passing_yards_mean_5,0.018270153758295042
+Pass Completions,14,target_mean_all,0.011072395494254976
+Pass Completions,14,carries_last,0.007004413832724731
+Pass Completions,14,receptions_mean_5,0.00660644525660442
+Pass Completions,14,week,0.006211498356611519
+Pass Completions,14,receiving_yards_last,0.0061546522886611835
+Pass Completions,14,passing_interceptions_mean_5,0.006047600948453686
+Pass Completions,14,target_std_5,0.0059871948999217425
+Pass Completions,14,sacks_suffered_last,0.005661542125551843
+Pass Completions,14,rushing_yards_mean_5,0.0055375798298438
+Pass Completions,14,carries_mean_5,0.004357924268357733
+Pass Completions,14,target_mean_5,0.004175185272980409
+Pass Completions,14,target_mean_3,0.003934199966146027
+Pass Completions,14,completions_mean_5,0.003921550277133683
+Pass Completions,14,fantasy_points_last,0.0038169611210105868
+Pass Completions,14,passing_interceptions_last,0.003808891210810553
+Pass Completions,14,sacks_suffered_mean_5,0.0036297403685230365
+Pass Completions,14,rushing_yards_last,0.0035311973586225156
+Pass Completions,14,fantasy_points_ppr_last,0.0028237973192585695
+Pass Completions,14,passing_tds_mean_5,0.0027433592204127114
+Pass Completions,14,passing_tds_last,0.002593452605789789
+Pass Completions,14,fantasy_points_mean_5,0.0019877525270592627
+Pass Completions,14,fantasy_points_ppr_mean_5,0.0018870755078702704
+Pass Completions,14,targets_mean_5,0.0016569821350841483
+Pass Completions,14,history_games,0.0009311603021559535
+Pass Completions,14,receiving_tds_last,4.1630042247653e-06
+Pass Completions,14,receiving_tds_mean_5,5.966549632802684e-07
+Pass Completions,14,receiving_yards_mean_5,9.116434821027527e-09
+Pass Completions,14,season,0.0
+Pass Completions,14,rushing_tds_last,0.0
+Pass Completions,14,rushing_tds_mean_5,0.0
+Pass Completions,14,receptions_last,0.0
+Pass Completions,14,targets_last,0.0
+Pass Completions,14,fg_made_last,0.0
+Pass Completions,14,fg_made_mean_5,0.0
+Pass Completions,14,pat_made_last,0.0
+Pass Completions,14,pat_made_mean_5,0.0
+Rush Attempts,14,target_mean_5,0.34952530603599524
+Rush Attempts,14,carries_last,0.1660540269017217
+Rush Attempts,14,target_mean_all,0.0954184019872432
+Rush Attempts,14,target_mean_3,0.09378168822817104
+Rush Attempts,14,target_last,0.038364928587558716
+Rush Attempts,14,position,0.037414568838985036
+Rush Attempts,14,opponent_team,0.02676153194367624
+Rush Attempts,14,team,0.025696277168953684
+Rush Attempts,14,rushing_yards_mean_5,0.022441648164329493
+Rush Attempts,14,week,0.015354675389625682
+Rush Attempts,14,rushing_yards_last,0.011229290735772631
+Rush Attempts,14,attempts_mean_5,0.00928933648082163
+Rush Attempts,14,fantasy_points_mean_5,0.00863486443632893
+Rush Attempts,14,carries_mean_5,0.007832973340071625
+Rush Attempts,14,fantasy_points_ppr_mean_5,0.007567024863086969
+Rush Attempts,14,targets_mean_5,0.007228911924386271
+Rush Attempts,14,sacks_suffered_last,0.0066792155331984035
+Rush Attempts,14,receiving_yards_mean_5,0.00625451008331589
+Rush Attempts,14,fantasy_points_last,0.0060414421026303965
+Rush Attempts,14,target_std_5,0.006003438087621031
+Rush Attempts,14,rushing_tds_mean_5,0.00587298493936262
+Rush Attempts,14,fantasy_points_ppr_last,0.005321504599765788
+Rush Attempts,14,receptions_mean_5,0.005270320507552728
+Rush Attempts,14,history_games,0.0048655504832343524
+Rush Attempts,14,attempts_last,0.004437141629097988
+Rush Attempts,14,passing_tds_mean_5,0.004076589869728324
+Rush Attempts,14,passing_yards_mean_5,0.003669084085320501
+Rush Attempts,14,receiving_yards_last,0.003607149736524468
+Rush Attempts,14,receiving_tds_mean_5,0.003540655399528281
+Rush Attempts,14,completions_mean_5,0.00351602727229582
+Rush Attempts,14,passing_yards_last,0.0030737961940343413
+Rush Attempts,14,receptions_last,0.00268956462665301
+Rush Attempts,14,passing_interceptions_mean_5,0.002485569823407997
+Rush Attempts,14,season,0.0
+Rush Attempts,14,completions_last,0.0
+Rush Attempts,14,passing_tds_last,0.0
+Rush Attempts,14,passing_interceptions_last,0.0
+Rush Attempts,14,rushing_tds_last,0.0
+Rush Attempts,14,targets_last,0.0
+Rush Attempts,14,receiving_tds_last,0.0
+Rush Attempts,14,fg_made_last,0.0
+Rush Attempts,14,fg_made_mean_5,0.0
+Rush Attempts,14,pat_made_last,0.0
+Rush Attempts,14,pat_made_mean_5,0.0
+Rush Attempts,14,sacks_suffered_mean_5,0.0
+Receptions,14,target_mean_5,0.31380191942177027
+Receptions,14,target_mean_all,0.26247734246972465
+Receptions,14,targets_mean_5,0.10046257237704818
+Receptions,14,opponent_team,0.06772268531032433
+Receptions,14,position,0.053463244725833796
+Receptions,14,team,0.04228935457665383
+Receptions,14,targets_last,0.03003983433421439
+Receptions,14,receiving_yards_mean_5,0.026348252266571195
+Receptions,14,history_games,0.012937483582587186
+Receptions,14,week,0.012323769004553625
+Receptions,14,fantasy_points_ppr_mean_5,0.009007482000745082
+Receptions,14,receptions_mean_5,0.00900562214953413
+Receptions,14,rushing_yards_mean_5,0.006527332692374155
+Receptions,14,receiving_tds_mean_5,0.006463265614468153
+Receptions,14,fantasy_points_mean_5,0.005693803165848044
+Receptions,14,rushing_yards_last,0.005509561946301305
+Receptions,14,carries_mean_5,0.005479647864731042
+Receptions,14,receiving_yards_last,0.004910033273948883
+Receptions,14,target_last,0.004897271360506874
+Receptions,14,target_std_5,0.004868444132398395
+Receptions,14,carries_last,0.004853815382826013
+Receptions,14,fantasy_points_ppr_last,0.004409025027373271
+Receptions,14,fantasy_points_last,0.0035008015665352592
+Receptions,14,target_mean_3,0.0016737713277843898
+Receptions,14,receiving_tds_last,0.0013336644253435501
+Receptions,14,season,0.0
+Receptions,14,passing_yards_last,0.0
+Receptions,14,passing_yards_mean_5,0.0
+Receptions,14,attempts_last,0.0
+Receptions,14,attempts_mean_5,0.0
+Receptions,14,completions_last,0.0
+Receptions,14,completions_mean_5,0.0
+Receptions,14,passing_tds_last,0.0
+Receptions,14,passing_tds_mean_5,0.0
+Receptions,14,passing_interceptions_last,0.0
+Receptions,14,passing_interceptions_mean_5,0.0
+Receptions,14,rushing_tds_last,0.0
+Receptions,14,rushing_tds_mean_5,0.0
+Receptions,14,receptions_last,0.0
+Receptions,14,fg_made_last,0.0
+Receptions,14,fg_made_mean_5,0.0
+Receptions,14,pat_made_last,0.0
+Receptions,14,pat_made_mean_5,0.0
+Receptions,14,sacks_suffered_last,0.0
+Receptions,14,sacks_suffered_mean_5,0.0
+INT,14,position,0.23562639776883387
+INT,14,opponent_team,0.15288446154539698
+INT,14,attempts_last,0.1259662877303589
+INT,14,team,0.07642948460391931
+INT,14,sacks_suffered_mean_5,0.035610353699322396
+INT,14,sacks_suffered_last,0.028219951029339167
+INT,14,target_mean_all,0.02729507129266703
+INT,14,attempts_mean_5,0.024362425748466414
+INT,14,fantasy_points_ppr_mean_5,0.019839420159464
+INT,14,rushing_yards_last,0.018219013784082735
+INT,14,carries_last,0.017906327800136547
+INT,14,passing_interceptions_mean_5,0.017194234794545404
+INT,14,rushing_tds_mean_5,0.01533402215604014
+INT,14,fantasy_points_mean_5,0.015120821917712935
+INT,14,target_mean_5,0.015081520102870288
+INT,14,completions_last,0.014967115500095753
+INT,14,target_mean_3,0.013715255839804324
+INT,14,passing_yards_mean_5,0.013620827176047795
+INT,14,fantasy_points_ppr_last,0.013405534255778612
+INT,14,carries_mean_5,0.013191276966270211
+INT,14,target_last,0.012878385160023542
+INT,14,fantasy_points_last,0.01276840433972537
+INT,14,passing_tds_mean_5,0.011712744554535139
+INT,14,receptions_mean_5,0.011083039142461176
+INT,14,passing_yards_last,0.010317698697016636
+INT,14,passing_tds_last,0.010293238439551535
+INT,14,target_std_5,0.00984893887333644
+INT,14,completions_mean_5,0.009587234421293124
+INT,14,rushing_yards_mean_5,0.009141143921667072
+INT,14,week,0.006656991689469143
+INT,14,history_games,0.0017223768897680239
+INT,14,season,0.0
+INT,14,passing_interceptions_last,0.0
+INT,14,rushing_tds_last,0.0
+INT,14,receptions_last,0.0
+INT,14,targets_last,0.0
+INT,14,targets_mean_5,0.0
+INT,14,receiving_yards_last,0.0
+INT,14,receiving_yards_mean_5,0.0
+INT,14,receiving_tds_last,0.0
+INT,14,receiving_tds_mean_5,0.0
+INT,14,fg_made_last,0.0
+INT,14,fg_made_mean_5,0.0
+INT,14,pat_made_last,0.0
+INT,14,pat_made_mean_5,0.0
