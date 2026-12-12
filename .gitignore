@@ -1,1 +1,12 @@
-historical_prop_features.csv
+# Python / tooling caches
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Secrets (the old cookie-based scraper; main.py no longer needs cookies)
+cookies.txt
+
+# Large or regenerable data
+data/snapshots/
+outputs/feature_engineering/historical_prop_features.csv

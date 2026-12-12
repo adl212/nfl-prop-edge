@@ -8,9 +8,10 @@ from pathlib import Path
 import pandas as pd
 
 
-SCRIPT_DIR = Path(__file__).resolve().parent
-DEFAULT_INPUT = SCRIPT_DIR / "projections.csv"
-DEFAULT_OUTPUT = SCRIPT_DIR / "projections_with_labels.csv"
+from project_paths import LABELS_CSV, PROJECTIONS_CSV
+
+DEFAULT_INPUT = PROJECTIONS_CSV
+DEFAULT_OUTPUT = LABELS_CSV
 
 TEAM_NAME_TO_ABBR = {
     "49ers": "SF",

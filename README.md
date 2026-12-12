@@ -1,17 +1,46 @@
-# Prizepicks Line Edge Model
+# PrizePicks Line Edge Model
 
-## Steps to reproduce
+Predicts NFL PrizePicks standard lines with a model trained on Kaggle (GPU), then compares those
+predictions with PrizePicks' own goblin/demon probabilities.
 
-### Get Projections
-* Go to [the api](https://api.prizepicks.com/projections?league_id=7&per_page=250&single_stat=false) and copy the json data
-* Paste it into `league_projections.json`
-* Run `projections.py` to generate `projections.csv` with sufficient Prizepick line data
+## Layout
 
-### Run jupyter notebook on Kaggle
-* Upload projections.csv to [the Kaggle dataset](https://www.kaggle.com/datasets/adl212/nfl-prizepicks) as a new version
-* Open [the notebook](https://www.kaggle.com/code/adl212/nfl-prizepicks-line-edge)
-* Hit "check for updates" under the dataset
-* Run all the cells
+```
+main.py                       scrape the NFL board -> data/league_projections.json
+projections.py                board JSON -> data/projections.csv + data/players.csv
+kaggle_push_projections.py    upload projections.csv, league_projections.json, feature_importance.csv to the Kaggle dataset
+kaggle_run_notebook.py        start "Save & Run All" on the Kaggle notebook (optionally wait + download)
+kaggle_pull_predictions.py    download projection_predictions.csv from the latest notebook run
+run_pipeline.py               all of the above in order
+label_projections.py          grade finished lines against nflverse box scores
+calculate_projection_error.py track model hit rates in data/projections_history.csv
+project_paths.py              every shared file location
 
-### Extra notes
-* `Fantasy score` projections are ignored currently (too many variables)
+data/                         inputs and results (snapshots/ = one archived board per scrape, git-ignored)
+notebooks/                    nfl-prizepicks-line-edge (runs on Kaggle), prizepicks_probabilities, feature engineering
+outputs/                      generated figures and feature tables
+tests/
+```
+
+## Weekly run
+
+```
+py run_pipeline.py                 # scrape -> push dataset -> run notebook on Kaggle -> pull predictions
+py run_pipeline.py --skip-scrape   # same, using a board pasted into data/league_projections.json
+```
+
+Then open `notebooks/prizepicks_probabilities.ipynb` and run it to archive the board and rate the picks.
+Bet the earliest lines: re-scraping replaces `data/league_projections.json`, so run the notebook's archive
+cell (section 1) before scraping again.
+
+### One-time setup
+
+* `py -m pip install cloudscraper pandas polars kaggle six truststore`
+* Kaggle token: kaggle.com -> Settings -> API -> Generate New Token, saved to `%USERPROFILE%\.kaggle\access_token`.
+* `truststore` makes Python trust the Windows certificate store (Norton's HTTPS scanning breaks Python's default one).
+
+## Notes
+
+* Models are trained only on Kaggle's GPU, never locally.
+* If the Kaggle run sits in "queued", the pipeline prints a link; cancel there and re-run with `--skip-scrape`
+  (Kaggle's API cannot cancel runs).
