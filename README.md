@@ -1,4 +1,4 @@
-# PrizePicks Line Edge Model
+# nfl-prop-edge
 
 Predicts NFL PrizePicks standard lines with a model trained on Kaggle (GPU), then compares those
 predictions with PrizePicks' own goblin/demon probabilities.
