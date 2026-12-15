@@ -47,6 +47,11 @@ def get_league_projections(league_id, session):
 
 
 def main():
+    try:
+        import truststore  # use the Windows certificate store (Norton's HTTPS scanning breaks the bundled CA list)
+        truststore.inject_into_ssl()
+    except ImportError:
+        pass
     league_id = nfl_league_id()
     session = cloudscraper.create_scraper(browser={'browser': 'chrome', 'platform': 'darwin', 'mobile': False})
     response = get_league_projections(league_id, session)

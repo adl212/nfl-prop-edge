@@ -52,6 +52,8 @@ def main():
     parser.add_argument('--max-wait-hours', type=float, default=6.0)
     parser.add_argument('--queue-alert-minutes', type=float, default=1.0,
                         help='warn (and repeat every 10 min) when the run is still queued after this long')
+    parser.add_argument('--force', action='store_true',
+                        help='start a new version even if one is still queued/running (the API then tracks only the new one)')
     args = parser.parse_args()
 
     api = kaggle_api()
@@ -59,7 +61,11 @@ def main():
 
     current = status_text(api.kernels_status(KERNEL))
     if current in {'queued', 'running'}:
-        raise SystemExit(f'{KERNEL} already has a version {current}; wait for it (or cancel it on Kaggle) first.')
+        if not args.force:
+            raise SystemExit(f'{KERNEL} already has a version {current}; wait for it (or cancel it on Kaggle) first, '
+                             'or pass --force to start a new version alongside it.')
+        print(f'A version is still {current}; starting a new one anyway (--force). Only the new version is tracked.')
+        time.sleep(1)
 
     with tempfile.TemporaryDirectory() as tmp:
         folder = Path(tmp)
@@ -89,14 +95,22 @@ def main():
     next_queue_alert = started + args.queue_alert_minutes * 60
     time.sleep(POLL_SECONDS)
     while True:
-        status = api.kernels_status(KERNEL)
+        try:
+            status = api.kernels_status(KERNEL)
+        except Exception as error:  # a network blip here must not abandon a run that is still going on Kaggle
+            print(f'{time.strftime("%H:%M:%S")} status check failed ({type(error).__name__}); retrying', flush=True)
+            if time.time() > deadline:
+                raise SystemExit(f'Kaggle unreachable after {args.max_wait_hours}h; run kaggle_pull_predictions.py later.')
+            time.sleep(POLL_SECONDS)
+            continue
         state = status_text(status)
         print(f'{time.strftime("%H:%M:%S")} {state}', flush=True)
         # Kaggle's API cannot cancel a run, so a stuck queue needs a manual cancel + re-save.
         if state == 'queued' and time.time() >= next_queue_alert:
             minutes = (time.time() - started) / 60
             print(f'STUCK IN QUEUE for {minutes:.0f} min. Cancel this version at {KERNEL_URL} '
-                  '(this script then stops), and re-run: py run_pipeline.py --skip-scrape', flush=True)
+                  '(this script then stops), and re-run: py run_pipeline.py --skip-scrape'
+                  + (' --local-code' if args.local_code else ''), flush=True)
             next_queue_alert = time.time() + QUEUE_REMINDER_MINUTES * 60
         if state == 'complete':
             break
@@ -105,7 +119,15 @@ def main():
         if time.time() > deadline:
             raise SystemExit(f'Still {state} after {args.max_wait_hours}h; check Kaggle, then run kaggle_pull_predictions.py.')
         time.sleep(POLL_SECONDS)
-    download_predictions(api, PREDICTIONS_CSV)
+    for attempt in range(5):
+        try:
+            download_predictions(api, PREDICTIONS_CSV)
+            return
+        except Exception as error:
+            if attempt == 4:
+                raise SystemExit(f'Run finished but the download failed ({error}); run kaggle_pull_predictions.py.')
+            print(f'Download failed ({type(error).__name__}); retrying in {POLL_SECONDS}s', flush=True)
+            time.sleep(POLL_SECONDS)
 
 
 if __name__ == '__main__':
