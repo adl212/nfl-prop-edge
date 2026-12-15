@@ -12,6 +12,7 @@ kaggle_push_projections.py    upload projections.csv, league_projections.json, f
 kaggle_run_notebook.py        start "Save & Run All" on the Kaggle notebook (optionally wait + download)
 kaggle_pull_predictions.py    download projection_predictions.csv from the latest notebook run
 run_pipeline.py               all of the above in order
+rescore_lines.py              reprice a newer board with the week's Kaggle model (no retraining)
 label_projections.py          grade finished lines against nflverse box scores
 calculate_projection_error.py track model hit rates in data/projections_history.csv
 load_mirror_history.py        rebuild + grade past PrizePicks NFL lines from a public daily mirror (data/mirror_*.csv)
@@ -33,6 +34,20 @@ py run_pipeline.py --skip-scrape   # same, using a board pasted into data/league
 Then open `notebooks/prizepicks_probabilities.ipynb` and run it to archive the board and rate the picks.
 Bet the earliest lines: re-scraping replaces `data/league_projections.json`, so run the notebook's archive
 cell (section 1) before scraping again.
+
+### Mid-week line moves
+
+Train once a week; when lines move, rescore instead of re-running Kaggle:
+
+```
+py main.py            # fresh board
+py rescore_lines.py   # same projections, P(over) repriced at the new lines -> data/projection_predictions.csv
+```
+
+The projections stay as of the Kaggle run (the original file is kept as `data/projection_predictions_kaggle.csv`);
+only P(over) changes, using the residual distributions and calibration the run exported (`data/line_models.json`,
+`data/p_over_calibration.json`). A moved line also gets the line-move term, fitted on Kaggle from past lines priced at
+their last pre-game line. Lines the Kaggle run never saw are listed, not priced. After big injury news, re-run the pipeline.
 
 `notebooks/historical_lines.ipynb` analyses the past lines from `load_mirror_history.py` and the walk-forward
 predictions: base rates, line movement, game context, same-game correlations and an entry backtest
