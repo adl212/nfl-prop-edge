@@ -1,0 +1,420 @@
+{
+  "used": true,
+  "train_weeks": [
+    202514,
+    202515,
+    202516,
+    202517,
+    202518,
+    202601,
+    202602,
+    202603,
+    202604,
+    202605,
+    202606,
+    202607,
+    202608,
+    202609
+  ],
+  "holdout_weeks": [
+    202610,
+    202611,
+    202612,
+    202613,
+    202614
+  ],
+  "train_lines": 11577,
+  "holdout_lines": 4331,
+  "train_over_rate": 0.4837177161613544,
+  "calibration_on_train": {
+    "used": true,
+    "intercept_a": 0.041948595291217985,
+    "slope_b": 0.15152732588912843,
+    "penalty": 0.0,
+    "market_penalty": 100.0,
+    "context_penalty": 100.0,
+    "context_terms": {
+      "line_raised_catch": -0.09937676916897958,
+      "line_raised_other": -0.021498123030614217,
+      "line_size": -0.09496248916977422,
+      "division_game": -0.13477243850155488,
+      "big_spread": -0.06679971951312924
+    }
+  },
+  "markets_chosen_on_train": [
+    "Completion Percentage",
+    "Kicking Points",
+    "Receiving Yards",
+    "Receptions",
+    "Rush Attempts",
+    "Rush Yards",
+    "Rush Yards Per Carry",
+    "Sacks Taken"
+  ],
+  "market_table_train": {
+    "Anytime TDs": {
+      "lines": 102,
+      "weeks": 8,
+      "auc": 0.5623040752351097,
+      "auc_low": 0.47232410982410983,
+      "use": false
+    },
+    "Completion Percentage": {
+      "lines": 401,
+      "weeks": 14,
+      "auc": 0.5835323680151266,
+      "auc_low": 0.5336324257425743,
+      "use": true
+    },
+    "FG Made": {
+      "lines": 214,
+      "weeks": 14,
+      "auc": 0.5544467787114846,
+      "auc_low": 0.4782512983703924,
+      "use": false
+    },
+    "INT": {
+      "lines": 231,
+      "weeks": 14,
+      "auc": 0.5166365552544414,
+      "auc_low": 0.4410281090558706,
+      "use": false
+    },
+    "Kicking Points": {
+      "lines": 396,
+      "weeks": 14,
+      "auc": 0.5626362913363606,
+      "auc_low": 0.5075037181815789,
+      "use": true
+    },
+    "Pass Attempts": {
+      "lines": 419,
+      "weeks": 14,
+      "auc": 0.49613912963304446,
+      "auc_low": 0.46344705617664667,
+      "use": false
+    },
+    "Pass Completions": {
+      "lines": 420,
+      "weeks": 14,
+      "auc": 0.49599691547027736,
+      "auc_low": 0.4658315961910013,
+      "use": false
+    },
+    "Pass TDs": {
+      "lines": 135,
+      "weeks": 14,
+      "auc": 0.5004391743522179,
+      "auc_low": 0.410746579320523,
+      "use": false
+    },
+    "Pass Yards": {
+      "lines": 427,
+      "weeks": 14,
+      "auc": 0.5071947194719472,
+      "auc_low": 0.468547719519759,
+      "use": false
+    },
+    "Passer Rating": {
+      "lines": 162,
+      "weeks": 6,
+      "auc": 0.5387851897184822,
+      "auc_low": 0.46887587572111383,
+      "use": false
+    },
+    "Rec Targets": {
+      "lines": 1723,
+      "weeks": 14,
+      "auc": 0.532054138278366,
+      "auc_low": 0.4939993316089646,
+      "use": false
+    },
+    "Receiving Yards": {
+      "lines": 2638,
+      "weeks": 14,
+      "auc": 0.5283126147517221,
+      "auc_low": 0.5128015424206699,
+      "use": true
+    },
+    "Receptions": {
+      "lines": 1494,
+      "weeks": 14,
+      "auc": 0.5214689925265881,
+      "auc_low": 0.500341307983308,
+      "use": true
+    },
+    "Rush Attempts": {
+      "lines": 883,
+      "weeks": 14,
+      "auc": 0.5498654583694172,
+      "auc_low": 0.5195417734361478,
+      "use": true
+    },
+    "Rush Yards": {
+      "lines": 1237,
+      "weeks": 14,
+      "auc": 0.5335827950212699,
+      "auc_low": 0.513495373884142,
+      "use": true
+    },
+    "Rush Yards Per Carry": {
+      "lines": 257,
+      "weeks": 9,
+      "auc": 0.5477575757575758,
+      "auc_low": 0.509071199788633,
+      "use": true
+    },
+    "Sacks Taken": {
+      "lines": 171,
+      "weeks": 13,
+      "auc": 0.6765205091937765,
+      "auc_low": 0.6106940631434454,
+      "use": true
+    }
+  },
+  "top_pick_threshold": 0.0494298376218836,
+  "holdout_raw": {
+    "lines": 4331,
+    "model_hit_rate": 0.5310551835603786,
+    "always_under_hit_rate": 0.5049642114984991,
+    "log_loss": 0.7047552892686374,
+    "log_loss_base_rate": 0.6933542582700849
+  },
+  "holdout_calibrated": {
+    "lines": 4331,
+    "model_hit_rate": 0.5354421611637036,
+    "always_under_hit_rate": 0.5049642114984991,
+    "log_loss": 0.690618286559379,
+    "log_loss_base_rate": 0.6933542582700849
+  },
+  "holdout_chosen_markets": {
+    "lines": 2807,
+    "model_hit_rate": 0.5336658354114713,
+    "always_under_hit_rate": 0.5065906661916637,
+    "log_loss": 0.6910803703012776,
+    "log_loss_base_rate": 0.6932482912140012
+  },
+  "holdout_rejected_markets": {
+    "lines": 1524,
+    "model_hit_rate": 0.5387139107611548,
+    "always_under_hit_rate": 0.5019685039370079,
+    "log_loss": 0.6897671913733494,
+    "log_loss_base_rate": 0.6935494351246955
+  },
+  "holdout_top_picks": {
+    "lines": 562,
+    "model_hit_rate": 0.5516014234875445,
+    "always_under_hit_rate": 0.5160142348754448,
+    "log_loss": 0.6895810861545613,
+    "log_loss_base_rate": 0.69263432524531
+  },
+  "rule_under_above_train_median": {
+    "lines": 1638,
+    "hit_rate": 0.5231990231990231
+  },
+  "holdout_auc_raw": 0.5455760890335701,
+  "model_minus_under_ci": [
+    0.007241606319947334,
+    0.04778636683063949
+  ],
+  "top_picks_hit_ci": [
+    0.5103734439834025,
+    0.5945945945945946
+  ],
+  "by_week": [
+    {
+      "week": 202610,
+      "lines": 838,
+      "model_hit_rate": 0.5477326968973747,
+      "always_under_hit_rate": 0.5143198090692125,
+      "top_picks": 152,
+      "top_hit_rate": 0.5526315789473685
+    },
+    {
+      "week": 202611,
+      "lines": 797,
+      "model_hit_rate": 0.5545796737766625,
+      "always_under_hit_rate": 0.5031367628607277,
+      "top_picks": 112,
+      "top_hit_rate": 0.625
+    },
+    {
+      "week": 202612,
+      "lines": 974,
+      "model_hit_rate": 0.5030800821355236,
+      "always_under_hit_rate": 0.515400410677618,
+      "top_picks": 116,
+      "top_hit_rate": 0.5
+    },
+    {
+      "week": 202613,
+      "lines": 847,
+      "model_hit_rate": 0.5548996458087367,
+      "always_under_hit_rate": 0.5182998819362457,
+      "top_picks": 90,
+      "top_hit_rate": 0.5888888888888889
+    },
+    {
+      "week": 202614,
+      "lines": 875,
+      "model_hit_rate": 0.5234285714285715,
+      "always_under_hit_rate": 0.4731428571428572,
+      "top_picks": 92,
+      "top_hit_rate": 0.4891304347826087
+    }
+  ],
+  "flex5_entries": [
+    {
+      "week": 202610,
+      "entry": 1,
+      "hits": 1,
+      "mean_p": 0.6180899996246264,
+      "profit": -1.0,
+      "legs": [
+        "Emmett Johnson Rush Attempts under 16.5 (miss)",
+        "Trey McBride Receptions under 7.5 (hit)",
+        "Garrett Wilson Receptions under 5.5 (miss)",
+        "Parker Washington Receiving Yards under 68.5 (miss)",
+        "Jordyn Tyson Receptions under 4 (miss)"
+      ]
+    },
+    {
+      "week": 202610,
+      "entry": 2,
+      "hits": 3,
+      "mean_p": 0.5871772400213555,
+      "profit": -0.6,
+      "legs": [
+        "Justin Jefferson Receptions under 6.5 (miss)",
+        "Keenan Allen Receiving Yards over 19.5 (hit)",
+        "Fernando Mendoza Sacks Taken under 2.5 (miss)",
+        "Antonio Williams Receiving Yards under 45.5 (hit)",
+        "Germie Bernard Receiving Yards under 54.5 (hit)"
+      ]
+    },
+    {
+      "week": 202611,
+      "entry": 1,
+      "hits": 3,
+      "mean_p": 0.6052986683902173,
+      "profit": -0.6,
+      "legs": [
+        "David Montgomery Rush Attempts under 14.5 (miss)",
+        "Carnell Tate Receptions under 5.5 (hit)",
+        "Emmett Johnson Rush Attempts under 19.5 (miss)",
+        "Jordan Watkins Receiving Yards over 7.5 (hit)",
+        "Caleb Douglas Receiving Yards under 49.5 (hit)"
+      ]
+    },
+    {
+      "week": 202611,
+      "entry": 2,
+      "hits": 4,
+      "mean_p": 0.5904841176056326,
+      "profit": 1.0,
+      "legs": [
+        "Chase Brown Receptions under 4.5 (miss)",
+        "Saquon Barkley Rush Attempts under 17.5 (hit)",
+        "Jonah Coleman Receiving Yards under 25.5 (hit)",
+        "Jordyn Tyson Receptions under 5.5 (hit)",
+        "Theo Johnson Receiving Yards over 4.5 (hit)"
+      ]
+    },
+    {
+      "week": 202612,
+      "entry": 1,
+      "hits": 3,
+      "mean_p": 0.613226970891351,
+      "profit": -0.6,
+      "legs": [
+        "Chris Rodriguez Jr. Rush Attempts under 18.5 (hit)",
+        "DeVonta Smith Receptions under 5.5 (miss)",
+        "Jack Bech Receiving Yards over 8.5 (miss)",
+        "Mike Evans Receptions under 4 (hit)",
+        "Colston Loveland Receptions under 5.5 (hit)"
+      ]
+    },
+    {
+      "week": 202612,
+      "entry": 2,
+      "hits": 4,
+      "mean_p": 0.5844040266090842,
+      "profit": 1.0,
+      "legs": [
+        "Marlin Klein Receiving Yards over 0.5 (hit)",
+        "Tommy DeVito Sacks Taken under 3.5 (hit)",
+        "Chase Brown Receptions under 4.5 (hit)",
+        "Anthony Richardson Sr. Rush Attempts under 8.5 (miss)",
+        "Ollie Gordon II Rush Attempts under 17.5 (hit)"
+      ]
+    },
+    {
+      "week": 202613,
+      "entry": 1,
+      "hits": 5,
+      "mean_p": 0.6039290192549365,
+      "profit": 9.0,
+      "legs": [
+        "Shedeur Sanders Sacks Taken under 3.5 (hit)",
+        "Devin Singletary Rush Attempts under 15 (hit)",
+        "Emanuel Wilson Rush Yards over 19.5 (hit)",
+        "Jonah Coleman Rush Attempts under 19.5 (hit)",
+        "DeVonta Smith Receptions under 6.5 (hit)"
+      ]
+    },
+    {
+      "week": 202613,
+      "entry": 2,
+      "hits": 3,
+      "mean_p": 0.58569406468832,
+      "profit": -0.6,
+      "legs": [
+        "Spencer Rattler Sacks Taken under 3 (miss)",
+        "Rhamondre Stevenson Rush Attempts under 13.5 (miss)",
+        "Roman Wilson Receiving Yards over 4.5 (hit)",
+        "Van Jefferson Receiving Yards over 8.5 (hit)",
+        "Konata Mumpfield Receiving Yards under 49.5 (hit)"
+      ]
+    },
+    {
+      "week": 202614,
+      "entry": 1,
+      "hits": 2,
+      "mean_p": 0.5974439024047598,
+      "profit": -1.0,
+      "legs": [
+        "Dohnte Meyers Receiving Yards over 0.5 (miss)",
+        "Konata Mumpfield Receiving Yards under 50.5 (hit)",
+        "Jayden Daniels Sacks Taken under 3.5 (hit)",
+        "J.J. McCarthy Sacks Taken under 3.5 (miss)",
+        "Ladd McConkey Receptions under 4.5 (miss)"
+      ]
+    },
+    {
+      "week": 202614,
+      "entry": 2,
+      "hits": 0,
+      "mean_p": 0.5819746427761,
+      "profit": -1.0,
+      "legs": [
+        "Marvin Mims Jr. Receiving Yards over 4.5 (miss)",
+        "Xavier Restrepo Receptions under 3.5 (miss)",
+        "Jake Moody Kicking Points over 4.5 (miss)",
+        "Bo Melton Receiving Yards over 4.5 (miss)",
+        "Rome Odunze Receiving Yards under 57.5 (miss)"
+      ]
+    }
+  ],
+  "flex5_summary": {
+    "entries": 10,
+    "leg_hit_rate": 0.56,
+    "profit_per_entry": 0.56
+  },
+  "line_move": {
+    "term_on_train": 0.0,
+    "used_on_train": false,
+    "holdout_moved_lines": 1791,
+    "log_loss_without": 0.6946140341969674,
+    "log_loss_with": 0.6946140341969674
+  }
+}

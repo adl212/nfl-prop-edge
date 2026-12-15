@@ -1,0 +1,201 @@
+{
+  "holdout_weeks": [
+    202610,
+    202611,
+    202612,
+    202613,
+    202614
+  ],
+  "results": [
+    {
+      "model": "A current calibration",
+      "log_loss": 0.6906946620723106,
+      "hit_rate": 0.5347494804894943,
+      "top_picks": 832,
+      "top_hit_rate": 0.5564903846153846,
+      "top_hit_ci": [
+        0.5244055068836045,
+        0.5905325443786982
+      ],
+      "top_under_share": 0.7908653846153846
+    },
+    {
+      "model": "B + market slopes",
+      "log_loss": 0.691353218181909,
+      "hit_rate": 0.5329023320249365,
+      "top_picks": 862,
+      "top_hit_rate": 0.5522041763341067,
+      "top_hit_ci": [
+        0.5240443896424167,
+        0.5757914970601536
+      ],
+      "top_under_share": 0.7749419953596288
+    },
+    {
+      "model": "C + form and line move",
+      "log_loss": 0.6913190327634039,
+      "hit_rate": 0.5296698222119602,
+      "top_picks": 872,
+      "top_hit_rate": 0.5538990825688074,
+      "top_hit_ci": [
+        0.5326991676575505,
+        0.5764671211928124
+      ],
+      "top_under_share": 0.7672018348623854
+    }
+  ],
+  "coefficients": {
+    "B + market slopes": {
+      "penalties": {
+        "market_intercept": null,
+        "market_slope": 30.0,
+        "extra": 300.0
+      },
+      "leave_one_week_out_log_loss": 0.6904500422840872,
+      "intercept": 0.0179022180286419,
+      "slope": 0.22725438187308225,
+      "market_intercepts": {
+        "Anytime TDs": 0.0,
+        "Completion Percentage": 0.0,
+        "FG Made": 0.0,
+        "Fantasy Score": 0.0,
+        "INT": 0.0,
+        "Kicking Points": 0.0,
+        "Pass Attempts": 0.0,
+        "Pass Completions": 0.0,
+        "Pass TDs": 0.0,
+        "Pass Yards": 0.0,
+        "Pass+Rush Yds": 0.0,
+        "Passer Rating": 0.0,
+        "Rec Targets": 0.0,
+        "Receiving Yards": 0.0,
+        "Receptions": 0.0,
+        "Rush Attempts": 0.0,
+        "Rush TDs": 0.0,
+        "Rush Yards": 0.0,
+        "Rush Yards Per Carry": 0.0,
+        "Rush+Rec Yds": 0.0,
+        "Sacks Taken": 0.0
+      },
+      "market_slopes": {
+        "Anytime TDs": 0.33070377060504885,
+        "Completion Percentage": 0.3770148601500232,
+        "FG Made": 0.2503603120817212,
+        "Fantasy Score": 0.22554572248151486,
+        "INT": 0.19651212742278787,
+        "Kicking Points": 0.32944932636829016,
+        "Pass Attempts": 0.07005791953610915,
+        "Pass Completions": -0.05184062432129552,
+        "Pass TDs": 0.17583495353303089,
+        "Pass Yards": 0.05220760372149519,
+        "Pass+Rush Yds": 0.24224014325805607,
+        "Passer Rating": 0.23550606257628298,
+        "Rec Targets": 0.17602003169745956,
+        "Receiving Yards": 0.16171875947870432,
+        "Receptions": 0.1515039118961522,
+        "Rush Attempts": 0.29127878662366313,
+        "Rush TDs": 0.3088573326825639,
+        "Rush Yards": 0.2542994217267775,
+        "Rush Yards Per Carry": 0.27218600444496777,
+        "Rush+Rec Yds": 0.23641930372811762,
+        "Sacks Taken": 0.48646629721840273
+      },
+      "extra": {
+        "line_raised_catch": -0.08396174165323865,
+        "line_raised_other": -0.011610640523579827,
+        "line_size": -0.04327543022112967,
+        "division_game": -0.10639143481267163,
+        "big_spread": -0.051901691528029315
+      }
+    },
+    "C + form and line move": {
+      "penalties": {
+        "market_intercept": null,
+        "market_slope": 30.0,
+        "extra": 300.0
+      },
+      "leave_one_week_out_log_loss": 0.6906200354536491,
+      "intercept": 0.017980930340580046,
+      "slope": 0.22457880088475182,
+      "market_intercepts": {
+        "Anytime TDs": 0.0,
+        "Completion Percentage": 0.0,
+        "FG Made": 0.0,
+        "Fantasy Score": 0.0,
+        "INT": 0.0,
+        "Kicking Points": 0.0,
+        "Pass Attempts": 0.0,
+        "Pass Completions": 0.0,
+        "Pass TDs": 0.0,
+        "Pass Yards": 0.0,
+        "Pass+Rush Yds": 0.0,
+        "Passer Rating": 0.0,
+        "Rec Targets": 0.0,
+        "Receiving Yards": 0.0,
+        "Receptions": 0.0,
+        "Rush Attempts": 0.0,
+        "Rush TDs": 0.0,
+        "Rush Yards": 0.0,
+        "Rush Yards Per Carry": 0.0,
+        "Rush+Rec Yds": 0.0,
+        "Sacks Taken": 0.0
+      },
+      "market_slopes": {
+        "Anytime TDs": 0.32826777455014,
+        "Completion Percentage": 0.3723220160214703,
+        "FG Made": 0.24782711088862755,
+        "Fantasy Score": 0.22337343766361478,
+        "INT": 0.19379857781875356,
+        "Kicking Points": 0.3256721640143676,
+        "Pass Attempts": 0.0695725314080326,
+        "Pass Completions": -0.052119122801883994,
+        "Pass TDs": 0.17343537156670313,
+        "Pass Yards": 0.0522936952016225,
+        "Pass+Rush Yds": 0.2397599112827521,
+        "Passer Rating": 0.23240034907990062,
+        "Rec Targets": 0.1711374887560303,
+        "Receiving Yards": 0.15794733071177636,
+        "Receptions": 0.1475269833590714,
+        "Rush Attempts": 0.2868801426770107,
+        "Rush TDs": 0.3065270268505825,
+        "Rush Yards": 0.2510629579632084,
+        "Rush Yards Per Carry": 0.2693120606471453,
+        "Rush+Rec Yds": 0.23447207338967596,
+        "Sacks Taken": 0.4846849450171462
+      },
+      "extra": {
+        "form_season": 0.009198359111168763,
+        "form_recent": -0.014493718021246079,
+        "line_move": -0.05814937229216013,
+        "line_raised_catch": -0.07269687363940405,
+        "line_raised_other": -0.0004964876941279299,
+        "line_size": -0.04120969677268501,
+        "division_game": -0.10612723524487747,
+        "big_spread": -0.051818287380890095
+      }
+    }
+  },
+  "market_scale": {
+    "Anytime TDs": 0.7652544960974232,
+    "Completion Percentage": 10.403821675257936,
+    "FG Made": 1.2575863423093265,
+    "Fantasy Score": 7.192109244910599,
+    "INT": 0.7879193260068732,
+    "Kicking Points": 3.750547630814233,
+    "Pass Attempts": 8.787468777666906,
+    "Pass Completions": 6.0078152826932545,
+    "Pass TDs": 1.181755072980523,
+    "Pass Yards": 75.05936562643095,
+    "Pass+Rush Yds": 86.29820392105505,
+    "Passer Rating": 25.127709610602935,
+    "Rec Targets": 2.7050045742003346,
+    "Receiving Yards": 27.085625801111632,
+    "Receptions": 2.1566490246711543,
+    "Rush Attempts": 4.326774476202753,
+    "Rush TDs": 0.8336477394314217,
+    "Rush Yards": 25.876009360818077,
+    "Rush Yards Per Carry": 1.4686418453431813,
+    "Rush+Rec Yds": 32.280713196031535,
+    "Sacks Taken": 1.7705887495756432
+  }
+}

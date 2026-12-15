@@ -6,21 +6,21 @@ projection_id,player_id,allowed_wager_types,line_score,stat_type,odds_type,game_
 18121419,206315,under_or_over,103.5,Rush+Rec Yds,standard,205271,Christian McCaffrey,1210,49ers,RB,SF,SF,LAC,2026-12-17T20:15:00.000-05:00,LAC,Chargers
 18121409,244038,under_or_over,73.5,Rush+Rec Yds,standard,205271,Omarion Hampton,1199,Chargers,RB,LAC,SF,LAC,2026-12-17T20:15:00.000-05:00,SF,49ers
 18120567,206315,under_or_over,65.5,Rush Yards,standard,205271,Christian McCaffrey,1210,49ers,RB,SF,SF,LAC,2026-12-17T20:15:00.000-05:00,LAC,Chargers
-18120583,244038,under_or_over,62.5,Rush Yards,standard,205271,Omarion Hampton,1199,Chargers,RB,LAC,SF,LAC,2026-12-17T20:15:00.000-05:00,SF,49ers
-18121579,211424,under_or_over,58.5,Receiving Yards,standard,205271,Ladd McConkey,1199,Chargers,WR,LAC,SF,LAC,2026-12-17T20:15:00.000-05:00,SF,49ers
+18120583,244038,under_or_over,60.5,Rush Yards,standard,205271,Omarion Hampton,1199,Chargers,RB,LAC,SF,LAC,2026-12-17T20:15:00.000-05:00,SF,49ers
+18121579,211424,under_or_over,59.5,Receiving Yards,standard,205271,Ladd McConkey,1199,Chargers,WR,LAC,SF,LAC,2026-12-17T20:15:00.000-05:00,SF,49ers
 18121571,320180,under_or_over,56.5,Receiving Yards,standard,205271,Mike Evans,1210,49ers,WR,SF,SF,LAC,2026-12-17T20:15:00.000-05:00,LAC,Chargers
-18121462,211086,under_or_over,55.5,Receiving Yards,standard,205271,George Kittle,1210,49ers,TE,SF,SF,LAC,2026-12-17T20:15:00.000-05:00,LAC,Chargers
-18121412,211085,under_or_over,48.5,Rush+Rec Yds,standard,205271,Deebo Samuel Sr.,1210,49ers,WR,SF,SF,LAC,2026-12-17T20:15:00.000-05:00,LAC,Chargers
-18144410,211058,under_or_over,36.5,Longest Completion,standard,205271,Justin Herbert,1199,Chargers,QB,LAC,SF,LAC,2026-12-17T20:15:00.000-05:00,SF,49ers
-18144411,206314,under_or_over,36.5,Longest Completion,standard,205271,Brock Purdy,1210,49ers,QB,SF,SF,LAC,2026-12-17T20:15:00.000-05:00,LAC,Chargers
-18121430,211085,under_or_over,35.5,Receiving Yards,standard,205271,Deebo Samuel Sr.,1210,49ers,WR,SF,SF,LAC,2026-12-17T20:15:00.000-05:00,LAC,Chargers
+18121462,211086,under_or_over,54.5,Receiving Yards,standard,205271,George Kittle,1210,49ers,TE,SF,SF,LAC,2026-12-17T20:15:00.000-05:00,LAC,Chargers
+18121412,211085,under_or_over,47.5,Rush+Rec Yds,standard,205271,Deebo Samuel Sr.,1210,49ers,WR,SF,SF,LAC,2026-12-17T20:15:00.000-05:00,LAC,Chargers
+18144411,206314,under_or_over,37.5,Longest Completion,standard,205271,Brock Purdy,1210,49ers,QB,SF,SF,LAC,2026-12-17T20:15:00.000-05:00,LAC,Chargers
+18144410,211058,under_or_over,35.5,Longest Completion,standard,205271,Justin Herbert,1199,Chargers,QB,LAC,SF,LAC,2026-12-17T20:15:00.000-05:00,SF,49ers
+18121430,211085,under_or_over,34.5,Receiving Yards,standard,205271,Deebo Samuel Sr.,1210,49ers,WR,SF,SF,LAC,2026-12-17T20:15:00.000-05:00,LAC,Chargers
 18121528,206315,under_or_over,33.5,Receiving Yards,standard,205271,Christian McCaffrey,1210,49ers,RB,SF,SF,LAC,2026-12-17T20:15:00.000-05:00,LAC,Chargers
 18120565,336246,under_or_over,31.5,Rush Yards,standard,205271,Kaelon Black,1210,49ers,RB,SF,SF,LAC,2026-12-17T20:15:00.000-05:00,LAC,Chargers
 18144385,206314,under_or_over,30.5,Pass Attempts,standard,205271,Brock Purdy,1210,49ers,QB,SF,SF,LAC,2026-12-17T20:15:00.000-05:00,LAC,Chargers
 18144390,211058,under_or_over,30.5,Pass Attempts,standard,205271,Justin Herbert,1199,Chargers,QB,LAC,SF,LAC,2026-12-17T20:15:00.000-05:00,SF,49ers
 18121456,363538,under_or_over,29.5,Receiving Yards,standard,205271,Keenan Allen,1210,49ers,WR,SF,SF,LAC,2026-12-17T20:15:00.000-05:00,LAC,Chargers
 18120421,211058,under_or_over,25.5,Rush Yards,standard,205271,Justin Herbert,1199,Chargers,QB,LAC,SF,LAC,2026-12-17T20:15:00.000-05:00,SF,49ers
-18121559,336278,under_or_over,24.5,Receiving Yards,standard,205271,David Njoku,1199,Chargers,TE,LAC,SF,LAC,2026-12-17T20:15:00.000-05:00,SF,49ers
+18121559,336278,under_or_over,25.5,Receiving Yards,standard,205271,David Njoku,1199,Chargers,TE,LAC,SF,LAC,2026-12-17T20:15:00.000-05:00,SF,49ers
 18122079,320180,under_or_over,23.5,Longest Reception,standard,205271,Mike Evans,1210,49ers,WR,SF,SF,LAC,2026-12-17T20:15:00.000-05:00,LAC,Chargers
 18121939,206315,under_or_over,22.5,Rush Yards in First 5 Attempts,standard,205271,Christian McCaffrey,1210,49ers,RB,SF,SF,LAC,2026-12-17T20:15:00.000-05:00,LAC,Chargers
 18122075,211086,under_or_over,22.5,Longest Reception,standard,205271,George Kittle,1210,49ers,TE,SF,SF,LAC,2026-12-17T20:15:00.000-05:00,LAC,Chargers
@@ -33,7 +33,7 @@ projection_id,player_id,allowed_wager_types,line_score,stat_type,odds_type,game_
 18144441,211058,under_or_over,18.5,Pass Completions,standard,205271,Justin Herbert,1199,Chargers,QB,LAC,SF,LAC,2026-12-17T20:15:00.000-05:00,SF,49ers
 18121743,211058,under_or_over,16.5,Fantasy Score,standard,205271,Justin Herbert,1199,Chargers,QB,LAC,SF,LAC,2026-12-17T20:15:00.000-05:00,SF,49ers
 18122084,211085,under_or_over,16.5,Longest Reception,standard,205271,Deebo Samuel Sr.,1210,49ers,WR,SF,SF,LAC,2026-12-17T20:15:00.000-05:00,LAC,Chargers
-18166094,244038,under_or_over,16.5,Rush Attempts,standard,205271,Omarion Hampton,1199,Chargers,RB,LAC,SF,LAC,2026-12-17T20:15:00.000-05:00,SF,49ers
+18166094,244038,under_or_over,16.0,Rush Attempts,standard,205271,Omarion Hampton,1199,Chargers,RB,LAC,SF,LAC,2026-12-17T20:15:00.000-05:00,SF,49ers
 18122077,363538,under_or_over,15.5,Longest Reception,standard,205271,Keenan Allen,1210,49ers,WR,SF,SF,LAC,2026-12-17T20:15:00.000-05:00,LAC,Chargers
 18122095,206315,under_or_over,14.5,Longest Reception,standard,205271,Christian McCaffrey,1210,49ers,RB,SF,SF,LAC,2026-12-17T20:15:00.000-05:00,LAC,Chargers
 18133988,206315,under_or_over,14.5,Rush Attempts,standard,205271,Christian McCaffrey,1210,49ers,RB,SF,SF,LAC,2026-12-17T20:15:00.000-05:00,LAC,Chargers
@@ -63,22 +63,23 @@ projection_id,player_id,allowed_wager_types,line_score,stat_type,odds_type,game_
 18121541,211424,under_or_over,4.5,Receptions,standard,205271,Ladd McConkey,1199,Chargers,WR,LAC,SF,LAC,2026-12-17T20:15:00.000-05:00,SF,49ers
 18144486,206314,under_or_over,4.5,Rush Attempts,standard,205271,Brock Purdy,1210,49ers,QB,SF,SF,LAC,2026-12-17T20:15:00.000-05:00,LAC,Chargers
 18121938,206315,under_or_over,4.4,Rush Yards Per Carry,standard,205271,Christian McCaffrey,1210,49ers,RB,SF,SF,LAC,2026-12-17T20:15:00.000-05:00,LAC,Chargers
-18122111,244038,under_or_over,4.0,Rush Yards Per Carry,standard,205271,Omarion Hampton,1199,Chargers,RB,LAC,SF,LAC,2026-12-17T20:15:00.000-05:00,SF,49ers
 18147017,363538,,4.0,Rec Targets,standard,205271,Keenan Allen,1210,49ers,WR,SF,SF,LAC,2026-12-17T20:15:00.000-05:00,LAC,Chargers
 18147018,336278,,4.0,Rec Targets,standard,205271,David Njoku,1199,Chargers,TE,LAC,SF,LAC,2026-12-17T20:15:00.000-05:00,SF,49ers
 18147029,206315,,4.0,Receptions,standard,205271,Christian McCaffrey,1210,49ers,RB,SF,SF,LAC,2026-12-17T20:15:00.000-05:00,LAC,Chargers
 18147030,211086,,4.0,Receptions,standard,205271,George Kittle,1210,49ers,TE,SF,SF,LAC,2026-12-17T20:15:00.000-05:00,LAC,Chargers
 18147032,320180,,4.0,Receptions,standard,205271,Mike Evans,1210,49ers,WR,SF,SF,LAC,2026-12-17T20:15:00.000-05:00,LAC,Chargers
+18122111,244038,under_or_over,3.9,Rush Yards Per Carry,standard,205271,Omarion Hampton,1199,Chargers,RB,LAC,SF,LAC,2026-12-17T20:15:00.000-05:00,SF,49ers
+18121976,211085,under_or_over,3.5,Receptions,standard,205271,Deebo Samuel Sr.,1210,49ers,WR,SF,SF,LAC,2026-12-17T20:15:00.000-05:00,LAC,Chargers
 18147031,363538,,3.0,Receptions,standard,205271,Keenan Allen,1210,49ers,WR,SF,SF,LAC,2026-12-17T20:15:00.000-05:00,LAC,Chargers
 18147020,244038,,2.0,Rec Targets,standard,205271,Omarion Hampton,1199,Chargers,RB,LAC,SF,LAC,2026-12-17T20:15:00.000-05:00,SF,49ers
 18121476,244038,under_or_over,1.5,Receptions,standard,205271,Omarion Hampton,1199,Chargers,RB,LAC,SF,LAC,2026-12-17T20:15:00.000-05:00,SF,49ers
 18152602,211247,over,0.5,Anytime TDs,standard,205507,Jaxon Smith-Njigba,1196,Seahawks,WR,SEA,SEA,PHI,2026-12-19T17:00:00.000-05:00,PHI,Eagles
-18146863,246597,under_or_over,226.5,Pass+Rush Yds,standard,205507,Sam Darnold,1196,Seahawks,QB,SEA,SEA,PHI,2026-12-19T17:00:00.000-05:00,PHI,Eagles
+18146863,246597,under_or_over,227.5,Pass+Rush Yds,standard,205507,Sam Darnold,1196,Seahawks,QB,SEA,SEA,PHI,2026-12-19T17:00:00.000-05:00,PHI,Eagles
 18145195,246597,,218.5,Pass Yards,standard,205507,Sam Darnold,1196,Seahawks,QB,SEA,SEA,PHI,2026-12-19T17:00:00.000-05:00,PHI,Eagles
-18146915,361519,under_or_over,198.5,Pass+Rush Yds,standard,205507,Joe Milton III,1188,Eagles,QB,PHI,SEA,PHI,2026-12-19T17:00:00.000-05:00,SEA,Seahawks
-18146774,361519,under_or_over,175.5,Pass Yards,standard,205507,Joe Milton III,1188,Eagles,QB,PHI,SEA,PHI,2026-12-19T17:00:00.000-05:00,SEA,Seahawks
+18146915,361519,under_or_over,196.5,Pass+Rush Yds,standard,205507,Joe Milton III,1188,Eagles,QB,PHI,SEA,PHI,2026-12-19T17:00:00.000-05:00,SEA,Seahawks
+18146774,361519,under_or_over,173.5,Pass Yards,standard,205507,Joe Milton III,1188,Eagles,QB,PHI,SEA,PHI,2026-12-19T17:00:00.000-05:00,SEA,Seahawks
 18145958,211247,under_or_over,102.5,Receiving Yards,standard,205507,Jaxon Smith-Njigba,1196,Seahawks,WR,SEA,SEA,PHI,2026-12-19T17:00:00.000-05:00,PHI,Eagles
-18154703,211958,under_or_over,91.5,Rush+Rec Yds,standard,205507,Zach Charbonnet,1196,Seahawks,RB,SEA,SEA,PHI,2026-12-19T17:00:00.000-05:00,PHI,Eagles
+18154703,211958,under_or_over,90.5,Rush+Rec Yds,standard,205507,Zach Charbonnet,1196,Seahawks,RB,SEA,SEA,PHI,2026-12-19T17:00:00.000-05:00,PHI,Eagles
 18145350,211958,over,73.5,Rush Yards,standard,205507,Zach Charbonnet,1196,Seahawks,RB,SEA,SEA,PHI,2026-12-19T17:00:00.000-05:00,PHI,Eagles
 18145961,210339,over,57.5,Receiving Yards,standard,205507,DeVonta Smith,1188,Eagles,WR,PHI,SEA,PHI,2026-12-19T17:00:00.000-05:00,SEA,Seahawks
 18145351,206302,over,47.5,Rush Yards,standard,205507,Saquon Barkley,1188,Eagles,RB,PHI,SEA,PHI,2026-12-19T17:00:00.000-05:00,SEA,Seahawks
@@ -100,22 +101,23 @@ projection_id,player_id,allowed_wager_types,line_score,stat_type,odds_type,game_
 18146694,361519,under_or_over,16.5,Pass Completions,standard,205507,Joe Milton III,1188,Eagles,QB,PHI,SEA,PHI,2026-12-19T17:00:00.000-05:00,SEA,Seahawks
 18146740,277137,under_or_over,16.5,Receiving Yards,standard,205507,Rashid Shaheed,1196,Seahawks,WR,SEA,SEA,PHI,2026-12-19T17:00:00.000-05:00,PHI,Eagles
 18146768,211958,under_or_over,15.5,Longest Rush,standard,205507,Zach Charbonnet,1196,Seahawks,RB,SEA,SEA,PHI,2026-12-19T17:00:00.000-05:00,PHI,Eagles
-18146814,320257,under_or_over,15.5,Longest Reception,standard,205507,Makai Lemon,1188,Eagles,WR,PHI,SEA,PHI,2026-12-19T17:00:00.000-05:00,SEA,Seahawks
 18154719,211958,under_or_over,15.5,Fantasy Score,standard,205507,Zach Charbonnet,1196,Seahawks,RB,SEA,SEA,PHI,2026-12-19T17:00:00.000-05:00,PHI,Eagles
+18146814,320257,under_or_over,14.5,Longest Reception,standard,205507,Makai Lemon,1188,Eagles,WR,PHI,SEA,PHI,2026-12-19T17:00:00.000-05:00,SEA,Seahawks
 18146847,206302,under_or_over,13.5,Rush Attempts,standard,205507,Saquon Barkley,1188,Eagles,RB,PHI,SEA,PHI,2026-12-19T17:00:00.000-05:00,SEA,Seahawks
 18146724,210338,under_or_over,12.5,Longest Reception,standard,205507,Dallas Goedert,1188,Eagles,TE,PHI,SEA,PHI,2026-12-19T17:00:00.000-05:00,SEA,Seahawks
 18146730,246593,under_or_over,12.5,Longest Reception,standard,205507,Cooper Kupp,1196,Seahawks,WR,SEA,SEA,PHI,2026-12-19T17:00:00.000-05:00,PHI,Eagles
 18146746,211958,under_or_over,12.5,Receiving Yards,standard,205507,Zach Charbonnet,1196,Seahawks,RB,SEA,SEA,PHI,2026-12-19T17:00:00.000-05:00,PHI,Eagles
 18146802,277137,under_or_over,12.5,Longest Reception,standard,205507,Rashid Shaheed,1196,Seahawks,WR,SEA,SEA,PHI,2026-12-19T17:00:00.000-05:00,PHI,Eagles
+18146835,206302,under_or_over,12.5,Longest Rush,standard,205507,Saquon Barkley,1188,Eagles,RB,PHI,SEA,PHI,2026-12-19T17:00:00.000-05:00,SEA,Seahawks
 18146907,215430,under_or_over,12.5,Longest Reception,standard,205507,AJ Barner,1196,Seahawks,TE,SEA,SEA,PHI,2026-12-19T17:00:00.000-05:00,PHI,Eagles
 18154745,210339,under_or_over,12.0,Fantasy Score,standard,205507,DeVonta Smith,1188,Eagles,WR,PHI,SEA,PHI,2026-12-19T17:00:00.000-05:00,SEA,Seahawks
-18146835,206302,under_or_over,11.5,Longest Rush,standard,205507,Saquon Barkley,1188,Eagles,RB,PHI,SEA,PHI,2026-12-19T17:00:00.000-05:00,SEA,Seahawks
 18146698,361519,under_or_over,9.5,Longest Rush,standard,205507,Joe Milton III,1188,Eagles,QB,PHI,SEA,PHI,2026-12-19T17:00:00.000-05:00,SEA,Seahawks
 18153359,336243,under_or_over,9.5,Longest Rush,standard,205507,Emanuel Wilson,1196,Seahawks,RB,SEA,SEA,PHI,2026-12-19T17:00:00.000-05:00,PHI,Eagles
 18157603,211247,,9.5,Rec Targets,standard,205507,Jaxon Smith-Njigba,1196,Seahawks,WR,SEA,SEA,PHI,2026-12-19T17:00:00.000-05:00,PHI,Eagles
 18146756,211958,under_or_over,8.5,Longest Reception,standard,205507,Zach Charbonnet,1196,Seahawks,RB,SEA,SEA,PHI,2026-12-19T17:00:00.000-05:00,PHI,Eagles
 18157604,210339,,8.5,Rec Targets,standard,205507,DeVonta Smith,1188,Eagles,WR,PHI,SEA,PHI,2026-12-19T17:00:00.000-05:00,SEA,Seahawks
 18145962,206302,,7.5,Receiving Yards,standard,205507,Saquon Barkley,1188,Eagles,RB,PHI,SEA,PHI,2026-12-19T17:00:00.000-05:00,SEA,Seahawks
+18153355,336243,under_or_over,7.5,Rush Attempts,standard,205507,Emanuel Wilson,1196,Seahawks,RB,SEA,SEA,PHI,2026-12-19T17:00:00.000-05:00,PHI,Eagles
 18157601,211247,,7.0,Receptions,standard,205507,Jaxon Smith-Njigba,1196,Seahawks,WR,SEA,SEA,PHI,2026-12-19T17:00:00.000-05:00,PHI,Eagles
 18154708,215430,under_or_over,6.5,Fantasy Score,standard,205507,AJ Barner,1196,Seahawks,TE,SEA,SEA,PHI,2026-12-19T17:00:00.000-05:00,PHI,Eagles
 18145171,246597,,5.5,Rush Yards,standard,205507,Sam Darnold,1196,Seahawks,QB,SEA,SEA,PHI,2026-12-19T17:00:00.000-05:00,PHI,Eagles
@@ -127,12 +129,13 @@ projection_id,player_id,allowed_wager_types,line_score,stat_type,odds_type,game_
 18154714,277137,under_or_over,4.5,Fantasy Score,standard,205507,Rashid Shaheed,1196,Seahawks,WR,SEA,SEA,PHI,2026-12-19T17:00:00.000-05:00,PHI,Eagles
 18146748,206302,under_or_over,3.5,Longest Reception,standard,205507,Saquon Barkley,1188,Eagles,RB,PHI,SEA,PHI,2026-12-19T17:00:00.000-05:00,SEA,Seahawks
 18146734,215430,under_or_over,2.5,Receptions,standard,205507,AJ Barner,1196,Seahawks,TE,SEA,SEA,PHI,2026-12-19T17:00:00.000-05:00,PHI,Eagles
+18153361,336243,under_or_over,0.5,Receptions,standard,205507,Emanuel Wilson,1196,Seahawks,RB,SEA,SEA,PHI,2026-12-19T17:00:00.000-05:00,PHI,Eagles
 18153524,336243,under_or_over,0.5,Longest Reception,standard,205507,Emanuel Wilson,1196,Seahawks,RB,SEA,SEA,PHI,2026-12-19T17:00:00.000-05:00,PHI,Eagles
 18164594,336243,under_or_over,0.5,Receiving Yards,standard,205507,Emanuel Wilson,1196,Seahawks,RB,SEA,SEA,PHI,2026-12-19T17:00:00.000-05:00,PHI,Eagles
 18145861,205163,under_or_over,300.5,Pass+Rush Yds,standard,205948,Josh Allen,1191,Bills,QB,BUF,CHI,BUF,2026-12-19T20:20:00.000-05:00,CHI,Bears
-18145840,210552,under_or_over,266.5,Pass+Rush Yds,standard,205948,Caleb Williams,104,Bears,QB,CHI,CHI,BUF,2026-12-19T20:20:00.000-05:00,BUF,Bills
-18144531,205163,under_or_over,252.5,Pass Yards,standard,205948,Josh Allen,1191,Bills,QB,BUF,CHI,BUF,2026-12-19T20:20:00.000-05:00,CHI,Bears
-18144446,210552,under_or_over,247.5,Pass Yards,standard,205948,Caleb Williams,104,Bears,QB,CHI,CHI,BUF,2026-12-19T20:20:00.000-05:00,BUF,Bills
+18145840,210552,under_or_over,267.5,Pass+Rush Yds,standard,205948,Caleb Williams,104,Bears,QB,CHI,CHI,BUF,2026-12-19T20:20:00.000-05:00,BUF,Bills
+18144446,210552,under_or_over,256.5,Pass Yards,standard,205948,Caleb Williams,104,Bears,QB,CHI,CHI,BUF,2026-12-19T20:20:00.000-05:00,BUF,Bills
+18144531,205163,under_or_over,255.5,Pass Yards,standard,205948,Josh Allen,1191,Bills,QB,BUF,CHI,BUF,2026-12-19T20:20:00.000-05:00,CHI,Bears
 18145525,210711,under_or_over,99.5,Rush+Rec Yds,standard,205948,James Cook III,1191,Bills,RB,BUF,CHI,BUF,2026-12-19T20:20:00.000-05:00,CHI,Bears
 18145242,210711,under_or_over,89.5,Rush Yards,standard,205948,James Cook III,1191,Bills,RB,BUF,CHI,BUF,2026-12-19T20:20:00.000-05:00,CHI,Bears
 18145422,210665,under_or_over,67.5,Rush+Rec Yds,standard,205948,D'Andre Swift,104,Bears,RB,CHI,CHI,BUF,2026-12-19T20:20:00.000-05:00,BUF,Bills
@@ -148,7 +151,7 @@ projection_id,player_id,allowed_wager_types,line_score,stat_type,odds_type,game_
 18145916,205163,under_or_over,41.5,Longest Completion,standard,205948,Josh Allen,1191,Bills,QB,BUF,CHI,BUF,2026-12-19T20:20:00.000-05:00,CHI,Bears
 18145896,210552,under_or_over,36.5,Longest Completion,standard,205948,Caleb Williams,104,Bears,QB,CHI,CHI,BUF,2026-12-19T20:20:00.000-05:00,BUF,Bills
 18145846,210552,under_or_over,34.5,Pass Attempts,standard,205948,Caleb Williams,104,Bears,QB,CHI,CHI,BUF,2026-12-19T20:20:00.000-05:00,BUF,Bills
-18145853,205163,under_or_over,31.5,Pass Attempts,standard,205948,Josh Allen,1191,Bills,QB,BUF,CHI,BUF,2026-12-19T20:20:00.000-05:00,CHI,Bears
+18145853,205163,under_or_over,30.5,Pass Attempts,standard,205948,Josh Allen,1191,Bills,QB,BUF,CHI,BUF,2026-12-19T20:20:00.000-05:00,CHI,Bears
 18145924,336734,under_or_over,26.5,Receiving Yards,standard,205948,Kalif Raymond,104,Bears,WR,CHI,CHI,BUF,2026-12-19T20:20:00.000-05:00,BUF,Bills
 18145929,211241,under_or_over,25.5,Longest Reception,standard,205948,Rome Odunze,104,Bears,WR,CHI,CHI,BUF,2026-12-19T20:20:00.000-05:00,BUF,Bills
 18145906,320271,under_or_over,23.5,Longest Reception,standard,205948,DJ Moore,1191,Bills,WR,BUF,CHI,BUF,2026-12-19T20:20:00.000-05:00,CHI,Bears
@@ -157,9 +160,9 @@ projection_id,player_id,allowed_wager_types,line_score,stat_type,odds_type,game_
 18145930,246526,under_or_over,21.5,Longest Reception,standard,205948,Luther Burden III,104,Bears,WR,CHI,CHI,BUF,2026-12-19T20:20:00.000-05:00,BUF,Bills
 18145952,205163,under_or_over,20.5,Pass Completions,standard,205948,Josh Allen,1191,Bills,QB,BUF,CHI,BUF,2026-12-19T20:20:00.000-05:00,CHI,Bears
 18145905,211117,under_or_over,19.5,Longest Reception,standard,205948,Dalton Kincaid,1191,Bills,TE,BUF,CHI,BUF,2026-12-19T20:20:00.000-05:00,CHI,Bears
+18145515,212045,under_or_over,18.5,Receiving Yards,standard,205948,Keon Coleman,1191,Bills,WR,BUF,CHI,BUF,2026-12-19T20:20:00.000-05:00,CHI,Bears
 18145939,210711,under_or_over,18.5,Rush Attempts,standard,205948,James Cook III,1191,Bills,RB,BUF,CHI,BUF,2026-12-19T20:20:00.000-05:00,CHI,Bears
 18145193,210552,under_or_over,17.5,Rush Yards,standard,205948,Caleb Williams,104,Bears,QB,CHI,CHI,BUF,2026-12-19T20:20:00.000-05:00,BUF,Bills
-18145515,212045,under_or_over,17.5,Receiving Yards,standard,205948,Keon Coleman,1191,Bills,WR,BUF,CHI,BUF,2026-12-19T20:20:00.000-05:00,CHI,Bears
 18145583,210711,under_or_over,17.0,Fantasy Score,standard,205948,James Cook III,1191,Bills,RB,BUF,CHI,BUF,2026-12-19T20:20:00.000-05:00,CHI,Bears
 18145419,210665,under_or_over,16.5,Receiving Yards,standard,205948,D'Andre Swift,104,Bears,RB,CHI,CHI,BUF,2026-12-19T20:20:00.000-05:00,BUF,Bills
 18145524,212778,under_or_over,16.5,Receiving Yards,standard,205948,Ty Johnson,1191,Bills,RB,BUF,CHI,BUF,2026-12-19T20:20:00.000-05:00,CHI,Bears
@@ -175,29 +178,27 @@ projection_id,player_id,allowed_wager_types,line_score,stat_type,odds_type,game_
 18145768,210665,under_or_over,12.0,Fantasy Score,standard,205948,D'Andre Swift,104,Bears,RB,CHI,CHI,BUF,2026-12-19T20:20:00.000-05:00,BUF,Bills
 18145447,211112,under_or_over,11.5,Fantasy Score,standard,205948,Khalil Shakir,1191,Bills,WR,BUF,CHI,BUF,2026-12-19T20:20:00.000-05:00,CHI,Bears
 18145522,211930,under_or_over,11.5,Receiving Yards,standard,205948,Dawson Knox,1191,Bills,TE,BUF,CHI,BUF,2026-12-19T20:20:00.000-05:00,CHI,Bears
-18152130,210665,under_or_over,11.5,Rush Attempts,standard,205948,D'Andre Swift,104,Bears,RB,CHI,CHI,BUF,2026-12-19T20:20:00.000-05:00,BUF,Bills
 18145890,212778,under_or_over,10.5,Longest Reception,standard,205948,Ty Johnson,1191,Bills,RB,BUF,CHI,BUF,2026-12-19T20:20:00.000-05:00,CHI,Bears
 18154538,246525,under_or_over,10.5,Rush Attempts,standard,205948,Kyle Monangai,104,Bears,RB,CHI,CHI,BUF,2026-12-19T20:20:00.000-05:00,BUF,Bills
 18145453,211117,under_or_over,9.5,Fantasy Score,standard,205948,Dalton Kincaid,1191,Bills,TE,BUF,CHI,BUF,2026-12-19T20:20:00.000-05:00,CHI,Bears
 18145923,211930,under_or_over,9.5,Longest Reception,standard,205948,Dawson Knox,1191,Bills,TE,BUF,CHI,BUF,2026-12-19T20:20:00.000-05:00,CHI,Bears
 18145941,210552,under_or_over,9.5,Longest Rush,standard,205948,Caleb Williams,104,Bears,QB,CHI,CHI,BUF,2026-12-19T20:20:00.000-05:00,BUF,Bills
-18145967,210711,under_or_over,9.5,Receiving Yards,standard,205948,James Cook III,1191,Bills,RB,BUF,CHI,BUF,2026-12-19T20:20:00.000-05:00,CHI,Bears
 18147690,210665,under_or_over,9.5,Longest Reception,standard,205948,D'Andre Swift,104,Bears,RB,CHI,CHI,BUF,2026-12-19T20:20:00.000-05:00,BUF,Bills
 18145435,246525,under_or_over,9.0,Fantasy Score,standard,205948,Kyle Monangai,104,Bears,RB,CHI,CHI,BUF,2026-12-19T20:20:00.000-05:00,BUF,Bills
+18145516,210711,under_or_over,8.5,Receiving Yards,standard,205948,James Cook III,1191,Bills,RB,BUF,CHI,BUF,2026-12-19T20:20:00.000-05:00,CHI,Bears
 18152127,205163,under_or_over,8.0,Rush Attempts,standard,205948,Josh Allen,1191,Bills,QB,BUF,CHI,BUF,2026-12-19T20:20:00.000-05:00,CHI,Bears
 18145418,246525,under_or_over,7.5,Receiving Yards,standard,205948,Kyle Monangai,104,Bears,RB,CHI,CHI,BUF,2026-12-19T20:20:00.000-05:00,BUF,Bills
 18145918,210711,under_or_over,7.5,Longest Reception,standard,205948,James Cook III,1191,Bills,RB,BUF,CHI,BUF,2026-12-19T20:20:00.000-05:00,CHI,Bears
 18152381,320271,,7.5,Rec Targets,standard,205948,DJ Moore,1191,Bills,WR,BUF,CHI,BUF,2026-12-19T20:20:00.000-05:00,CHI,Bears
 18152387,211241,,7.5,Rec Targets,standard,205948,Rome Odunze,104,Bears,WR,CHI,CHI,BUF,2026-12-19T20:20:00.000-05:00,BUF,Bills
 18164534,207089,under_or_over,7.5,Kicking Points,standard,205948,Tyler Bass,1191,Bills,K,BUF,CHI,BUF,2026-12-19T20:20:00.000-05:00,CHI,Bears
-18164535,211162,under_or_over,7.5,Kicking Points,standard,205948,Cairo Santos,104,Bears,K,CHI,CHI,BUF,2026-12-19T20:20:00.000-05:00,BUF,Bills
 18147698,246525,under_or_over,6.5,Longest Reception,standard,205948,Kyle Monangai,104,Bears,RB,CHI,CHI,BUF,2026-12-19T20:20:00.000-05:00,BUF,Bills
 18152386,246526,,6.5,Rec Targets,standard,205948,Luther Burden III,104,Bears,WR,CHI,CHI,BUF,2026-12-19T20:20:00.000-05:00,BUF,Bills
 18152383,211112,,6.0,Rec Targets,standard,205948,Khalil Shakir,1191,Bills,WR,BUF,CHI,BUF,2026-12-19T20:20:00.000-05:00,CHI,Bears
+18145520,207087,under_or_over,5.5,Receiving Yards,standard,205948,Tyrell Shavers,1191,Bills,WR,BUF,CHI,BUF,2026-12-19T20:20:00.000-05:00,CHI,Bears
+18152206,207087,under_or_over,5.5,Longest Reception,standard,205948,Tyrell Shavers,1191,Bills,WR,BUF,CHI,BUF,2026-12-19T20:20:00.000-05:00,CHI,Bears
 18145416,246526,under_or_over,4.5,Receptions,standard,205948,Luther Burden III,104,Bears,WR,CHI,CHI,BUF,2026-12-19T20:20:00.000-05:00,BUF,Bills
 18145417,211241,under_or_over,4.5,Receptions,standard,205948,Rome Odunze,104,Bears,WR,CHI,CHI,BUF,2026-12-19T20:20:00.000-05:00,BUF,Bills
-18145520,207087,under_or_over,4.5,Receiving Yards,standard,205948,Tyrell Shavers,1191,Bills,WR,BUF,CHI,BUF,2026-12-19T20:20:00.000-05:00,CHI,Bears
-18152206,207087,under_or_over,4.5,Longest Reception,standard,205948,Tyrell Shavers,1191,Bills,WR,BUF,CHI,BUF,2026-12-19T20:20:00.000-05:00,CHI,Bears
 18152379,211117,,4.5,Rec Targets,standard,205948,Dalton Kincaid,1191,Bills,TE,BUF,CHI,BUF,2026-12-19T20:20:00.000-05:00,CHI,Bears
 18145526,212045,under_or_over,4.0,Fantasy Score,standard,205948,Keon Coleman,1191,Bills,WR,BUF,CHI,BUF,2026-12-19T20:20:00.000-05:00,CHI,Bears
 18145425,211117,under_or_over,3.5,Receptions,standard,205948,Dalton Kincaid,1191,Bills,TE,BUF,CHI,BUF,2026-12-19T20:20:00.000-05:00,CHI,Bears
@@ -208,6 +209,7 @@ projection_id,player_id,allowed_wager_types,line_score,stat_type,odds_type,game_
 18145880,207085,under_or_over,2.5,Rush Yards,standard,205948,Ray Davis,1191,Bills,RB,BUF,CHI,BUF,2026-12-19T20:20:00.000-05:00,CHI,Bears
 18145882,212778,under_or_over,2.5,Rush Yards,standard,205948,Ty Johnson,1191,Bills,RB,BUF,CHI,BUF,2026-12-19T20:20:00.000-05:00,CHI,Bears
 18147701,212778,under_or_over,2.5,Longest Rush,standard,205948,Ty Johnson,1191,Bills,RB,BUF,CHI,BUF,2026-12-19T20:20:00.000-05:00,CHI,Bears
+18152364,207085,under_or_over,2.5,Longest Rush,standard,205948,Ray Davis,1191,Bills,RB,BUF,CHI,BUF,2026-12-19T20:20:00.000-05:00,CHI,Bears
 18152380,211930,,2.5,Rec Targets,standard,205948,Dawson Knox,1191,Bills,TE,BUF,CHI,BUF,2026-12-19T20:20:00.000-05:00,CHI,Bears
 18152382,212045,,2.5,Rec Targets,standard,205948,Keon Coleman,1191,Bills,WR,BUF,CHI,BUF,2026-12-19T20:20:00.000-05:00,CHI,Bears
 18152384,212778,,2.5,Rec Targets,standard,205948,Ty Johnson,1191,Bills,RB,BUF,CHI,BUF,2026-12-19T20:20:00.000-05:00,CHI,Bears
@@ -216,30 +218,29 @@ projection_id,player_id,allowed_wager_types,line_score,stat_type,odds_type,game_
 18145521,210711,under_or_over,1.5,Receptions,standard,205948,James Cook III,1191,Bills,RB,BUF,CHI,BUF,2026-12-19T20:20:00.000-05:00,CHI,Bears
 18145527,207087,under_or_over,1.5,Fantasy Score,standard,205948,Tyrell Shavers,1191,Bills,WR,BUF,CHI,BUF,2026-12-19T20:20:00.000-05:00,CHI,Bears
 18164540,207089,under_or_over,1.5,FG Made,standard,205948,Tyler Bass,1191,Bills,K,BUF,CHI,BUF,2026-12-19T20:20:00.000-05:00,CHI,Bears
-18165276,211162,under_or_over,1.5,FG Made,standard,205948,Cairo Santos,104,Bears,K,CHI,CHI,BUF,2026-12-19T20:20:00.000-05:00,BUF,Bills
 18145517,207087,under_or_over,0.5,Receptions,standard,205948,Tyrell Shavers,1191,Bills,WR,BUF,CHI,BUF,2026-12-19T20:20:00.000-05:00,CHI,Bears
 18147689,205163,under_or_over,0.5,INT,standard,205948,Josh Allen,1191,Bills,QB,BUF,CHI,BUF,2026-12-19T20:20:00.000-05:00,CHI,Bears
-18150300,246529,under_or_over,258.5,Pass+Rush Yds,standard,206114,Cam Ward,1197,Titans,QB,TEN,IND,TEN,2026-12-20T13:00:00.000-05:00,IND,Colts
+18150300,246529,under_or_over,257.5,Pass+Rush Yds,standard,206114,Cam Ward,1197,Titans,QB,TEN,IND,TEN,2026-12-20T13:00:00.000-05:00,IND,Colts
 18150254,210836,under_or_over,246.5,Pass+Rush Yds,standard,206114,Anthony Richardson Sr.,1195,Colts,QB,IND,IND,TEN,2026-12-20T13:00:00.000-05:00,TEN,Titans
 18145197,246529,,231.5,Pass Yards,standard,206114,Cam Ward,1197,Titans,QB,TEN,IND,TEN,2026-12-20T13:00:00.000-05:00,IND,Colts
-18145196,210836,,180.5,Pass Yards,standard,206114,Anthony Richardson Sr.,1195,Colts,QB,IND,IND,TEN,2026-12-20T13:00:00.000-05:00,TEN,Titans
+18145196,210836,under_or_over,194.5,Pass Yards,standard,206114,Anthony Richardson Sr.,1195,Colts,QB,IND,IND,TEN,2026-12-20T13:00:00.000-05:00,TEN,Titans
 18145352,206321,,80.5,Rush Yards,standard,206114,Jonathan Taylor,1195,Colts,RB,IND,IND,TEN,2026-12-20T13:00:00.000-05:00,TEN,Titans
 18145353,210676,,75.5,Rush Yards,standard,206114,Tony Pollard,1197,Titans,RB,TEN,IND,TEN,2026-12-20T13:00:00.000-05:00,IND,Colts
 18145970,320254,over,75.5,Receiving Yards,standard,206114,Carnell Tate,1197,Titans,WR,TEN,IND,TEN,2026-12-20T13:00:00.000-05:00,IND,Colts
 18145172,210836,,45.5,Rush Yards,standard,206114,Anthony Richardson Sr.,1195,Colts,QB,IND,IND,TEN,2026-12-20T13:00:00.000-05:00,TEN,Titans
 18145969,246563,,40.5,Receiving Yards,standard,206114,Tyler Warren,1195,Colts,TE,IND,IND,TEN,2026-12-20T13:00:00.000-05:00,TEN,Titans
 18150130,246529,under_or_over,34.5,Pass Attempts,standard,206114,Cam Ward,1197,Titans,QB,TEN,IND,TEN,2026-12-20T13:00:00.000-05:00,IND,Colts
+18150241,210836,under_or_over,34.5,Longest Completion,standard,206114,Anthony Richardson Sr.,1195,Colts,QB,IND,IND,TEN,2026-12-20T13:00:00.000-05:00,TEN,Titans
 18150207,246529,under_or_over,33.5,Longest Completion,standard,206114,Cam Ward,1197,Titans,QB,TEN,IND,TEN,2026-12-20T13:00:00.000-05:00,IND,Colts
-18150241,210836,under_or_over,33.5,Longest Completion,standard,206114,Anthony Richardson Sr.,1195,Colts,QB,IND,IND,TEN,2026-12-20T13:00:00.000-05:00,TEN,Titans
 18150205,253599,under_or_over,31.5,Receiving Yards,standard,206114,Xavier Restrepo,1197,Titans,WR,TEN,IND,TEN,2026-12-20T13:00:00.000-05:00,IND,Colts
-18150288,247909,under_or_over,30.5,Receiving Yards,standard,206114,Laquon Treadwell,1195,Colts,WR,IND,IND,TEN,2026-12-20T13:00:00.000-05:00,TEN,Titans
+18150288,247909,under_or_over,31.5,Receiving Yards,standard,206114,Laquon Treadwell,1195,Colts,WR,IND,IND,TEN,2026-12-20T13:00:00.000-05:00,TEN,Titans
 18150281,216960,under_or_over,28.5,Receiving Yards,standard,206114,Anthony Gould,1195,Colts,WR,IND,IND,TEN,2026-12-20T13:00:00.000-05:00,TEN,Titans
-18150349,249803,under_or_over,28.5,Receiving Yards,standard,206114,Elic Ayomanor,1197,Titans,WR,TEN,IND,TEN,2026-12-20T13:00:00.000-05:00,IND,Colts
 18150146,210836,under_or_over,27.5,Pass Attempts,standard,206114,Anthony Richardson Sr.,1195,Colts,QB,IND,IND,TEN,2026-12-20T13:00:00.000-05:00,TEN,Titans
+18150349,249803,under_or_over,27.5,Receiving Yards,standard,206114,Elic Ayomanor,1197,Titans,WR,TEN,IND,TEN,2026-12-20T13:00:00.000-05:00,IND,Colts
 18150261,261862,under_or_over,26.5,Receiving Yards,standard,206114,Gunnar Helm,1197,Titans,TE,TEN,IND,TEN,2026-12-20T13:00:00.000-05:00,IND,Colts
 18150277,320254,under_or_over,24.5,Longest Reception,standard,206114,Carnell Tate,1197,Titans,WR,TEN,IND,TEN,2026-12-20T13:00:00.000-05:00,IND,Colts
+18150266,206321,under_or_over,22.5,Receiving Yards,standard,206114,Jonathan Taylor,1195,Colts,RB,IND,IND,TEN,2026-12-20T13:00:00.000-05:00,TEN,Titans
 18150319,246529,under_or_over,22.5,Pass Completions,standard,206114,Cam Ward,1197,Titans,QB,TEN,IND,TEN,2026-12-20T13:00:00.000-05:00,IND,Colts
-18150266,206321,under_or_over,21.5,Receiving Yards,standard,206114,Jonathan Taylor,1195,Colts,RB,IND,IND,TEN,2026-12-20T13:00:00.000-05:00,TEN,Titans
 18150196,206321,under_or_over,19.5,Rush Attempts,standard,206114,Jonathan Taylor,1195,Colts,RB,IND,IND,TEN,2026-12-20T13:00:00.000-05:00,TEN,Titans
 18150092,206321,under_or_over,17.5,Longest Rush,standard,206114,Jonathan Taylor,1195,Colts,RB,IND,IND,TEN,2026-12-20T13:00:00.000-05:00,TEN,Titans
 18150313,247909,under_or_over,17.5,Longest Reception,standard,206114,Laquon Treadwell,1195,Colts,WR,IND,IND,TEN,2026-12-20T13:00:00.000-05:00,TEN,Titans
@@ -250,12 +251,12 @@ projection_id,player_id,allowed_wager_types,line_score,stat_type,odds_type,game_
 18145971,210676,,16.5,Receiving Yards,standard,206114,Tony Pollard,1197,Titans,RB,TEN,IND,TEN,2026-12-20T13:00:00.000-05:00,IND,Colts
 18150148,216960,under_or_over,16.5,Longest Reception,standard,206114,Anthony Gould,1195,Colts,WR,IND,IND,TEN,2026-12-20T13:00:00.000-05:00,TEN,Titans
 18150198,210676,under_or_over,16.5,Longest Rush,standard,206114,Tony Pollard,1197,Titans,RB,TEN,IND,TEN,2026-12-20T13:00:00.000-05:00,IND,Colts
+18150101,210836,under_or_over,15.5,Longest Rush,standard,206114,Anthony Richardson Sr.,1195,Colts,QB,IND,IND,TEN,2026-12-20T13:00:00.000-05:00,TEN,Titans
 18150228,249803,under_or_over,15.5,Longest Reception,standard,206114,Elic Ayomanor,1197,Titans,WR,TEN,IND,TEN,2026-12-20T13:00:00.000-05:00,IND,Colts
-18150101,210836,under_or_over,14.5,Longest Rush,standard,206114,Anthony Richardson Sr.,1195,Colts,QB,IND,IND,TEN,2026-12-20T13:00:00.000-05:00,TEN,Titans
 18150248,253599,under_or_over,14.5,Longest Reception,standard,206114,Xavier Restrepo,1197,Titans,WR,TEN,IND,TEN,2026-12-20T13:00:00.000-05:00,IND,Colts
-18150362,338102,under_or_over,14.5,Receiving Yards,standard,206114,Deion Burks,1195,Colts,WR,IND,IND,TEN,2026-12-20T13:00:00.000-05:00,TEN,Titans
 18150244,261862,under_or_over,13.5,Longest Reception,standard,206114,Gunnar Helm,1197,Titans,TE,TEN,IND,TEN,2026-12-20T13:00:00.000-05:00,IND,Colts
-18150144,210631,under_or_over,12.5,Receiving Yards,standard,206114,Calvin Ridley,1197,Titans,WR,TEN,IND,TEN,2026-12-20T13:00:00.000-05:00,IND,Colts
+18150362,338102,under_or_over,13.5,Receiving Yards,standard,206114,Deion Burks,1195,Colts,WR,IND,IND,TEN,2026-12-20T13:00:00.000-05:00,TEN,Titans
+18150144,210631,under_or_over,11.5,Receiving Yards,standard,206114,Calvin Ridley,1197,Titans,WR,TEN,IND,TEN,2026-12-20T13:00:00.000-05:00,IND,Colts
 18150290,206321,under_or_over,11.5,Longest Reception,standard,206114,Jonathan Taylor,1195,Colts,RB,IND,IND,TEN,2026-12-20T13:00:00.000-05:00,TEN,Titans
 18150298,338102,under_or_over,11.5,Longest Reception,standard,206114,Deion Burks,1195,Colts,WR,IND,IND,TEN,2026-12-20T13:00:00.000-05:00,TEN,Titans
 18150310,210676,under_or_over,11.5,Longest Reception,standard,206114,Tony Pollard,1197,Titans,RB,TEN,IND,TEN,2026-12-20T13:00:00.000-05:00,IND,Colts
@@ -268,10 +269,10 @@ projection_id,player_id,allowed_wager_types,line_score,stat_type,odds_type,game_
 18150165,320254,under_or_over,6.5,Receptions,standard,206114,Carnell Tate,1197,Titans,WR,TEN,IND,TEN,2026-12-20T13:00:00.000-05:00,IND,Colts
 18150121,253599,under_or_over,3.5,Receptions,standard,206114,Xavier Restrepo,1197,Titans,WR,TEN,IND,TEN,2026-12-20T13:00:00.000-05:00,IND,Colts
 18150102,216960,under_or_over,2.5,Receptions,standard,206114,Anthony Gould,1195,Colts,WR,IND,IND,TEN,2026-12-20T13:00:00.000-05:00,TEN,Titans
-18150174,247909,under_or_over,2.5,Receptions,standard,206114,Laquon Treadwell,1195,Colts,WR,IND,IND,TEN,2026-12-20T13:00:00.000-05:00,TEN,Titans
 18150179,249803,under_or_over,2.5,Receptions,standard,206114,Elic Ayomanor,1197,Titans,WR,TEN,IND,TEN,2026-12-20T13:00:00.000-05:00,IND,Colts
+18150189,257328,under_or_over,1.5,FG Made,standard,206114,Joey Slye,1197,Titans,K,TEN,IND,TEN,2026-12-20T13:00:00.000-05:00,IND,Colts
 18150119,210836,under_or_over,0.5,INT,standard,206114,Anthony Richardson Sr.,1195,Colts,QB,IND,IND,TEN,2026-12-20T13:00:00.000-05:00,TEN,Titans
-18145198,210953,,253.5,Pass Yards,standard,205949,C.J. Stroud,97,Texans,QB,HOU,JAC,HOU,2026-12-20T13:00:00.000-05:00,JAC,Jaguars
+18145198,210953,over,259.5,Pass Yards,standard,205949,C.J. Stroud,97,Texans,QB,HOU,JAC,HOU,2026-12-20T13:00:00.000-05:00,JAC,Jaguars
 18145972,210956,,61.5,Receiving Yards,standard,205949,Nico Collins,97,Texans,WR,HOU,JAC,HOU,2026-12-20T13:00:00.000-05:00,JAC,Jaguars
 18145354,246592,,41.5,Rush Yards,standard,205949,Woody Marks,97,Texans,RB,HOU,JAC,HOU,2026-12-20T13:00:00.000-05:00,JAC,Jaguars
 18145174,210953,,11.5,Rush Yards,standard,205949,C.J. Stroud,97,Texans,QB,HOU,JAC,HOU,2026-12-20T13:00:00.000-05:00,JAC,Jaguars
@@ -282,8 +283,8 @@ projection_id,player_id,allowed_wager_types,line_score,stat_type,odds_type,game_
 18145175,362860,,4.5,Rush Yards,standard,205950,Jacoby Brissett,1217,Ravens,QB,BAL,BAL,PIT,2026-12-20T13:00:00.000-05:00,PIT,Steelers
 18147546,211073,under_or_over,240.5,Pass+Rush Yds,standard,205951,Baker Mayfield,1248,Buccaneers,QB,TB,NO,TB,2026-12-20T13:00:00.000-05:00,NO,Saints
 18147562,215834,under_or_over,239.5,Pass+Rush Yds,standard,205951,Spencer Rattler,1228,Saints,QB,NO,NO,TB,2026-12-20T13:00:00.000-05:00,TB,Buccaneers
-18145200,211073,,218.5,Pass Yards,standard,205951,Baker Mayfield,1248,Buccaneers,QB,TB,NO,TB,2026-12-20T13:00:00.000-05:00,NO,Saints
-18147333,215834,under_or_over,216.5,Pass Yards,standard,205951,Spencer Rattler,1228,Saints,QB,NO,NO,TB,2026-12-20T13:00:00.000-05:00,TB,Buccaneers
+18145200,211073,under_or_over,227.5,Pass Yards,standard,205951,Baker Mayfield,1248,Buccaneers,QB,TB,NO,TB,2026-12-20T13:00:00.000-05:00,NO,Saints
+18147333,215834,under_or_over,218.5,Pass Yards,standard,205951,Spencer Rattler,1228,Saints,QB,NO,NO,TB,2026-12-20T13:00:00.000-05:00,TB,Buccaneers
 18145357,212264,,88.5,Rush Yards,standard,205951,Bucky Irving,1248,Buccaneers,RB,TB,NO,TB,2026-12-20T13:00:00.000-05:00,NO,Saints
 18145975,211238,,62.5,Receiving Yards,standard,205951,Chris Olave,1228,Saints,WR,NO,NO,TB,2026-12-20T13:00:00.000-05:00,TB,Buccaneers
 18145356,320305,,45.5,Rush Yards,standard,205951,Travis Etienne Jr.,1228,Saints,RB,NO,NO,TB,2026-12-20T13:00:00.000-05:00,TB,Buccaneers
@@ -298,7 +299,6 @@ projection_id,player_id,allowed_wager_types,line_score,stat_type,odds_type,game_
 18147493,278051,under_or_over,26.5,Rush Yards,standard,205951,Audric Estime,1228,Saints,RB,NO,NO,TB,2026-12-20T13:00:00.000-05:00,TB,Buccaneers
 18147519,153107,under_or_over,25.5,Receiving Yards,standard,205951,Juwan Johnson,1228,Saints,TE,NO,NO,TB,2026-12-20T13:00:00.000-05:00,TB,Buccaneers
 18147431,211238,under_or_over,22.5,Longest Reception,standard,205951,Chris Olave,1228,Saints,WR,NO,NO,TB,2026-12-20T13:00:00.000-05:00,TB,Buccaneers
-18147470,215834,under_or_over,20.5,Pass Completions,standard,205951,Spencer Rattler,1228,Saints,QB,NO,NO,TB,2026-12-20T13:00:00.000-05:00,TB,Buccaneers
 18147569,212264,under_or_over,20.5,Rush Attempts,standard,205951,Bucky Irving,1248,Buccaneers,RB,TB,NO,TB,2026-12-20T13:00:00.000-05:00,NO,Saints
 18145977,212264,,19.5,Receiving Yards,standard,205951,Bucky Irving,1248,Buccaneers,RB,TB,NO,TB,2026-12-20T13:00:00.000-05:00,NO,Saints
 18147337,246561,under_or_over,19.5,Longest Reception,standard,205951,Emeka Egbuka,1248,Buccaneers,WR,TB,NO,TB,2026-12-20T13:00:00.000-05:00,NO,Saints
@@ -306,11 +306,11 @@ projection_id,player_id,allowed_wager_types,line_score,stat_type,odds_type,game_
 18147523,211073,under_or_over,19.5,Pass Completions,standard,205951,Baker Mayfield,1248,Buccaneers,QB,TB,NO,TB,2026-12-20T13:00:00.000-05:00,NO,Saints
 18147531,215834,under_or_over,17.5,Rush Yards,standard,205951,Spencer Rattler,1228,Saints,QB,NO,NO,TB,2026-12-20T13:00:00.000-05:00,TB,Buccaneers
 18145176,211073,,16.5,Rush Yards,standard,205951,Baker Mayfield,1248,Buccaneers,QB,TB,NO,TB,2026-12-20T13:00:00.000-05:00,NO,Saints
-18147536,212264,under_or_over,16.5,Longest Rush,standard,205951,Bucky Irving,1248,Buccaneers,RB,TB,NO,TB,2026-12-20T13:00:00.000-05:00,NO,Saints
 18147360,210869,under_or_over,15.5,Longest Reception,standard,205951,Cade Otton,1248,Buccaneers,TE,TB,NO,TB,2026-12-20T13:00:00.000-05:00,NO,Saints
 18147464,320253,under_or_over,15.5,Longest Reception,standard,205951,Jordyn Tyson,1228,Saints,WR,NO,NO,TB,2026-12-20T13:00:00.000-05:00,TB,Buccaneers
+18147536,212264,under_or_over,15.5,Longest Rush,standard,205951,Bucky Irving,1248,Buccaneers,RB,TB,NO,TB,2026-12-20T13:00:00.000-05:00,NO,Saints
+18147463,320305,under_or_over,14.5,Receiving Yards,standard,205951,Travis Etienne Jr.,1228,Saints,RB,NO,NO,TB,2026-12-20T13:00:00.000-05:00,TB,Buccaneers
 18147455,153107,under_or_over,13.5,Longest Reception,standard,205951,Juwan Johnson,1228,Saints,TE,NO,NO,TB,2026-12-20T13:00:00.000-05:00,TB,Buccaneers
-18147463,320305,under_or_over,13.5,Receiving Yards,standard,205951,Travis Etienne Jr.,1228,Saints,RB,NO,NO,TB,2026-12-20T13:00:00.000-05:00,TB,Buccaneers
 18147342,212264,under_or_over,11.5,Longest Reception,standard,205951,Bucky Irving,1248,Buccaneers,RB,TB,NO,TB,2026-12-20T13:00:00.000-05:00,NO,Saints
 18147405,320305,under_or_over,11.5,Longest Rush,standard,205951,Travis Etienne Jr.,1228,Saints,RB,NO,NO,TB,2026-12-20T13:00:00.000-05:00,TB,Buccaneers
 18147555,320305,under_or_over,11.5,Rush Attempts,standard,205951,Travis Etienne Jr.,1228,Saints,RB,NO,NO,TB,2026-12-20T13:00:00.000-05:00,TB,Buccaneers
@@ -322,22 +322,21 @@ projection_id,player_id,allowed_wager_types,line_score,stat_type,odds_type,game_
 18147393,338784,under_or_over,7.5,Longest Reception,standard,205951,Noah Fant,1228,Saints,TE,NO,NO,TB,2026-12-20T13:00:00.000-05:00,TB,Buccaneers
 18147471,211073,under_or_over,7.5,Longest Rush,standard,205951,Baker Mayfield,1248,Buccaneers,QB,TB,NO,TB,2026-12-20T13:00:00.000-05:00,NO,Saints
 18147573,278051,under_or_over,7.5,Rush Attempts,standard,205951,Audric Estime,1228,Saints,RB,NO,NO,TB,2026-12-20T13:00:00.000-05:00,TB,Buccaneers
-18164554,283742,under_or_over,5.5,Kicking Points,standard,205951,Charlie Smyth,1228,Saints,K,NO,NO,TB,2026-12-20T13:00:00.000-05:00,TB,Buccaneers
 18147368,278051,under_or_over,3.5,Longest Reception,standard,205951,Audric Estime,1228,Saints,RB,NO,NO,TB,2026-12-20T13:00:00.000-05:00,TB,Buccaneers
 18147388,246561,under_or_over,3.5,Receptions,standard,205951,Emeka Egbuka,1248,Buccaneers,WR,TB,NO,TB,2026-12-20T13:00:00.000-05:00,NO,Saints
 18147488,336287,under_or_over,2.5,Receptions,standard,205951,Ted Hurst III,1248,Buccaneers,WR,TB,NO,TB,2026-12-20T13:00:00.000-05:00,NO,Saints
 18147449,211073,under_or_over,1.5,Pass TDs,standard,205951,Baker Mayfield,1248,Buccaneers,QB,TB,NO,TB,2026-12-20T13:00:00.000-05:00,NO,Saints
 18147384,215834,under_or_over,0.5,INT,standard,205951,Spencer Rattler,1228,Saints,QB,NO,NO,TB,2026-12-20T13:00:00.000-05:00,TB,Buccaneers
-18147977,210964,under_or_over,314.5,Pass+Rush Yds,standard,205952,Joe Burrow,98,Bengals,QB,CIN,CIN,CAR,2026-12-20T13:00:00.000-05:00,CAR,Panthers
-18145201,210964,over,287.5,Pass Yards,standard,205952,Joe Burrow,98,Bengals,QB,CIN,CIN,CAR,2026-12-20T13:00:00.000-05:00,CAR,Panthers
-18154207,210975,under_or_over,270.5,Pass+Rush Yds,standard,205952,Bryce Young,106,Panthers,QB,CAR,CIN,CAR,2026-12-20T13:00:00.000-05:00,CIN,Bengals
-18145202,210975,,255.5,Pass Yards,standard,205952,Bryce Young,106,Panthers,QB,CAR,CIN,CAR,2026-12-20T13:00:00.000-05:00,CIN,Bengals
+18147977,210964,under_or_over,313.5,Pass+Rush Yds,standard,205952,Joe Burrow,98,Bengals,QB,CIN,CIN,CAR,2026-12-20T13:00:00.000-05:00,CAR,Panthers
+18145201,210964,under_or_over,300.5,Pass Yards,standard,205952,Joe Burrow,98,Bengals,QB,CIN,CIN,CAR,2026-12-20T13:00:00.000-05:00,CAR,Panthers
+18154207,210975,under_or_over,271.5,Pass+Rush Yds,standard,205952,Bryce Young,106,Panthers,QB,CAR,CIN,CAR,2026-12-20T13:00:00.000-05:00,CIN,Bengals
+18145202,210975,under_or_over,263.5,Pass Yards,standard,205952,Bryce Young,106,Panthers,QB,CAR,CIN,CAR,2026-12-20T13:00:00.000-05:00,CIN,Bengals
 18145979,150731,,86.5,Receiving Yards,standard,205952,Ja'Marr Chase,98,Bengals,WR,CIN,CIN,CAR,2026-12-20T13:00:00.000-05:00,CAR,Panthers
 18145358,210782,,82.5,Rush Yards,standard,205952,Chuba Hubbard,106,Panthers,RB,CAR,CIN,CAR,2026-12-20T13:00:00.000-05:00,CIN,Bengals
 18145981,246600,,71.5,Receiving Yards,standard,205952,Tetairoa McMillan,106,Panthers,WR,CAR,CIN,CAR,2026-12-20T13:00:00.000-05:00,CIN,Bengals
 18145980,152593,,65.5,Receiving Yards,standard,205952,Tee Higgins,98,Bengals,WR,CIN,CIN,CAR,2026-12-20T13:00:00.000-05:00,CAR,Panthers
 18145982,216733,,52.5,Receiving Yards,standard,205952,Jalen Coker,106,Panthers,WR,CAR,CIN,CAR,2026-12-20T13:00:00.000-05:00,CIN,Bengals
-18154021,211234,under_or_over,46.5,Rush Yards,standard,205952,Chase Brown,98,Bengals,RB,CIN,CIN,CAR,2026-12-20T13:00:00.000-05:00,CAR,Panthers
+18154021,211234,under_or_over,47.5,Rush Yards,standard,205952,Chase Brown,98,Bengals,RB,CIN,CIN,CAR,2026-12-20T13:00:00.000-05:00,CAR,Panthers
 18148050,210964,under_or_over,39.5,Longest Completion,standard,205952,Joe Burrow,98,Bengals,QB,CIN,CIN,CAR,2026-12-20T13:00:00.000-05:00,CAR,Panthers
 18154205,210975,under_or_over,38.5,Longest Completion,standard,205952,Bryce Young,106,Panthers,QB,CAR,CIN,CAR,2026-12-20T13:00:00.000-05:00,CIN,Bengals
 18148010,210964,under_or_over,37.5,Pass Attempts,standard,205952,Joe Burrow,98,Bengals,QB,CIN,CIN,CAR,2026-12-20T13:00:00.000-05:00,CAR,Panthers
@@ -346,23 +345,22 @@ projection_id,player_id,allowed_wager_types,line_score,stat_type,odds_type,game_
 18148079,150731,under_or_over,27.5,Longest Reception,standard,205952,Ja'Marr Chase,98,Bengals,WR,CIN,CIN,CAR,2026-12-20T13:00:00.000-05:00,CAR,Panthers
 18148061,210964,under_or_over,26.5,Pass Completions,standard,205952,Joe Burrow,98,Bengals,QB,CIN,CIN,CAR,2026-12-20T13:00:00.000-05:00,CAR,Panthers
 18148106,246600,under_or_over,25.5,Longest Reception,standard,205952,Tetairoa McMillan,106,Panthers,WR,CAR,CIN,CAR,2026-12-20T13:00:00.000-05:00,CIN,Bengals
-18154198,249686,under_or_over,25.5,Rush Yards,standard,205952,Samaje Perine,98,Bengals,RB,CIN,CIN,CAR,2026-12-20T13:00:00.000-05:00,CAR,Panthers
+18154198,249686,under_or_over,24.5,Rush Yards,standard,205952,Samaje Perine,98,Bengals,RB,CIN,CIN,CAR,2026-12-20T13:00:00.000-05:00,CAR,Panthers
 18147989,152593,under_or_over,23.5,Longest Reception,standard,205952,Tee Higgins,98,Bengals,WR,CIN,CIN,CAR,2026-12-20T13:00:00.000-05:00,CAR,Panthers
 18148093,216733,under_or_over,22.5,Longest Reception,standard,205952,Jalen Coker,106,Panthers,WR,CAR,CIN,CAR,2026-12-20T13:00:00.000-05:00,CIN,Bengals
 18145983,210782,,21.5,Receiving Yards,standard,205952,Chuba Hubbard,106,Panthers,RB,CAR,CIN,CAR,2026-12-20T13:00:00.000-05:00,CIN,Bengals
 18154203,210975,under_or_over,21.5,Pass Completions,standard,205952,Bryce Young,106,Panthers,QB,CAR,CIN,CAR,2026-12-20T13:00:00.000-05:00,CIN,Bengals
-18154038,212331,under_or_over,20.5,Receiving Yards,standard,205952,Mike Gesicki,98,Bengals,TE,CIN,CIN,CAR,2026-12-20T13:00:00.000-05:00,CAR,Panthers
+18154038,212331,under_or_over,19.5,Receiving Yards,standard,205952,Mike Gesicki,98,Bengals,TE,CIN,CIN,CAR,2026-12-20T13:00:00.000-05:00,CAR,Panthers
 18147996,210782,under_or_over,17.5,Rush Attempts,standard,205952,Chuba Hubbard,106,Panthers,RB,CAR,CIN,CAR,2026-12-20T13:00:00.000-05:00,CIN,Bengals
 18147955,210782,under_or_over,16.5,Longest Rush,standard,205952,Chuba Hubbard,106,Panthers,RB,CAR,CIN,CAR,2026-12-20T13:00:00.000-05:00,CIN,Bengals
 18154219,220222,under_or_over,14.5,Rush Yards,standard,205952,Jonathon Brooks,106,Panthers,RB,CAR,CIN,CAR,2026-12-20T13:00:00.000-05:00,CIN,Bengals
+18154014,211234,under_or_over,13.5,Longest Reception,standard,205952,Chase Brown,98,Bengals,RB,CIN,CIN,CAR,2026-12-20T13:00:00.000-05:00,CAR,Panthers
 18153998,211234,under_or_over,12.5,Longest Rush,standard,205952,Chase Brown,98,Bengals,RB,CIN,CIN,CAR,2026-12-20T13:00:00.000-05:00,CAR,Panthers
-18154014,211234,under_or_over,12.5,Longest Reception,standard,205952,Chase Brown,98,Bengals,RB,CIN,CIN,CAR,2026-12-20T13:00:00.000-05:00,CAR,Panthers
 18154037,212331,under_or_over,12.5,Longest Reception,standard,205952,Mike Gesicki,98,Bengals,TE,CIN,CIN,CAR,2026-12-20T13:00:00.000-05:00,CAR,Panthers
 18148058,210782,under_or_over,11.5,Longest Reception,standard,205952,Chuba Hubbard,106,Panthers,RB,CAR,CIN,CAR,2026-12-20T13:00:00.000-05:00,CIN,Bengals
 18154004,211234,under_or_over,11.5,Rush Attempts,standard,205952,Chase Brown,98,Bengals,RB,CIN,CIN,CAR,2026-12-20T13:00:00.000-05:00,CAR,Panthers
 18154182,249686,under_or_over,9.5,Longest Rush,standard,205952,Samaje Perine,98,Bengals,RB,CIN,CIN,CAR,2026-12-20T13:00:00.000-05:00,CAR,Panthers
 18145177,210964,,8.5,Rush Yards,standard,205952,Joe Burrow,98,Bengals,QB,CIN,CIN,CAR,2026-12-20T13:00:00.000-05:00,CAR,Panthers
-18148066,211165,under_or_over,8.5,Kicking Points,standard,205952,Evan McPherson,98,Bengals,K,CIN,CIN,CAR,2026-12-20T13:00:00.000-05:00,CAR,Panthers
 18147949,210964,under_or_over,7.5,Longest Rush,standard,205952,Joe Burrow,98,Bengals,QB,CIN,CIN,CAR,2026-12-20T13:00:00.000-05:00,CAR,Panthers
 18154105,150731,under_or_over,7.5,Receptions,standard,205952,Ja'Marr Chase,98,Bengals,WR,CIN,CIN,CAR,2026-12-20T13:00:00.000-05:00,CAR,Panthers
 18154175,257355,under_or_over,7.5,Kicking Points,standard,205952,Ryan Fitzgerald,106,Panthers,K,CAR,CIN,CAR,2026-12-20T13:00:00.000-05:00,CIN,Bengals
@@ -377,9 +375,9 @@ projection_id,player_id,allowed_wager_types,line_score,stat_type,odds_type,game_
 18154202,210975,under_or_over,1.5,Longest Rush,standard,205952,Bryce Young,106,Panthers,QB,CAR,CIN,CAR,2026-12-20T13:00:00.000-05:00,CIN,Bengals
 18162925,210975,under_or_over,0.5,INT,standard,205952,Bryce Young,106,Panthers,QB,CAR,CIN,CAR,2026-12-20T13:00:00.000-05:00,CIN,Bengals
 18151210,353317,under_or_over,237.5,Pass+Rush Yds,standard,205953,J.J. McCarthy,102,Giants,QB,NYG,CLE,NYG,2026-12-20T13:00:00.000-05:00,CLE,Browns
-18151292,249005,under_or_over,236.5,Pass+Rush Yds,standard,205953,Shedeur Sanders,1201,Browns,QB,CLE,CLE,NYG,2026-12-20T13:00:00.000-05:00,NYG,Giants
+18151292,249005,under_or_over,235.5,Pass+Rush Yds,standard,205953,Shedeur Sanders,1201,Browns,QB,CLE,CLE,NYG,2026-12-20T13:00:00.000-05:00,NYG,Giants
+18145204,353317,under_or_over,221.5,Pass Yards,standard,205953,J.J. McCarthy,102,Giants,QB,NYG,CLE,NYG,2026-12-20T13:00:00.000-05:00,CLE,Browns
 18145203,249005,,210.5,Pass Yards,standard,205953,Shedeur Sanders,1201,Browns,QB,CLE,CLE,NYG,2026-12-20T13:00:00.000-05:00,NYG,Giants
-18145204,353317,,208.5,Pass Yards,standard,205953,J.J. McCarthy,102,Giants,QB,NYG,CLE,NYG,2026-12-20T13:00:00.000-05:00,CLE,Browns
 18145984,206972,,62.5,Receiving Yards,standard,205953,Malik Nabers,102,Giants,WR,NYG,CLE,NYG,2026-12-20T13:00:00.000-05:00,CLE,Browns
 18151302,320255,under_or_over,52.5,Receiving Yards,standard,205953,KC Concepcion Jr.,1201,Browns,WR,CLE,CLE,NYG,2026-12-20T13:00:00.000-05:00,NYG,Giants
 18145985,320276,over,49.5,Receiving Yards,standard,205953,Isaiah Likely,102,Giants,TE,NYG,CLE,NYG,2026-12-20T13:00:00.000-05:00,CLE,Browns
@@ -389,17 +387,17 @@ projection_id,player_id,allowed_wager_types,line_score,stat_type,odds_type,game_
 18151277,353317,under_or_over,36.5,Longest Completion,standard,205953,J.J. McCarthy,102,Giants,QB,NYG,CLE,NYG,2026-12-20T13:00:00.000-05:00,CLE,Browns
 18151304,336250,under_or_over,34.5,Receiving Yards,standard,205953,Malachi Fields,102,Giants,WR,NYG,CLE,NYG,2026-12-20T13:00:00.000-05:00,CLE,Browns
 18151172,249005,under_or_over,33.5,Pass Attempts,standard,205953,Shedeur Sanders,1201,Browns,QB,CLE,CLE,NYG,2026-12-20T13:00:00.000-05:00,NYG,Giants
-18151250,249005,under_or_over,32.5,Longest Completion,standard,205953,Shedeur Sanders,1201,Browns,QB,CLE,CLE,NYG,2026-12-20T13:00:00.000-05:00,NYG,Giants
+18151250,249005,under_or_over,33.5,Longest Completion,standard,205953,Shedeur Sanders,1201,Browns,QB,CLE,CLE,NYG,2026-12-20T13:00:00.000-05:00,NYG,Giants
 18151307,353317,under_or_over,31.5,Pass Attempts,standard,205953,J.J. McCarthy,102,Giants,QB,NYG,CLE,NYG,2026-12-20T13:00:00.000-05:00,CLE,Browns
-18145181,249005,,23.5,Rush Yards,standard,205953,Shedeur Sanders,1201,Browns,QB,CLE,CLE,NYG,2026-12-20T13:00:00.000-05:00,NYG,Giants
 18151279,206972,under_or_over,23.5,Longest Reception,standard,205953,Malik Nabers,102,Giants,WR,NYG,CLE,NYG,2026-12-20T13:00:00.000-05:00,CLE,Browns
 18151182,320255,under_or_over,21.5,Longest Reception,standard,205953,KC Concepcion Jr.,1201,Browns,WR,CLE,CLE,NYG,2026-12-20T13:00:00.000-05:00,NYG,Giants
-18165553,249005,under_or_over,21.5,Pass Completions,standard,205953,Shedeur Sanders,1201,Browns,QB,CLE,CLE,NYG,2026-12-20T13:00:00.000-05:00,NYG,Giants
+18145181,249005,under_or_over,19.5,Rush Yards,standard,205953,Shedeur Sanders,1201,Browns,QB,CLE,CLE,NYG,2026-12-20T13:00:00.000-05:00,NYG,Giants
 18151115,320276,under_or_over,19.5,Longest Reception,standard,205953,Isaiah Likely,102,Giants,TE,NYG,CLE,NYG,2026-12-20T13:00:00.000-05:00,CLE,Browns
 18151256,353317,under_or_over,19.5,Pass Completions,standard,205953,J.J. McCarthy,102,Giants,QB,NYG,CLE,NYG,2026-12-20T13:00:00.000-05:00,CLE,Browns
 18151206,336250,under_or_over,18.5,Longest Reception,standard,205953,Malachi Fields,102,Giants,WR,NYG,CLE,NYG,2026-12-20T13:00:00.000-05:00,CLE,Browns
 18151114,246549,under_or_over,17.5,Longest Reception,standard,205953,Harold Fannin Jr.,1201,Browns,TE,CLE,CLE,NYG,2026-12-20T13:00:00.000-05:00,NYG,Giants
 18145182,353317,,15.5,Rush Yards,standard,205953,J.J. McCarthy,102,Giants,QB,NYG,CLE,NYG,2026-12-20T13:00:00.000-05:00,CLE,Browns
+18151169,246550,under_or_over,12.5,Rush Attempts,standard,205953,Quinshon Judkins,1201,Browns,RB,CLE,CLE,NYG,2026-12-20T13:00:00.000-05:00,NYG,Giants
 18151177,246533,under_or_over,12.5,Rush Attempts,standard,205953,Cam Skattebo,102,Giants,RB,NYG,CLE,NYG,2026-12-20T13:00:00.000-05:00,CLE,Browns
 18151142,246533,under_or_over,11.5,Longest Rush,standard,205953,Cam Skattebo,102,Giants,RB,NYG,CLE,NYG,2026-12-20T13:00:00.000-05:00,CLE,Browns
 18151148,246550,under_or_over,11.5,Longest Rush,standard,205953,Quinshon Judkins,1201,Browns,RB,CLE,CLE,NYG,2026-12-20T13:00:00.000-05:00,NYG,Giants
@@ -407,20 +405,21 @@ projection_id,player_id,allowed_wager_types,line_score,stat_type,odds_type,game_
 18151165,246550,under_or_over,8.5,Receiving Yards,standard,205953,Quinshon Judkins,1201,Browns,RB,CLE,CLE,NYG,2026-12-20T13:00:00.000-05:00,NYG,Giants
 18151197,246533,under_or_over,8.5,Receiving Yards,standard,205953,Cam Skattebo,102,Giants,RB,NYG,CLE,NYG,2026-12-20T13:00:00.000-05:00,CLE,Browns
 18151215,353317,under_or_over,8.5,Longest Rush,standard,205953,J.J. McCarthy,102,Giants,QB,NYG,CLE,NYG,2026-12-20T13:00:00.000-05:00,CLE,Browns
+18151129,246550,under_or_over,7.5,Longest Reception,standard,205953,Quinshon Judkins,1201,Browns,RB,CLE,CLE,NYG,2026-12-20T13:00:00.000-05:00,NYG,Giants
 18151117,258752,under_or_over,6.5,Kicking Points,standard,205953,Andre Szmyt,1201,Browns,K,CLE,CLE,NYG,2026-12-20T13:00:00.000-05:00,NYG,Giants
-18151129,246550,under_or_over,6.5,Longest Reception,standard,205953,Quinshon Judkins,1201,Browns,RB,CLE,CLE,NYG,2026-12-20T13:00:00.000-05:00,NYG,Giants
 18151255,246533,under_or_over,6.5,Longest Reception,standard,205953,Cam Skattebo,102,Giants,RB,NYG,CLE,NYG,2026-12-20T13:00:00.000-05:00,CLE,Browns
 18151271,336475,under_or_over,6.5,Kicking Points,standard,205953,Dominic Zvada,102,Giants,K,NYG,CLE,NYG,2026-12-20T13:00:00.000-05:00,CLE,Browns
 18151198,320255,under_or_over,4.5,Receptions,standard,205953,KC Concepcion Jr.,1201,Browns,WR,CLE,CLE,NYG,2026-12-20T13:00:00.000-05:00,NYG,Giants
 18151266,249005,under_or_over,4.5,Rush Attempts,standard,205953,Shedeur Sanders,1201,Browns,QB,CLE,CLE,NYG,2026-12-20T13:00:00.000-05:00,NYG,Giants
 18151121,279456,under_or_over,2.5,Rush Attempts,standard,205953,Jameis Winston,102,Giants,QB,NYG,CLE,NYG,2026-12-20T13:00:00.000-05:00,CLE,Browns
 18151109,246550,under_or_over,1.5,Receptions,standard,205953,Quinshon Judkins,1201,Browns,RB,CLE,CLE,NYG,2026-12-20T13:00:00.000-05:00,NYG,Giants
+18151171,246533,under_or_over,1.5,Receptions,standard,205953,Cam Skattebo,102,Giants,RB,NYG,CLE,NYG,2026-12-20T13:00:00.000-05:00,CLE,Browns
 18151233,336475,under_or_over,1.5,FG Made,standard,205953,Dominic Zvada,102,Giants,K,NYG,CLE,NYG,2026-12-20T13:00:00.000-05:00,CLE,Browns
 18151268,258752,under_or_over,1.5,FG Made,standard,205953,Andre Szmyt,1201,Browns,K,CLE,CLE,NYG,2026-12-20T13:00:00.000-05:00,NYG,Giants
 18152921,206301,under_or_over,274.5,Pass+Rush Yds,standard,205954,Jordan Love,1202,Packers,QB,GB,MIA,GB,2026-12-20T13:00:00.000-05:00,MIA,Dolphins
 18145205,206301,,260.5,Pass Yards,standard,205954,Jordan Love,1202,Packers,QB,GB,MIA,GB,2026-12-20T13:00:00.000-05:00,MIA,Dolphins
-18152926,320301,under_or_over,208.5,Pass+Rush Yds,standard,205954,Malik Willis,1229,Dolphins,QB,MIA,MIA,GB,2026-12-20T13:00:00.000-05:00,GB,Packers
-18152846,320301,under_or_over,179.5,Pass Yards,standard,205954,Malik Willis,1229,Dolphins,QB,MIA,MIA,GB,2026-12-20T13:00:00.000-05:00,GB,Packers
+18152926,320301,under_or_over,211.5,Pass+Rush Yds,standard,205954,Malik Willis,1229,Dolphins,QB,MIA,MIA,GB,2026-12-20T13:00:00.000-05:00,GB,Packers
+18152846,320301,under_or_over,182.5,Pass Yards,standard,205954,Malik Willis,1229,Dolphins,QB,MIA,MIA,GB,2026-12-20T13:00:00.000-05:00,GB,Packers
 18145987,210337,,72.5,Receiving Yards,standard,205954,Christian Watson,1202,Packers,WR,GB,MIA,GB,2026-12-20T13:00:00.000-05:00,MIA,Dolphins
 18145988,246577,over,72.5,Receiving Yards,standard,205954,Matthew Golden,1202,Packers,WR,GB,MIA,GB,2026-12-20T13:00:00.000-05:00,MIA,Dolphins
 18145360,206303,,68.5,Rush Yards,standard,205954,Josh Jacobs,1202,Packers,RB,GB,MIA,GB,2026-12-20T13:00:00.000-05:00,MIA,Dolphins
@@ -429,36 +428,37 @@ projection_id,player_id,allowed_wager_types,line_score,stat_type,odds_type,game_
 18152804,206301,under_or_over,33.5,Pass Attempts,standard,205954,Jordan Love,1202,Packers,QB,GB,MIA,GB,2026-12-20T13:00:00.000-05:00,MIA,Dolphins
 18152797,320301,under_or_over,31.5,Pass Attempts,standard,205954,Malik Willis,1229,Dolphins,QB,MIA,MIA,GB,2026-12-20T13:00:00.000-05:00,GB,Packers
 18152821,320301,under_or_over,31.5,Longest Completion,standard,205954,Malik Willis,1229,Dolphins,QB,MIA,MIA,GB,2026-12-20T13:00:00.000-05:00,GB,Packers
+18152884,246578,under_or_over,29.5,Receiving Yards,standard,205954,Savion Williams,1202,Packers,WR,GB,MIA,GB,2026-12-20T13:00:00.000-05:00,MIA,Dolphins
 18152918,273240,under_or_over,29.5,Receiving Yards,standard,205954,Greg Dulcich,1229,Dolphins,TE,MIA,MIA,GB,2026-12-20T13:00:00.000-05:00,GB,Packers
 18152871,210337,under_or_over,28.5,Longest Reception,standard,205954,Christian Watson,1202,Packers,WR,GB,MIA,GB,2026-12-20T13:00:00.000-05:00,MIA,Dolphins
-18152884,246578,under_or_over,28.5,Receiving Yards,standard,205954,Savion Williams,1202,Packers,WR,GB,MIA,GB,2026-12-20T13:00:00.000-05:00,MIA,Dolphins
-18152958,246577,under_or_over,27.5,Longest Reception,standard,205954,Matthew Golden,1202,Packers,WR,GB,MIA,GB,2026-12-20T13:00:00.000-05:00,MIA,Dolphins
 18152981,338957,under_or_over,27.5,Receiving Yards,standard,205954,Chris Bell,1229,Dolphins,WR,MIA,MIA,GB,2026-12-20T13:00:00.000-05:00,GB,Packers
-18152964,320301,under_or_over,25.5,Rush Yards,standard,205954,Malik Willis,1229,Dolphins,QB,MIA,MIA,GB,2026-12-20T13:00:00.000-05:00,GB,Packers
+18152958,246577,under_or_over,26.5,Longest Reception,standard,205954,Matthew Golden,1202,Packers,WR,GB,MIA,GB,2026-12-20T13:00:00.000-05:00,MIA,Dolphins
+18152964,320301,under_or_over,26.5,Rush Yards,standard,205954,Malik Willis,1229,Dolphins,QB,MIA,MIA,GB,2026-12-20T13:00:00.000-05:00,GB,Packers
 18152896,206303,under_or_over,18.5,Receiving Yards,standard,205954,Josh Jacobs,1202,Packers,RB,GB,MIA,GB,2026-12-20T13:00:00.000-05:00,MIA,Dolphins
 18152942,206303,under_or_over,18.5,Rush Attempts,standard,205954,Josh Jacobs,1202,Packers,RB,GB,MIA,GB,2026-12-20T13:00:00.000-05:00,MIA,Dolphins
 18152937,320301,under_or_over,17.5,Pass Completions,standard,205954,Malik Willis,1229,Dolphins,QB,MIA,MIA,GB,2026-12-20T13:00:00.000-05:00,GB,Packers
 18152987,336594,under_or_over,17.5,Longest Reception,standard,205954,Caleb Douglas,1229,Dolphins,WR,MIA,MIA,GB,2026-12-20T13:00:00.000-05:00,GB,Packers
+18152941,246578,under_or_over,16.5,Longest Reception,standard,205954,Savion Williams,1202,Packers,WR,GB,MIA,GB,2026-12-20T13:00:00.000-05:00,MIA,Dolphins
 18152795,338961,under_or_over,15.5,Receiving Yards,standard,205954,Kevin Coleman Jr.,1229,Dolphins,WR,MIA,MIA,GB,2026-12-20T13:00:00.000-05:00,GB,Packers
 18152913,338957,under_or_over,15.5,Longest Reception,standard,205954,Chris Bell,1229,Dolphins,WR,MIA,MIA,GB,2026-12-20T13:00:00.000-05:00,GB,Packers
-18152941,246578,under_or_over,15.5,Longest Reception,standard,205954,Savion Williams,1202,Packers,WR,GB,MIA,GB,2026-12-20T13:00:00.000-05:00,MIA,Dolphins
 18152826,206303,under_or_over,14.5,Longest Rush,standard,205954,Josh Jacobs,1202,Packers,RB,GB,MIA,GB,2026-12-20T13:00:00.000-05:00,MIA,Dolphins
-18152890,273240,under_or_over,13.5,Longest Reception,standard,205954,Greg Dulcich,1229,Dolphins,TE,MIA,MIA,GB,2026-12-20T13:00:00.000-05:00,GB,Packers
+18152890,273240,under_or_over,14.5,Longest Reception,standard,205954,Greg Dulcich,1229,Dolphins,TE,MIA,MIA,GB,2026-12-20T13:00:00.000-05:00,GB,Packers
 18152818,320301,under_or_over,11.5,Longest Rush,standard,205954,Malik Willis,1229,Dolphins,QB,MIA,MIA,GB,2026-12-20T13:00:00.000-05:00,GB,Packers
 18152885,206303,under_or_over,10.5,Longest Reception,standard,205954,Josh Jacobs,1202,Packers,RB,GB,MIA,GB,2026-12-20T13:00:00.000-05:00,MIA,Dolphins
 18152986,338961,under_or_over,10.5,Longest Reception,standard,205954,Kevin Coleman Jr.,1229,Dolphins,WR,MIA,MIA,GB,2026-12-20T13:00:00.000-05:00,GB,Packers
 18152947,246578,under_or_over,7.5,Rush Yards,standard,205954,Savion Williams,1202,Packers,WR,GB,MIA,GB,2026-12-20T13:00:00.000-05:00,MIA,Dolphins
 18152827,246577,under_or_over,5.5,Receptions,standard,205954,Matthew Golden,1202,Packers,WR,GB,MIA,GB,2026-12-20T13:00:00.000-05:00,MIA,Dolphins
 18164522,365932,under_or_over,4.5,Kicking Points,standard,205954,Daniel Carlson,1229,Dolphins,K,MIA,MIA,GB,2026-12-20T13:00:00.000-05:00,GB,Packers
+18171201,336594,under_or_over,3.5,Receptions,standard,205954,Caleb Douglas,1229,Dolphins,WR,MIA,MIA,GB,2026-12-20T13:00:00.000-05:00,GB,Packers
 18145183,206301,,2.5,Rush Yards,standard,205954,Jordan Love,1202,Packers,QB,GB,MIA,GB,2026-12-20T13:00:00.000-05:00,MIA,Dolphins
 18153264,338957,under_or_over,2.5,Receptions,standard,205954,Chris Bell,1229,Dolphins,WR,MIA,MIA,GB,2026-12-20T13:00:00.000-05:00,GB,Packers
 18152945,206301,under_or_over,1.5,Rush Attempts,standard,205954,Jordan Love,1202,Packers,QB,GB,MIA,GB,2026-12-20T13:00:00.000-05:00,MIA,Dolphins
 18153308,336518,under_or_over,1.5,FG Made,standard,205954,Trey Smack,1202,Packers,K,GB,MIA,GB,2026-12-20T13:00:00.000-05:00,MIA,Dolphins
 18152810,206301,under_or_over,0.5,INT,standard,205954,Jordan Love,1202,Packers,QB,GB,MIA,GB,2026-12-20T13:00:00.000-05:00,MIA,Dolphins
-18155503,210778,under_or_over,240.5,Pass+Rush Yds,standard,205955,Jayden Daniels,1198,Commanders,QB,WAS,ATL,WAS,2026-12-20T13:00:00.000-05:00,ATL,Falcons
+18155503,210778,under_or_over,239.5,Pass+Rush Yds,standard,205955,Jayden Daniels,1198,Commanders,QB,WAS,ATL,WAS,2026-12-20T13:00:00.000-05:00,ATL,Falcons
 18145206,210778,,223.5,Pass Yards,standard,205955,Jayden Daniels,1198,Commanders,QB,WAS,ATL,WAS,2026-12-20T13:00:00.000-05:00,ATL,Falcons
-18155514,372212,under_or_over,221.5,Pass+Rush Yds,standard,205955,Andy Dalton,99,Falcons,QB,ATL,ATL,WAS,2026-12-20T13:00:00.000-05:00,WAS,Commanders
-18155511,372212,under_or_over,218.5,Pass Yards,standard,205955,Andy Dalton,99,Falcons,QB,ATL,ATL,WAS,2026-12-20T13:00:00.000-05:00,WAS,Commanders
+18155514,372212,under_or_over,223.5,Pass+Rush Yds,standard,205955,Andy Dalton,99,Falcons,QB,ATL,ATL,WAS,2026-12-20T13:00:00.000-05:00,WAS,Commanders
+18155511,372212,under_or_over,219.5,Pass Yards,standard,205955,Andy Dalton,99,Falcons,QB,ATL,ATL,WAS,2026-12-20T13:00:00.000-05:00,WAS,Commanders
 18145361,206319,,84.5,Rush Yards,standard,205955,Bijan Robinson,99,Falcons,RB,ATL,ATL,WAS,2026-12-20T13:00:00.000-05:00,WAS,Commanders
 18145990,211628,,75.5,Receiving Yards,standard,205955,Drake London,99,Falcons,WR,ATL,ATL,WAS,2026-12-20T13:00:00.000-05:00,WAS,Commanders
 18145362,252771,,55.5,Rush Yards,standard,205955,Jacory Croskey-Merritt,1198,Commanders,RB,WAS,ATL,WAS,2026-12-20T13:00:00.000-05:00,ATL,Falcons
@@ -473,38 +473,37 @@ projection_id,player_id,allowed_wager_types,line_score,stat_type,odds_type,game_
 18155526,210778,under_or_over,28.5,Pass Attempts,standard,205955,Jayden Daniels,1198,Commanders,QB,WAS,ATL,WAS,2026-12-20T13:00:00.000-05:00,ATL,Falcons
 18155507,336730,under_or_over,26.5,Receiving Yards,standard,205955,Jahan Dotson,99,Falcons,WR,ATL,ATL,WAS,2026-12-20T13:00:00.000-05:00,WAS,Commanders
 18155518,211628,under_or_over,23.5,Longest Reception,standard,205955,Drake London,99,Falcons,WR,ATL,ATL,WAS,2026-12-20T13:00:00.000-05:00,WAS,Commanders
-18155522,211074,under_or_over,22.5,Rush Yards,standard,205955,Austin Ekeler,1198,Commanders,RB,WAS,ATL,WAS,2026-12-20T13:00:00.000-05:00,ATL,Falcons
+18155522,211074,under_or_over,23.5,Rush Yards,standard,205955,Austin Ekeler,1198,Commanders,RB,WAS,ATL,WAS,2026-12-20T13:00:00.000-05:00,ATL,Falcons
 18155499,372212,under_or_over,19.5,Pass Completions,standard,205955,Andy Dalton,99,Falcons,QB,ATL,ATL,WAS,2026-12-20T13:00:00.000-05:00,WAS,Commanders
 18155497,210778,under_or_over,18.5,Pass Completions,standard,205955,Jayden Daniels,1198,Commanders,QB,WAS,ATL,WAS,2026-12-20T13:00:00.000-05:00,ATL,Falcons
 18155521,206319,under_or_over,18.5,Rush Attempts,standard,205955,Bijan Robinson,99,Falcons,RB,ATL,ATL,WAS,2026-12-20T13:00:00.000-05:00,WAS,Commanders
 18155533,320278,under_or_over,17.5,Longest Reception,standard,205955,Chig Okonkwo,1198,Commanders,TE,WAS,ATL,WAS,2026-12-20T13:00:00.000-05:00,ATL,Falcons
-18155501,206319,under_or_over,16.5,Longest Rush,standard,205955,Bijan Robinson,99,Falcons,RB,ATL,ATL,WAS,2026-12-20T13:00:00.000-05:00,WAS,Commanders
 18155515,336730,under_or_over,16.5,Longest Reception,standard,205955,Jahan Dotson,99,Falcons,WR,ATL,ATL,WAS,2026-12-20T13:00:00.000-05:00,WAS,Commanders
+18155501,206319,under_or_over,15.5,Longest Rush,standard,205955,Bijan Robinson,99,Falcons,RB,ATL,ATL,WAS,2026-12-20T13:00:00.000-05:00,WAS,Commanders
 18155512,210640,under_or_over,15.5,Longest Reception,standard,205955,Kyle Pitts Sr.,99,Falcons,TE,ATL,ATL,WAS,2026-12-20T13:00:00.000-05:00,WAS,Commanders
 18155527,252771,under_or_over,15.5,Rush Attempts,standard,205955,Jacory Croskey-Merritt,1198,Commanders,RB,WAS,ATL,WAS,2026-12-20T13:00:00.000-05:00,ATL,Falcons
-18155495,252771,under_or_over,13.5,Longest Rush,standard,205955,Jacory Croskey-Merritt,1198,Commanders,RB,WAS,ATL,WAS,2026-12-20T13:00:00.000-05:00,ATL,Falcons
+18155495,252771,under_or_over,14.5,Longest Rush,standard,205955,Jacory Croskey-Merritt,1198,Commanders,RB,WAS,ATL,WAS,2026-12-20T13:00:00.000-05:00,ATL,Falcons
 18155500,210778,under_or_over,12.5,Longest Rush,standard,205955,Jayden Daniels,1198,Commanders,QB,WAS,ATL,WAS,2026-12-20T13:00:00.000-05:00,ATL,Falcons
 18155531,206319,under_or_over,12.5,Longest Reception,standard,205955,Bijan Robinson,99,Falcons,RB,ATL,ATL,WAS,2026-12-20T13:00:00.000-05:00,WAS,Commanders
-18155502,211074,under_or_over,10.5,Receiving Yards,standard,205955,Austin Ekeler,1198,Commanders,RB,WAS,ATL,WAS,2026-12-20T13:00:00.000-05:00,ATL,Falcons
+18155502,211074,under_or_over,11.5,Receiving Yards,standard,205955,Austin Ekeler,1198,Commanders,RB,WAS,ATL,WAS,2026-12-20T13:00:00.000-05:00,ATL,Falcons
 18155505,211074,under_or_over,8.5,Longest Reception,standard,205955,Austin Ekeler,1198,Commanders,RB,WAS,ATL,WAS,2026-12-20T13:00:00.000-05:00,ATL,Falcons
-18165547,211074,under_or_over,8.5,Longest Rush,standard,205955,Austin Ekeler,1198,Commanders,RB,WAS,ATL,WAS,2026-12-20T13:00:00.000-05:00,ATL,Falcons
 18164514,336584,under_or_over,7.5,Kicking Points,standard,205955,Drew Stevens,1198,Commanders,K,WAS,ATL,WAS,2026-12-20T13:00:00.000-05:00,ATL,Falcons
 18155513,252771,under_or_over,5.5,Longest Reception,standard,205955,Jacory Croskey-Merritt,1198,Commanders,RB,WAS,ATL,WAS,2026-12-20T13:00:00.000-05:00,ATL,Falcons
 18155528,211628,under_or_over,5.5,Receptions,standard,205955,Drake London,99,Falcons,WR,ATL,ATL,WAS,2026-12-20T13:00:00.000-05:00,WAS,Commanders
 18155532,252771,under_or_over,5.5,Receiving Yards,standard,205955,Jacory Croskey-Merritt,1198,Commanders,RB,WAS,ATL,WAS,2026-12-20T13:00:00.000-05:00,ATL,Falcons
-18165545,206319,under_or_over,3.5,Receptions,standard,205955,Bijan Robinson,99,Falcons,RB,ATL,ATL,WAS,2026-12-20T13:00:00.000-05:00,WAS,Commanders
+18171214,210640,under_or_over,3.5,Receptions,standard,205955,Kyle Pitts Sr.,99,Falcons,TE,ATL,ATL,WAS,2026-12-20T13:00:00.000-05:00,WAS,Commanders
 18155493,372212,under_or_over,1.5,Longest Rush,standard,205955,Andy Dalton,99,Falcons,QB,ATL,ATL,WAS,2026-12-20T13:00:00.000-05:00,WAS,Commanders
 18155524,372212,under_or_over,1.5,Rush Yards,standard,205955,Andy Dalton,99,Falcons,QB,ATL,ATL,WAS,2026-12-20T13:00:00.000-05:00,WAS,Commanders
-18157951,320300,under_or_over,245.5,Pass+Rush Yds,standard,206115,Geno Smith,1224,Jets,QB,NYJ,NYJ,ARI,2026-12-20T16:05:00.000-05:00,ARI,Cardinals
-18145207,320300,,206.5,Pass Yards,standard,206115,Geno Smith,1224,Jets,QB,NYJ,NYJ,ARI,2026-12-20T16:05:00.000-05:00,ARI,Cardinals
+18157951,320300,under_or_over,246.5,Pass+Rush Yds,standard,206115,Geno Smith,1224,Jets,QB,NYJ,NYJ,ARI,2026-12-20T16:05:00.000-05:00,ARI,Cardinals
+18145207,320300,under_or_over,239.5,Pass Yards,standard,206115,Geno Smith,1224,Jets,QB,NYJ,NYJ,ARI,2026-12-20T16:05:00.000-05:00,ARI,Cardinals
 18145994,211118,,58.5,Receiving Yards,standard,206115,Trey McBride,1214,Cardinals,TE,ARI,NYJ,ARI,2026-12-20T16:05:00.000-05:00,NYJ,Jets
 18145993,206328,,57.5,Receiving Yards,standard,206115,Garrett Wilson,1224,Jets,WR,NYJ,NYJ,ARI,2026-12-20T16:05:00.000-05:00,ARI,Cardinals
-18157959,212432,under_or_over,51.5,Rush Yards,standard,206115,Braelon Allen,1224,Jets,RB,NYJ,NYJ,ARI,2026-12-20T16:05:00.000-05:00,ARI,Cardinals
+18157959,212432,under_or_over,52.5,Rush Yards,standard,206115,Braelon Allen,1224,Jets,RB,NYJ,NYJ,ARI,2026-12-20T16:05:00.000-05:00,ARI,Cardinals
 18157988,206316,under_or_over,45.5,Rush Yards,standard,206115,Breece Hall,1224,Jets,RB,NYJ,NYJ,ARI,2026-12-20T16:05:00.000-05:00,ARI,Cardinals
 18158073,278336,under_or_over,39.5,Receiving Yards,standard,206115,Adonai Mitchell,1224,Jets,WR,NYJ,NYJ,ARI,2026-12-20T16:05:00.000-05:00,ARI,Cardinals
 18157887,320300,under_or_over,37.5,Longest Completion,standard,206115,Geno Smith,1224,Jets,QB,NYJ,NYJ,ARI,2026-12-20T16:05:00.000-05:00,ARI,Cardinals
 18157961,320300,under_or_over,32.5,Pass Attempts,standard,206115,Geno Smith,1224,Jets,QB,NYJ,NYJ,ARI,2026-12-20T16:05:00.000-05:00,ARI,Cardinals
-18158048,336565,under_or_over,31.5,Receiving Yards,standard,206115,Omar Cooper Jr.,1224,Jets,WR,NYJ,NYJ,ARI,2026-12-20T16:05:00.000-05:00,ARI,Cardinals
+18158048,336565,under_or_over,32.5,Receiving Yards,standard,206115,Omar Cooper Jr.,1224,Jets,WR,NYJ,NYJ,ARI,2026-12-20T16:05:00.000-05:00,ARI,Cardinals
 18157918,206328,under_or_over,23.5,Longest Reception,standard,206115,Garrett Wilson,1224,Jets,WR,NYJ,NYJ,ARI,2026-12-20T16:05:00.000-05:00,ARI,Cardinals
 18157928,320300,under_or_over,21.5,Pass Completions,standard,206115,Geno Smith,1224,Jets,QB,NYJ,NYJ,ARI,2026-12-20T16:05:00.000-05:00,ARI,Cardinals
 18157979,278336,under_or_over,21.5,Longest Reception,standard,206115,Adonai Mitchell,1224,Jets,WR,NYJ,NYJ,ARI,2026-12-20T16:05:00.000-05:00,ARI,Cardinals
@@ -512,14 +511,14 @@ projection_id,player_id,allowed_wager_types,line_score,stat_type,odds_type,game_
 18157987,211118,under_or_over,19.5,Longest Reception,standard,206115,Trey McBride,1214,Cardinals,TE,ARI,NYJ,ARI,2026-12-20T16:05:00.000-05:00,NYJ,Jets
 18157955,206316,under_or_over,17.5,Receiving Yards,standard,206115,Breece Hall,1224,Jets,RB,NYJ,NYJ,ARI,2026-12-20T16:05:00.000-05:00,ARI,Cardinals
 18157893,336565,under_or_over,16.5,Longest Reception,standard,206115,Omar Cooper Jr.,1224,Jets,WR,NYJ,NYJ,ARI,2026-12-20T16:05:00.000-05:00,ARI,Cardinals
-18158040,336567,under_or_over,15.5,Receiving Yards,standard,206115,Kenyon Sadiq,1224,Jets,TE,NYJ,NYJ,ARI,2026-12-20T16:05:00.000-05:00,ARI,Cardinals
+18158040,336567,under_or_over,16.5,Receiving Yards,standard,206115,Kenyon Sadiq,1224,Jets,TE,NYJ,NYJ,ARI,2026-12-20T16:05:00.000-05:00,ARI,Cardinals
 18157897,212432,under_or_over,13.5,Longest Rush,standard,206115,Braelon Allen,1224,Jets,RB,NYJ,NYJ,ARI,2026-12-20T16:05:00.000-05:00,ARI,Cardinals
 18157885,246573,under_or_over,12.5,Longest Reception,standard,206115,Mason Taylor,1224,Jets,TE,NYJ,NYJ,ARI,2026-12-20T16:05:00.000-05:00,ARI,Cardinals
 18157900,206316,under_or_over,12.5,Longest Rush,standard,206115,Breece Hall,1224,Jets,RB,NYJ,NYJ,ARI,2026-12-20T16:05:00.000-05:00,ARI,Cardinals
 18157980,206316,under_or_over,11.5,Rush Attempts,standard,206115,Breece Hall,1224,Jets,RB,NYJ,NYJ,ARI,2026-12-20T16:05:00.000-05:00,ARI,Cardinals
 18157890,206316,under_or_over,10.5,Longest Reception,standard,206115,Breece Hall,1224,Jets,RB,NYJ,NYJ,ARI,2026-12-20T16:05:00.000-05:00,ARI,Cardinals
 18157984,336567,under_or_over,10.5,Longest Reception,standard,206115,Kenyon Sadiq,1224,Jets,TE,NYJ,NYJ,ARI,2026-12-20T16:05:00.000-05:00,ARI,Cardinals
-18158038,212432,under_or_over,8.5,Receiving Yards,standard,206115,Braelon Allen,1224,Jets,RB,NYJ,NYJ,ARI,2026-12-20T16:05:00.000-05:00,ARI,Cardinals
+18158038,212432,under_or_over,9.5,Receiving Yards,standard,206115,Braelon Allen,1224,Jets,RB,NYJ,NYJ,ARI,2026-12-20T16:05:00.000-05:00,ARI,Cardinals
 18157925,212432,under_or_over,7.5,Longest Reception,standard,206115,Braelon Allen,1224,Jets,RB,NYJ,NYJ,ARI,2026-12-20T16:05:00.000-05:00,ARI,Cardinals
 18157991,336569,under_or_over,7.5,Kicking Points,standard,206115,Jason Sanders,1224,Jets,K,NYJ,NYJ,ARI,2026-12-20T16:05:00.000-05:00,ARI,Cardinals
 18157971,215459,under_or_over,6.5,Kicking Points,standard,206115,Chad Ryland,1214,Cardinals,K,ARI,NYJ,ARI,2026-12-20T16:05:00.000-05:00,NYJ,Jets
@@ -529,35 +528,51 @@ projection_id,player_id,allowed_wager_types,line_score,stat_type,odds_type,game_
 18158012,320300,under_or_over,1.5,Pass TDs,standard,206115,Geno Smith,1224,Jets,QB,NYJ,NYJ,ARI,2026-12-20T16:05:00.000-05:00,ARI,Cardinals
 18158030,212432,under_or_over,1.5,Receptions,standard,206115,Braelon Allen,1224,Jets,RB,NYJ,NYJ,ARI,2026-12-20T16:05:00.000-05:00,ARI,Cardinals
 18165548,215459,under_or_over,1.5,FG Made,standard,206115,Chad Ryland,1214,Cardinals,K,ARI,NYJ,ARI,2026-12-20T16:05:00.000-05:00,NYJ,Jets
+18169237,211036,under_or_over,247.5,Pass+Rush Yds,standard,205956,Bo Nix,1237,Broncos,QB,DEN,DEN,LV,2026-12-20T16:25:00.000-05:00,LV,Raiders
 18145208,211036,,221.5,Pass Yards,standard,205956,Bo Nix,1237,Broncos,QB,DEN,DEN,LV,2026-12-20T16:25:00.000-05:00,LV,Raiders
-18165966,320282,under_or_over,206.5,Pass+Rush Yds,standard,205956,Fernando Mendoza,108,Raiders,QB,LV,DEN,LV,2026-12-20T16:25:00.000-05:00,DEN,Broncos
+18165966,320282,under_or_over,207.5,Pass+Rush Yds,standard,205956,Fernando Mendoza,108,Raiders,QB,LV,DEN,LV,2026-12-20T16:25:00.000-05:00,DEN,Broncos
 18145209,320282,,194.5,Pass Yards,standard,205956,Fernando Mendoza,108,Raiders,QB,LV,DEN,LV,2026-12-20T16:25:00.000-05:00,DEN,Broncos
 18145363,338940,,70.5,Rush Yards,standard,205956,Jonah Coleman,1237,Broncos,RB,DEN,DEN,LV,2026-12-20T16:25:00.000-05:00,LV,Raiders
 18145997,210636,,64.5,Receiving Yards,standard,205956,Brock Bowers,108,Raiders,TE,LV,DEN,LV,2026-12-20T16:25:00.000-05:00,DEN,Broncos
+18145364,246538,under_or_over,45.5,Rush Yards,standard,205956,Ashton Jeanty,108,Raiders,RB,LV,DEN,LV,2026-12-20T16:25:00.000-05:00,DEN,Broncos
 18145996,246566,,45.5,Receiving Yards,standard,205956,Pat Bryant,1237,Broncos,WR,DEN,DEN,LV,2026-12-20T16:25:00.000-05:00,LV,Raiders
 18145995,320281,,44.5,Receiving Yards,standard,205956,Jaylen Waddle,1237,Broncos,WR,DEN,DEN,LV,2026-12-20T16:25:00.000-05:00,LV,Raiders
-18145364,246538,,40.5,Rush Yards,standard,205956,Ashton Jeanty,108,Raiders,RB,LV,DEN,LV,2026-12-20T16:25:00.000-05:00,DEN,Broncos
+18169241,211036,under_or_over,36.5,Longest Completion,standard,205956,Bo Nix,1237,Broncos,QB,DEN,DEN,LV,2026-12-20T16:25:00.000-05:00,LV,Raiders
 18166009,320282,under_or_over,32.5,Longest Completion,standard,205956,Fernando Mendoza,108,Raiders,QB,LV,DEN,LV,2026-12-20T16:25:00.000-05:00,DEN,Broncos
+18169239,211036,under_or_over,31.5,Pass Attempts,standard,205956,Bo Nix,1237,Broncos,QB,DEN,DEN,LV,2026-12-20T16:25:00.000-05:00,LV,Raiders
 18166048,211965,under_or_over,29.5,Receiving Yards,standard,205956,Tre Tucker,108,Raiders,WR,LV,DEN,LV,2026-12-20T16:25:00.000-05:00,DEN,Broncos
-18165985,320282,under_or_over,28.5,Pass Attempts,standard,205956,Fernando Mendoza,108,Raiders,QB,LV,DEN,LV,2026-12-20T16:25:00.000-05:00,DEN,Broncos
-18145998,246538,,27.5,Receiving Yards,standard,205956,Ashton Jeanty,108,Raiders,RB,LV,DEN,LV,2026-12-20T16:25:00.000-05:00,DEN,Broncos
+18169386,211246,under_or_over,29.5,Receiving Yards,standard,205956,Courtland Sutton,1237,Broncos,WR,DEN,DEN,LV,2026-12-20T16:25:00.000-05:00,LV,Raiders
+18170705,320282,under_or_over,28.5,Pass Attempts,standard,205956,Fernando Mendoza,108,Raiders,QB,LV,DEN,LV,2026-12-20T16:25:00.000-05:00,DEN,Broncos
 18166052,212146,under_or_over,26.5,Receiving Yards,standard,205956,Michael Mayer,108,Raiders,TE,LV,DEN,LV,2026-12-20T16:25:00.000-05:00,DEN,Broncos
+18145998,246538,under_or_over,22.5,Receiving Yards,standard,205956,Ashton Jeanty,108,Raiders,RB,LV,DEN,LV,2026-12-20T16:25:00.000-05:00,DEN,Broncos
 18165975,210636,under_or_over,20.5,Longest Reception,standard,205956,Brock Bowers,108,Raiders,TE,LV,DEN,LV,2026-12-20T16:25:00.000-05:00,DEN,Broncos
+18169345,320281,under_or_over,20.5,Longest Reception,standard,205956,Jaylen Waddle,1237,Broncos,WR,DEN,DEN,LV,2026-12-20T16:25:00.000-05:00,LV,Raiders
+18169638,246567,under_or_over,19.5,Receiving Yards,standard,205956,RJ Harvey,1237,Broncos,RB,DEN,DEN,LV,2026-12-20T16:25:00.000-05:00,LV,Raiders
 18145187,320282,,18.5,Rush Yards,standard,205956,Fernando Mendoza,108,Raiders,QB,LV,DEN,LV,2026-12-20T16:25:00.000-05:00,DEN,Broncos
-18165940,320282,under_or_over,17.5,Pass Completions,standard,205956,Fernando Mendoza,108,Raiders,QB,LV,DEN,LV,2026-12-20T16:25:00.000-05:00,DEN,Broncos
+18169342,246566,under_or_over,18.5,Longest Reception,standard,205956,Pat Bryant,1237,Broncos,WR,DEN,DEN,LV,2026-12-20T16:25:00.000-05:00,LV,Raiders
 18166066,211965,under_or_over,17.5,Longest Reception,standard,205956,Tre Tucker,108,Raiders,WR,LV,DEN,LV,2026-12-20T16:25:00.000-05:00,DEN,Broncos
+18169634,338940,under_or_over,17.5,Rush Attempts,standard,205956,Jonah Coleman,1237,Broncos,RB,DEN,DEN,LV,2026-12-20T16:25:00.000-05:00,LV,Raiders
+18169328,211246,under_or_over,16.5,Longest Reception,standard,205956,Courtland Sutton,1237,Broncos,WR,DEN,DEN,LV,2026-12-20T16:25:00.000-05:00,LV,Raiders
+18169631,246530,under_or_over,16.5,Receiving Yards,standard,205956,Evan Engram,1237,Broncos,TE,DEN,DEN,LV,2026-12-20T16:25:00.000-05:00,LV,Raiders
+18169643,246567,under_or_over,15.5,Rush Yards,standard,205956,RJ Harvey,1237,Broncos,RB,DEN,DEN,LV,2026-12-20T16:25:00.000-05:00,LV,Raiders
+18166062,212146,under_or_over,14.5,Longest Reception,standard,205956,Michael Mayer,108,Raiders,TE,LV,DEN,LV,2026-12-20T16:25:00.000-05:00,DEN,Broncos
 18166060,336592,under_or_over,13.5,Receiving Yards,standard,205956,Jalen Nailor,108,Raiders,WR,LV,DEN,LV,2026-12-20T16:25:00.000-05:00,DEN,Broncos
-18166062,212146,under_or_over,13.5,Longest Reception,standard,205956,Michael Mayer,108,Raiders,TE,LV,DEN,LV,2026-12-20T16:25:00.000-05:00,DEN,Broncos
-18165949,246538,under_or_over,12.5,Longest Rush,standard,205956,Ashton Jeanty,108,Raiders,RB,LV,DEN,LV,2026-12-20T16:25:00.000-05:00,DEN,Broncos
-18166025,246538,under_or_over,12.5,Longest Reception,standard,205956,Ashton Jeanty,108,Raiders,RB,LV,DEN,LV,2026-12-20T16:25:00.000-05:00,DEN,Broncos
+18169263,338940,under_or_over,13.5,Receiving Yards,standard,205956,Jonah Coleman,1237,Broncos,RB,DEN,DEN,LV,2026-12-20T16:25:00.000-05:00,LV,Raiders
+18169266,338940,under_or_over,13.5,Longest Rush,standard,205956,Jonah Coleman,1237,Broncos,RB,DEN,DEN,LV,2026-12-20T16:25:00.000-05:00,LV,Raiders
+18166025,246538,under_or_over,11.5,Longest Reception,standard,205956,Ashton Jeanty,108,Raiders,RB,LV,DEN,LV,2026-12-20T16:25:00.000-05:00,DEN,Broncos
+18169625,246567,under_or_over,11.5,Longest Reception,standard,205956,RJ Harvey,1237,Broncos,RB,DEN,DEN,LV,2026-12-20T16:25:00.000-05:00,LV,Raiders
+18169633,246530,under_or_over,11.5,Longest Reception,standard,205956,Evan Engram,1237,Broncos,TE,DEN,DEN,LV,2026-12-20T16:25:00.000-05:00,LV,Raiders
 18165988,336592,under_or_over,10.5,Longest Reception,standard,205956,Jalen Nailor,108,Raiders,WR,LV,DEN,LV,2026-12-20T16:25:00.000-05:00,DEN,Broncos
-18165948,320282,under_or_over,9.5,Longest Rush,standard,205956,Fernando Mendoza,108,Raiders,QB,LV,DEN,LV,2026-12-20T16:25:00.000-05:00,DEN,Broncos
+18170708,338940,under_or_over,9.5,Longest Reception,standard,205956,Jonah Coleman,1237,Broncos,RB,DEN,DEN,LV,2026-12-20T16:25:00.000-05:00,LV,Raiders
 18145186,211036,,7.5,Rush Yards,standard,205956,Bo Nix,1237,Broncos,QB,DEN,DEN,LV,2026-12-20T16:25:00.000-05:00,LV,Raiders
+18169627,246567,under_or_over,7.5,Longest Rush,standard,205956,RJ Harvey,1237,Broncos,RB,DEN,DEN,LV,2026-12-20T16:25:00.000-05:00,LV,Raiders
+18169236,211036,under_or_over,5.5,Longest Rush,standard,205956,Bo Nix,1237,Broncos,QB,DEN,DEN,LV,2026-12-20T16:25:00.000-05:00,LV,Raiders
 18165945,246538,under_or_over,3.5,Receptions,standard,205956,Ashton Jeanty,108,Raiders,RB,LV,DEN,LV,2026-12-20T16:25:00.000-05:00,DEN,Broncos
+18169356,211246,under_or_over,2.5,Receptions,standard,205956,Courtland Sutton,1237,Broncos,WR,DEN,DEN,LV,2026-12-20T16:25:00.000-05:00,LV,Raiders
 18165963,211036,under_or_over,1.5,Pass TDs,standard,205956,Bo Nix,1237,Broncos,QB,DEN,DEN,LV,2026-12-20T16:25:00.000-05:00,LV,Raiders
 18165938,320282,under_or_over,0.5,INT,standard,205956,Fernando Mendoza,108,Raiders,QB,LV,DEN,LV,2026-12-20T16:25:00.000-05:00,DEN,Broncos
-18166403,211072,under_or_over,269.5,Pass+Rush Yds,standard,205957,Dak Prescott,1249,Cowboys,QB,DAL,DAL,LA,2026-12-20T16:25:00.000-05:00,LA,Rams
-18145210,211072,,253.5,Pass Yards,standard,205957,Dak Prescott,1249,Cowboys,QB,DAL,DAL,LA,2026-12-20T16:25:00.000-05:00,LA,Rams
+18166403,211072,under_or_over,268.5,Pass+Rush Yds,standard,205957,Dak Prescott,1249,Cowboys,QB,DAL,DAL,LA,2026-12-20T16:25:00.000-05:00,LA,Rams
+18145210,211072,under_or_over,256.5,Pass Yards,standard,205957,Dak Prescott,1249,Cowboys,QB,DAL,DAL,LA,2026-12-20T16:25:00.000-05:00,LA,Rams
 18145211,250314,,238.5,Pass Yards,standard,205957,Matthew Stafford,3566,Rams,QB,LA,DAL,LA,2026-12-20T16:25:00.000-05:00,DAL,Cowboys
 18145999,211139,,83.5,Receiving Yards,standard,205957,CeeDee Lamb,1249,Cowboys,WR,DAL,DAL,LA,2026-12-20T16:25:00.000-05:00,LA,Rams
 18146000,244045,,63.5,Receiving Yards,standard,205957,George Pickens,1249,Cowboys,WR,DAL,DAL,LA,2026-12-20T16:25:00.000-05:00,LA,Rams
@@ -565,10 +580,11 @@ projection_id,player_id,allowed_wager_types,line_score,stat_type,odds_type,game_
 18166359,211072,under_or_over,37.5,Longest Completion,standard,205957,Dak Prescott,1249,Cowboys,QB,DAL,DAL,LA,2026-12-20T16:25:00.000-05:00,LA,Rams
 18166326,211072,under_or_over,33.5,Pass Attempts,standard,205957,Dak Prescott,1249,Cowboys,QB,DAL,DAL,LA,2026-12-20T16:25:00.000-05:00,LA,Rams
 18166393,216863,under_or_over,27.5,Receiving Yards,standard,205957,Ryan Flournoy,1249,Cowboys,WR,DAL,DAL,LA,2026-12-20T16:25:00.000-05:00,LA,Rams
-18166373,211139,under_or_over,25.5,Longest Reception,standard,205957,CeeDee Lamb,1249,Cowboys,WR,DAL,DAL,LA,2026-12-20T16:25:00.000-05:00,LA,Rams
 18166364,244045,under_or_over,24.5,Longest Reception,standard,205957,George Pickens,1249,Cowboys,WR,DAL,DAL,LA,2026-12-20T16:25:00.000-05:00,LA,Rams
+18166373,211139,under_or_over,24.5,Longest Reception,standard,205957,CeeDee Lamb,1249,Cowboys,WR,DAL,DAL,LA,2026-12-20T16:25:00.000-05:00,LA,Rams
 18166314,211072,under_or_over,21.5,Pass Completions,standard,205957,Dak Prescott,1249,Cowboys,QB,DAL,DAL,LA,2026-12-20T16:25:00.000-05:00,LA,Rams
-18166287,216863,under_or_over,16.5,Longest Reception,standard,205957,Ryan Flournoy,1249,Cowboys,WR,DAL,DAL,LA,2026-12-20T16:25:00.000-05:00,LA,Rams
+18166287,216863,under_or_over,15.5,Longest Reception,standard,205957,Ryan Flournoy,1249,Cowboys,WR,DAL,DAL,LA,2026-12-20T16:25:00.000-05:00,LA,Rams
+18171217,244046,under_or_over,15.5,Rush Attempts,standard,205957,Javonte Williams,1249,Cowboys,RB,DAL,DAL,LA,2026-12-20T16:25:00.000-05:00,LA,Rams
 18146001,244046,,12.5,Receiving Yards,standard,205957,Javonte Williams,1249,Cowboys,RB,DAL,DAL,LA,2026-12-20T16:25:00.000-05:00,LA,Rams
 18166279,244046,under_or_over,12.5,Longest Rush,standard,205957,Javonte Williams,1249,Cowboys,RB,DAL,DAL,LA,2026-12-20T16:25:00.000-05:00,LA,Rams
 18166378,244046,under_or_over,10.5,Longest Reception,standard,205957,Javonte Williams,1249,Cowboys,RB,DAL,DAL,LA,2026-12-20T16:25:00.000-05:00,LA,Rams
@@ -582,11 +598,11 @@ projection_id,player_id,allowed_wager_types,line_score,stat_type,odds_type,game_
 18166343,211166,under_or_over,1.5,FG Made,standard,205957,Brandon Aubrey,1249,Cowboys,K,DAL,DAL,LA,2026-12-20T16:25:00.000-05:00,LA,Rams
 18145189,250314,,0.5,Rush Yards,standard,205957,Matthew Stafford,3566,Rams,QB,LA,DAL,LA,2026-12-20T16:25:00.000-05:00,DAL,Cowboys
 18166306,211072,under_or_over,0.5,INT,standard,205957,Dak Prescott,1249,Cowboys,QB,DAL,DAL,LA,2026-12-20T16:25:00.000-05:00,LA,Rams
-18158388,363337,under_or_over,245.5,Pass+Rush Yds,standard,206183,Kirk Cousins,101,Vikings,QB,MIN,DET,MIN,2026-12-20T20:20:00.000-05:00,DET,Lions
-18158381,206305,under_or_over,241.5,Pass+Rush Yds,standard,206183,Jared Goff,1209,Lions,QB,DET,DET,MIN,2026-12-20T20:20:00.000-05:00,MIN,Vikings
-18145213,363337,under_or_over,239.5,Pass Yards,standard,206183,Kirk Cousins,101,Vikings,QB,MIN,DET,MIN,2026-12-20T20:20:00.000-05:00,DET,Lions
+18158388,363337,under_or_over,246.5,Pass+Rush Yds,standard,206183,Kirk Cousins,101,Vikings,QB,MIN,DET,MIN,2026-12-20T20:20:00.000-05:00,DET,Lions
+18145213,363337,under_or_over,241.5,Pass Yards,standard,206183,Kirk Cousins,101,Vikings,QB,MIN,DET,MIN,2026-12-20T20:20:00.000-05:00,DET,Lions
+18158381,206305,under_or_over,240.5,Pass+Rush Yds,standard,206183,Jared Goff,1209,Lions,QB,DET,DET,MIN,2026-12-20T20:20:00.000-05:00,MIN,Vikings
 18145212,206305,under_or_over,235.5,Pass Yards,standard,206183,Jared Goff,1209,Lions,QB,DET,DET,MIN,2026-12-20T20:20:00.000-05:00,MIN,Vikings
-18157120,206307,under_or_over,118.5,Rush+Rec Yds,standard,206183,Jahmyr Gibbs,1209,Lions,RB,DET,DET,MIN,2026-12-20T20:20:00.000-05:00,MIN,Vikings
+18157120,206307,under_or_over,115.5,Rush+Rec Yds,standard,206183,Jahmyr Gibbs,1209,Lions,RB,DET,DET,MIN,2026-12-20T20:20:00.000-05:00,MIN,Vikings
 18145366,206307,under_or_over,88.5,Rush Yards,standard,206183,Jahmyr Gibbs,1209,Lions,RB,DET,DET,MIN,2026-12-20T20:20:00.000-05:00,MIN,Vikings
 18146006,211229,under_or_over,82.5,Receiving Yards,standard,206183,Justin Jefferson,101,Vikings,WR,MIN,DET,MIN,2026-12-20T20:20:00.000-05:00,DET,Lions
 18146002,206309,under_or_over,71.5,Receiving Yards,standard,206183,Amon-Ra St. Brown,1209,Lions,WR,DET,DET,MIN,2026-12-20T20:20:00.000-05:00,MIN,Vikings
@@ -597,83 +613,86 @@ projection_id,player_id,allowed_wager_types,line_score,stat_type,odds_type,game_
 18146003,206311,under_or_over,41.5,Receiving Yards,standard,206183,Sam LaPorta,1209,Lions,TE,DET,DET,MIN,2026-12-20T20:20:00.000-05:00,MIN,Vikings
 18156995,210852,under_or_over,40.5,Receiving Yards,standard,206183,Jordan Addison,101,Vikings,WR,MIN,DET,MIN,2026-12-20T20:20:00.000-05:00,DET,Lions
 18158328,363337,under_or_over,36.5,Longest Completion,standard,206183,Kirk Cousins,101,Vikings,QB,MIN,DET,MIN,2026-12-20T20:20:00.000-05:00,DET,Lions
+18158319,363337,under_or_over,35.5,Pass Attempts,standard,206183,Kirk Cousins,101,Vikings,QB,MIN,DET,MIN,2026-12-20T20:20:00.000-05:00,DET,Lions
 18158392,206305,under_or_over,35.5,Longest Completion,standard,206183,Jared Goff,1209,Lions,QB,DET,DET,MIN,2026-12-20T20:20:00.000-05:00,MIN,Vikings
-18158302,206305,under_or_over,33.5,Pass Attempts,standard,206183,Jared Goff,1209,Lions,QB,DET,DET,MIN,2026-12-20T20:20:00.000-05:00,MIN,Vikings
 18145367,210958,under_or_over,32.5,Rush Yards,standard,206183,Aaron Jones Sr.,101,Vikings,RB,MIN,DET,MIN,2026-12-20T20:20:00.000-05:00,DET,Lions
-18158319,363337,under_or_over,32.5,Pass Attempts,standard,206183,Kirk Cousins,101,Vikings,QB,MIN,DET,MIN,2026-12-20T20:20:00.000-05:00,DET,Lions
-18158369,211229,under_or_over,25.5,Longest Reception,standard,206183,Justin Jefferson,101,Vikings,WR,MIN,DET,MIN,2026-12-20T20:20:00.000-05:00,DET,Lions
+18158302,206305,under_or_over,32.5,Pass Attempts,standard,206183,Jared Goff,1209,Lions,QB,DET,DET,MIN,2026-12-20T20:20:00.000-05:00,MIN,Vikings
+18158369,211229,under_or_over,24.5,Longest Reception,standard,206183,Justin Jefferson,101,Vikings,WR,MIN,DET,MIN,2026-12-20T20:20:00.000-05:00,DET,Lions
 18146004,206307,under_or_over,23.5,Receiving Yards,standard,206183,Jahmyr Gibbs,1209,Lions,RB,DET,DET,MIN,2026-12-20T20:20:00.000-05:00,MIN,Vikings
-18158360,210887,under_or_over,22.5,Longest Reception,standard,206183,Jameson Williams,1209,Lions,WR,DET,DET,MIN,2026-12-20T20:20:00.000-05:00,MIN,Vikings
+18167930,363337,under_or_over,23.0,Pass Completions,standard,206183,Kirk Cousins,101,Vikings,QB,MIN,DET,MIN,2026-12-20T20:20:00.000-05:00,DET,Lions
 18158374,206309,under_or_over,22.5,Longest Reception,standard,206183,Amon-Ra St. Brown,1209,Lions,WR,DET,DET,MIN,2026-12-20T20:20:00.000-05:00,MIN,Vikings
-18158335,210852,under_or_over,21.5,Longest Reception,standard,206183,Jordan Addison,101,Vikings,WR,MIN,DET,MIN,2026-12-20T20:20:00.000-05:00,DET,Lions
-18158357,206305,under_or_over,20.5,Pass Completions,standard,206183,Jared Goff,1209,Lions,QB,DET,DET,MIN,2026-12-20T20:20:00.000-05:00,MIN,Vikings
-18158290,206311,under_or_over,17.5,Longest Reception,standard,206183,Sam LaPorta,1209,Lions,TE,DET,DET,MIN,2026-12-20T20:20:00.000-05:00,MIN,Vikings
+18158357,206305,under_or_over,21.5,Pass Completions,standard,206183,Jared Goff,1209,Lions,QB,DET,DET,MIN,2026-12-20T20:20:00.000-05:00,MIN,Vikings
+18158360,210887,under_or_over,21.5,Longest Reception,standard,206183,Jameson Williams,1209,Lions,WR,DET,DET,MIN,2026-12-20T20:20:00.000-05:00,MIN,Vikings
+18158365,206307,under_or_over,20.5,Rush Attempts,standard,206183,Jahmyr Gibbs,1209,Lions,RB,DET,DET,MIN,2026-12-20T20:20:00.000-05:00,MIN,Vikings
+18158335,210852,under_or_over,19.5,Longest Reception,standard,206183,Jordan Addison,101,Vikings,WR,MIN,DET,MIN,2026-12-20T20:20:00.000-05:00,DET,Lions
+18158290,206311,under_or_over,18.5,Longest Reception,standard,206183,Sam LaPorta,1209,Lions,TE,DET,DET,MIN,2026-12-20T20:20:00.000-05:00,MIN,Vikings
 18158291,217134,under_or_over,17.5,Longest Reception,standard,206183,T.J. Hockenson,101,Vikings,TE,MIN,DET,MIN,2026-12-20T20:20:00.000-05:00,DET,Lions
-18158317,206307,under_or_over,17.5,Longest Rush,standard,206183,Jahmyr Gibbs,1209,Lions,RB,DET,DET,MIN,2026-12-20T20:20:00.000-05:00,MIN,Vikings
-18157008,246575,under_or_over,15.5,Receiving Yards,standard,206183,Isaac TeSlaa,1209,Lions,WR,DET,DET,MIN,2026-12-20T20:20:00.000-05:00,MIN,Vikings
-18158324,246524,under_or_over,13.5,Longest Rush,standard,206183,Jordan Mason,101,Vikings,RB,MIN,DET,MIN,2026-12-20T20:20:00.000-05:00,DET,Lions
+18158317,206307,under_or_over,15.5,Longest Rush,standard,206183,Jahmyr Gibbs,1209,Lions,RB,DET,DET,MIN,2026-12-20T20:20:00.000-05:00,MIN,Vikings
+18157008,246575,under_or_over,12.5,Receiving Yards,standard,206183,Isaac TeSlaa,1209,Lions,WR,DET,DET,MIN,2026-12-20T20:20:00.000-05:00,MIN,Vikings
 18157009,210958,under_or_over,12.5,Receiving Yards,standard,206183,Aaron Jones Sr.,101,Vikings,RB,MIN,DET,MIN,2026-12-20T20:20:00.000-05:00,DET,Lions
+18158311,246524,under_or_over,12.5,Rush Attempts,standard,206183,Jordan Mason,101,Vikings,RB,MIN,DET,MIN,2026-12-20T20:20:00.000-05:00,DET,Lions
 18158297,206307,under_or_over,11.5,Longest Reception,standard,206183,Jahmyr Gibbs,1209,Lions,RB,DET,DET,MIN,2026-12-20T20:20:00.000-05:00,MIN,Vikings
+18158324,246524,under_or_over,11.5,Longest Rush,standard,206183,Jordan Mason,101,Vikings,RB,MIN,DET,MIN,2026-12-20T20:20:00.000-05:00,DET,Lions
 18158340,246575,under_or_over,11.5,Longest Reception,standard,206183,Isaac TeSlaa,1209,Lions,WR,DET,DET,MIN,2026-12-20T20:20:00.000-05:00,MIN,Vikings
-18158375,210958,under_or_over,11.5,Longest Rush,standard,206183,Aaron Jones Sr.,101,Vikings,RB,MIN,DET,MIN,2026-12-20T20:20:00.000-05:00,DET,Lions
-18158343,210958,under_or_over,10.5,Rush Attempts,standard,206183,Aaron Jones Sr.,101,Vikings,RB,MIN,DET,MIN,2026-12-20T20:20:00.000-05:00,DET,Lions
+18158375,210958,under_or_over,10.5,Longest Rush,standard,206183,Aaron Jones Sr.,101,Vikings,RB,MIN,DET,MIN,2026-12-20T20:20:00.000-05:00,DET,Lions
+18158343,210958,under_or_over,9.5,Rush Attempts,standard,206183,Aaron Jones Sr.,101,Vikings,RB,MIN,DET,MIN,2026-12-20T20:20:00.000-05:00,DET,Lions
 18158394,210958,under_or_over,8.5,Longest Reception,standard,206183,Aaron Jones Sr.,101,Vikings,RB,MIN,DET,MIN,2026-12-20T20:20:00.000-05:00,DET,Lions
 18157004,370868,under_or_over,7.5,Receiving Yards,standard,206183,Cody White,101,Vikings,WR,MIN,DET,MIN,2026-12-20T20:20:00.000-05:00,DET,Lions
-18158466,206309,under_or_over,6.5,Receptions,standard,206183,Amon-Ra St. Brown,1209,Lions,WR,DET,DET,MIN,2026-12-20T20:20:00.000-05:00,MIN,Vikings
+18157007,275428,under_or_over,5.5,Receiving Yards,standard,206183,Ben Yurosek,101,Vikings,TE,MIN,DET,MIN,2026-12-20T20:20:00.000-05:00,DET,Lions
 18165613,370868,under_or_over,5.5,Longest Reception,standard,206183,Cody White,101,Vikings,WR,MIN,DET,MIN,2026-12-20T20:20:00.000-05:00,DET,Lions
-18157007,275428,under_or_over,4.5,Receiving Yards,standard,206183,Ben Yurosek,101,Vikings,TE,MIN,DET,MIN,2026-12-20T20:20:00.000-05:00,DET,Lions
 18158309,275428,under_or_over,4.5,Longest Reception,standard,206183,Ben Yurosek,101,Vikings,TE,MIN,DET,MIN,2026-12-20T20:20:00.000-05:00,DET,Lions
 18158330,246524,under_or_over,3.5,Longest Reception,standard,206183,Jordan Mason,101,Vikings,RB,MIN,DET,MIN,2026-12-20T20:20:00.000-05:00,DET,Lions
 18158379,246524,under_or_over,3.5,Receiving Yards,standard,206183,Jordan Mason,101,Vikings,RB,MIN,DET,MIN,2026-12-20T20:20:00.000-05:00,DET,Lions
+18158400,206307,under_or_over,3.5,Receptions,standard,206183,Jahmyr Gibbs,1209,Lions,RB,DET,DET,MIN,2026-12-20T20:20:00.000-05:00,MIN,Vikings
 18145190,206305,under_or_over,2.5,Rush Yards,standard,206183,Jared Goff,1209,Lions,QB,DET,DET,MIN,2026-12-20T20:20:00.000-05:00,MIN,Vikings
 18165333,206305,under_or_over,2.5,Longest Rush,standard,206183,Jared Goff,1209,Lions,QB,DET,DET,MIN,2026-12-20T20:20:00.000-05:00,MIN,Vikings
-18158377,363337,under_or_over,1.5,Longest Rush,standard,206183,Kirk Cousins,101,Vikings,QB,MIN,DET,MIN,2026-12-20T20:20:00.000-05:00,DET,Lions
-18165334,206305,under_or_over,1.5,Rush Attempts,standard,206183,Jared Goff,1209,Lions,QB,DET,DET,MIN,2026-12-20T20:20:00.000-05:00,MIN,Vikings
+18158320,363337,under_or_over,1.5,Rush Attempts,standard,206183,Kirk Cousins,101,Vikings,QB,MIN,DET,MIN,2026-12-20T20:20:00.000-05:00,DET,Lions
 18145191,363337,under_or_over,0.5,Rush Yards,standard,206183,Kirk Cousins,101,Vikings,QB,MIN,DET,MIN,2026-12-20T20:20:00.000-05:00,DET,Lions
-18158307,363337,under_or_over,0.5,INT,standard,206183,Kirk Cousins,101,Vikings,QB,MIN,DET,MIN,2026-12-20T20:20:00.000-05:00,DET,Lions
-18151702,206295,under_or_over,250.5,Pass+Rush Yds,standard,206407,Patrick Mahomes,1131,Chiefs,QB,KC,NE,KC,2026-12-21T20:15:00.000-05:00,NE,Patriots
-18145214,206295,over,236.5,Pass Yards,standard,206407,Patrick Mahomes,1131,Chiefs,QB,KC,NE,KC,2026-12-21T20:15:00.000-05:00,NE,Patriots
-18151727,337248,under_or_over,180.5,Pass+Rush Yds,standard,206407,Tommy DeVito,1232,Patriots,QB,NE,NE,KC,2026-12-21T20:15:00.000-05:00,KC,Chiefs
-18151577,337248,under_or_over,179.5,Pass Yards,standard,206407,Tommy DeVito,1232,Patriots,QB,NE,NE,KC,2026-12-21T20:15:00.000-05:00,KC,Chiefs
+18158377,363337,under_or_over,0.5,Longest Rush,standard,206183,Kirk Cousins,101,Vikings,QB,MIN,DET,MIN,2026-12-20T20:20:00.000-05:00,DET,Lions
+18151702,206295,under_or_over,248.5,Pass+Rush Yds,standard,206407,Patrick Mahomes,1131,Chiefs,QB,KC,NE,KC,2026-12-21T20:15:00.000-05:00,NE,Patriots
+18145214,206295,over,234.5,Pass Yards,standard,206407,Patrick Mahomes,1131,Chiefs,QB,KC,NE,KC,2026-12-21T20:15:00.000-05:00,NE,Patriots
+18151727,337248,under_or_over,183.5,Pass+Rush Yds,standard,206407,Tommy DeVito,1232,Patriots,QB,NE,NE,KC,2026-12-21T20:15:00.000-05:00,KC,Chiefs
+18151577,337248,under_or_over,177.5,Pass Yards,standard,206407,Tommy DeVito,1232,Patriots,QB,NE,NE,KC,2026-12-21T20:15:00.000-05:00,KC,Chiefs
 18158563,320186,under_or_over,109.5,Rush+Rec Yds,standard,206407,Kenneth Walker III,1131,Chiefs,RB,KC,NE,KC,2026-12-21T20:15:00.000-05:00,NE,Patriots
 18145370,320186,under_or_over,87.5,Rush Yards,standard,206407,Kenneth Walker III,1131,Chiefs,RB,KC,NE,KC,2026-12-21T20:15:00.000-05:00,NE,Patriots
 18158564,210968,under_or_over,74.5,Rush+Rec Yds,standard,206407,Rhamondre Stevenson,1232,Patriots,RB,NE,NE,KC,2026-12-21T20:15:00.000-05:00,KC,Chiefs
 18145369,210968,,50.5,Rush Yards,standard,206407,Rhamondre Stevenson,1232,Patriots,RB,NE,NE,KC,2026-12-21T20:15:00.000-05:00,KC,Chiefs
-18146008,211191,over,41.5,Receiving Yards,standard,206407,Travis Kelce,1131,Chiefs,TE,KC,NE,KC,2026-12-21T20:15:00.000-05:00,NE,Patriots
+18146008,211191,over,42.5,Receiving Yards,standard,206407,Travis Kelce,1131,Chiefs,TE,KC,NE,KC,2026-12-21T20:15:00.000-05:00,NE,Patriots
 18146010,363349,under_or_over,41.5,Receiving Yards,standard,206407,Josh Downs,1131,Chiefs,WR,KC,NE,KC,2026-12-21T20:15:00.000-05:00,NE,Patriots
-18146009,210206,over,37.5,Receiving Yards,standard,206407,Rashee Rice,1131,Chiefs,WR,KC,NE,KC,2026-12-21T20:15:00.000-05:00,NE,Patriots
 18151696,206295,under_or_over,36.5,Longest Completion,standard,206407,Patrick Mahomes,1131,Chiefs,QB,KC,NE,KC,2026-12-21T20:15:00.000-05:00,NE,Patriots
-18151618,206295,under_or_over,31.5,Pass Attempts,standard,206407,Patrick Mahomes,1131,Chiefs,QB,KC,NE,KC,2026-12-21T20:15:00.000-05:00,NE,Patriots
-18158590,337714,under_or_over,31.5,Rush+Rec Yds,standard,206407,Emmett Johnson,1131,Chiefs,RB,KC,NE,KC,2026-12-21T20:15:00.000-05:00,NE,Patriots
-18151601,337248,under_or_over,30.5,Longest Completion,standard,206407,Tommy DeVito,1232,Patriots,QB,NE,NE,KC,2026-12-21T20:15:00.000-05:00,KC,Chiefs
+18146009,210206,over,35.5,Receiving Yards,standard,206407,Rashee Rice,1131,Chiefs,WR,KC,NE,KC,2026-12-21T20:15:00.000-05:00,NE,Patriots
+18151618,206295,under_or_over,32.5,Pass Attempts,standard,206407,Patrick Mahomes,1131,Chiefs,QB,KC,NE,KC,2026-12-21T20:15:00.000-05:00,NE,Patriots
+18151601,337248,under_or_over,31.5,Longest Completion,standard,206407,Tommy DeVito,1232,Patriots,QB,NE,NE,KC,2026-12-21T20:15:00.000-05:00,KC,Chiefs
+18151788,246543,under_or_over,31.5,Receiving Yards,standard,206407,Mack Hollins,1232,Patriots,WR,NE,NE,KC,2026-12-21T20:15:00.000-05:00,KC,Chiefs
 18151806,320279,under_or_over,29.5,Receiving Yards,standard,206407,Romeo Doubs,1232,Patriots,WR,NE,NE,KC,2026-12-21T20:15:00.000-05:00,KC,Chiefs
+18151826,210966,under_or_over,29.5,Receiving Yards,standard,206407,Hunter Henry,1232,Patriots,TE,NE,NE,KC,2026-12-21T20:15:00.000-05:00,KC,Chiefs
 18151694,337248,under_or_over,28.5,Pass Attempts,standard,206407,Tommy DeVito,1232,Patriots,QB,NE,NE,KC,2026-12-21T20:15:00.000-05:00,KC,Chiefs
-18151788,246543,under_or_over,28.5,Receiving Yards,standard,206407,Mack Hollins,1232,Patriots,WR,NE,NE,KC,2026-12-21T20:15:00.000-05:00,KC,Chiefs
-18151826,210966,under_or_over,27.5,Receiving Yards,standard,206407,Hunter Henry,1232,Patriots,TE,NE,NE,KC,2026-12-21T20:15:00.000-05:00,KC,Chiefs
+18158590,337714,under_or_over,28.5,Rush+Rec Yds,standard,206407,Emmett Johnson,1131,Chiefs,RB,KC,NE,KC,2026-12-21T20:15:00.000-05:00,NE,Patriots
 18151837,212843,under_or_over,22.5,Receiving Yards,standard,206407,DeMario Douglas,1232,Patriots,WR,NE,NE,KC,2026-12-21T20:15:00.000-05:00,KC,Chiefs
 18151676,336245,under_or_over,20.5,Receiving Yards,standard,206407,Eli Raridon,1232,Patriots,TE,NE,NE,KC,2026-12-21T20:15:00.000-05:00,KC,Chiefs
-18151681,320186,under_or_over,20.5,Rush Attempts,standard,206407,Kenneth Walker III,1131,Chiefs,RB,KC,NE,KC,2026-12-21T20:15:00.000-05:00,NE,Patriots
+18151991,206295,under_or_over,20.5,Pass Completions,standard,206407,Patrick Mahomes,1131,Chiefs,QB,KC,NE,KC,2026-12-21T20:15:00.000-05:00,NE,Patriots
 18151670,211191,under_or_over,19.5,Longest Reception,standard,206407,Travis Kelce,1131,Chiefs,TE,KC,NE,KC,2026-12-21T20:15:00.000-05:00,NE,Patriots
 18151679,210206,under_or_over,19.5,Longest Reception,standard,206407,Rashee Rice,1131,Chiefs,WR,KC,NE,KC,2026-12-21T20:15:00.000-05:00,NE,Patriots
+18151681,320186,under_or_over,19.5,Rush Attempts,standard,206407,Kenneth Walker III,1131,Chiefs,RB,KC,NE,KC,2026-12-21T20:15:00.000-05:00,NE,Patriots
 18151664,210968,under_or_over,18.5,Receiving Yards,standard,206407,Rhamondre Stevenson,1232,Patriots,RB,NE,NE,KC,2026-12-21T20:15:00.000-05:00,KC,Chiefs
-18151784,363349,under_or_over,18.5,Longest Reception,standard,206407,Josh Downs,1131,Chiefs,WR,KC,NE,KC,2026-12-21T20:15:00.000-05:00,NE,Patriots
+18151784,363349,under_or_over,17.5,Longest Reception,standard,206407,Josh Downs,1131,Chiefs,WR,KC,NE,KC,2026-12-21T20:15:00.000-05:00,NE,Patriots
 18151622,320186,under_or_over,16.5,Receiving Yards,standard,206407,Kenneth Walker III,1131,Chiefs,RB,KC,NE,KC,2026-12-21T20:15:00.000-05:00,NE,Patriots
 18151848,320186,under_or_over,16.5,Longest Rush,standard,206407,Kenneth Walker III,1131,Chiefs,RB,KC,NE,KC,2026-12-21T20:15:00.000-05:00,NE,Patriots
 18158977,336296,under_or_over,16.5,Receiving Yards,standard,206407,Cyrus Allen,1131,Chiefs,WR,KC,NE,KC,2026-12-21T20:15:00.000-05:00,NE,Patriots
 18151645,320279,under_or_over,15.5,Longest Reception,standard,206407,Romeo Doubs,1232,Patriots,WR,NE,NE,KC,2026-12-21T20:15:00.000-05:00,KC,Chiefs
 18151813,337248,under_or_over,15.5,Rush Yards,standard,206407,Tommy DeVito,1232,Patriots,QB,NE,NE,KC,2026-12-21T20:15:00.000-05:00,KC,Chiefs
+18151641,210966,under_or_over,14.5,Longest Reception,standard,206407,Hunter Henry,1232,Patriots,TE,NE,NE,KC,2026-12-21T20:15:00.000-05:00,KC,Chiefs
 18151662,210205,under_or_over,14.5,Receiving Yards,standard,206407,Xavier Worthy,1131,Chiefs,WR,KC,NE,KC,2026-12-21T20:15:00.000-05:00,NE,Patriots
 18151714,210811,under_or_over,14.5,Receiving Yards,standard,206407,Noah Gray,1131,Chiefs,TE,KC,NE,KC,2026-12-21T20:15:00.000-05:00,NE,Patriots
 18151730,339720,under_or_over,14.5,Rush Yards,standard,206407,Corey Kiner,1232,Patriots,RB,NE,NE,KC,2026-12-21T20:15:00.000-05:00,KC,Chiefs
 18151738,210968,under_or_over,14.5,Rush Attempts,standard,206407,Rhamondre Stevenson,1232,Patriots,RB,NE,NE,KC,2026-12-21T20:15:00.000-05:00,KC,Chiefs
 18151777,246543,under_or_over,14.5,Longest Reception,standard,206407,Mack Hollins,1232,Patriots,WR,NE,NE,KC,2026-12-21T20:15:00.000-05:00,KC,Chiefs
-18158574,337714,under_or_over,14.5,Rush Yards,standard,206407,Emmett Johnson,1131,Chiefs,RB,KC,NE,KC,2026-12-21T20:15:00.000-05:00,NE,Patriots
+18151796,210205,under_or_over,13.5,Longest Reception,standard,206407,Xavier Worthy,1131,Chiefs,WR,KC,NE,KC,2026-12-21T20:15:00.000-05:00,NE,Patriots
 18158573,337714,under_or_over,13.5,Receiving Yards,standard,206407,Emmett Johnson,1131,Chiefs,RB,KC,NE,KC,2026-12-21T20:15:00.000-05:00,NE,Patriots
-18151641,210966,under_or_over,12.5,Longest Reception,standard,206407,Hunter Henry,1232,Patriots,TE,NE,NE,KC,2026-12-21T20:15:00.000-05:00,KC,Chiefs
 18151656,212843,under_or_over,12.5,Longest Reception,standard,206407,DeMario Douglas,1232,Patriots,WR,NE,NE,KC,2026-12-21T20:15:00.000-05:00,KC,Chiefs
 18151732,210968,under_or_over,12.5,Longest Rush,standard,206407,Rhamondre Stevenson,1232,Patriots,RB,NE,NE,KC,2026-12-21T20:15:00.000-05:00,KC,Chiefs
-18151796,210205,under_or_over,12.5,Longest Reception,standard,206407,Xavier Worthy,1131,Chiefs,WR,KC,NE,KC,2026-12-21T20:15:00.000-05:00,NE,Patriots
-18145192,206295,over,11.5,Rush Yards,standard,206407,Patrick Mahomes,1131,Chiefs,QB,KC,NE,KC,2026-12-21T20:15:00.000-05:00,NE,Patriots
+18158574,337714,under_or_over,12.5,Rush Yards,standard,206407,Emmett Johnson,1131,Chiefs,RB,KC,NE,KC,2026-12-21T20:15:00.000-05:00,NE,Patriots
+18145192,206295,over,10.5,Rush Yards,standard,206407,Patrick Mahomes,1131,Chiefs,QB,KC,NE,KC,2026-12-21T20:15:00.000-05:00,NE,Patriots
 18151575,336245,under_or_over,10.5,Longest Reception,standard,206407,Eli Raridon,1232,Patriots,TE,NE,NE,KC,2026-12-21T20:15:00.000-05:00,KC,Chiefs
 18151652,210811,under_or_over,10.5,Longest Reception,standard,206407,Noah Gray,1131,Chiefs,TE,KC,NE,KC,2026-12-21T20:15:00.000-05:00,NE,Patriots
 18151770,210968,under_or_over,10.5,Longest Reception,standard,206407,Rhamondre Stevenson,1232,Patriots,RB,NE,NE,KC,2026-12-21T20:15:00.000-05:00,KC,Chiefs
@@ -681,7 +700,9 @@ projection_id,player_id,allowed_wager_types,line_score,stat_type,odds_type,game_
 18165550,337248,under_or_over,8.5,Longest Rush,standard,206407,Tommy DeVito,1232,Patriots,QB,NE,NE,KC,2026-12-21T20:15:00.000-05:00,KC,Chiefs
 18151759,206295,under_or_over,7.5,Longest Rush,standard,206407,Patrick Mahomes,1131,Chiefs,QB,KC,NE,KC,2026-12-21T20:15:00.000-05:00,NE,Patriots
 18151992,370111,under_or_over,7.5,Kicking Points,standard,206407,Justin Tucker,1131,Chiefs,K,KC,NE,KC,2026-12-21T20:15:00.000-05:00,NE,Patriots
+18151604,339720,under_or_over,4.5,Rush Attempts,standard,206407,Corey Kiner,1232,Patriots,RB,NE,NE,KC,2026-12-21T20:15:00.000-05:00,KC,Chiefs
 18151773,211191,under_or_over,4.0,Receptions,standard,206407,Travis Kelce,1131,Chiefs,TE,KC,NE,KC,2026-12-21T20:15:00.000-05:00,NE,Patriots
+18151600,337248,under_or_over,3.5,Rush Attempts,standard,206407,Tommy DeVito,1232,Patriots,QB,NE,NE,KC,2026-12-21T20:15:00.000-05:00,KC,Chiefs
 18151959,210968,under_or_over,3.0,Receptions,standard,206407,Rhamondre Stevenson,1232,Patriots,RB,NE,NE,KC,2026-12-21T20:15:00.000-05:00,KC,Chiefs
 18158565,320186,under_or_over,2.5,Receptions,standard,206407,Kenneth Walker III,1131,Chiefs,RB,KC,NE,KC,2026-12-21T20:15:00.000-05:00,NE,Patriots
 18159659,320279,under_or_over,2.5,Receptions,standard,206407,Romeo Doubs,1232,Patriots,WR,NE,NE,KC,2026-12-21T20:15:00.000-05:00,KC,Chiefs
