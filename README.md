@@ -3,6 +3,8 @@
 Predicts NFL PrizePicks standard lines with a model trained on Kaggle (GPU), then compares those
 predictions with PrizePicks' own goblin/demon probabilities.
 
+How every number is calculated, step by step with figures: [docs/how_it_works.md](docs/how_it_works.md).
+
 ## Layout
 
 ```
