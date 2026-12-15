@@ -172,7 +172,7 @@ axes[1].set_xlim(0.2, 0.8)
 axes[1].set_ylim(0.3, 0.7)
 axes[1].set_xlabel('Predicted P(over), tenths of past lines')
 axes[1].set_ylabel('Share that went over')
-axes[1].set_title(f'Reliability on {len(walk):,} past lines')
+axes[1].set_title(f'Reliability on {len(walk):,} past lines (calibration fitted on these)', fontsize=10)
 axes[1].legend(loc='upper left')
 save(fig, '04_calibration.png')
 
@@ -199,16 +199,40 @@ save(fig, '05_calibration_terms.png')
 walk['confidence'] = (walk['p_cal'] - 0.5).abs()
 walk['hit'] = ((walk['p_cal'] > 0.5) == (walk['y'] == 1)).astype(int)
 walk['tier'] = pd.qcut(walk['confidence'].rank(method='first'), 5, labels=['Bottom 20%', '20-40%', '40-60%', '60-80%', 'Top 20%'])
-tiers = walk.groupby('tier', observed=True)['hit'].agg(['mean', 'size'])
-fig, ax = plt.subplots(figsize=(7.5, 3.8))
-err = 1.96 * np.sqrt(tiers['mean'] * (1 - tiers['mean']) / tiers['size'])
-ax.bar(tiers.index.astype(str), tiers['mean'], color=[LIGHT_BLUE] * 4 + [BLUE], width=0.6, yerr=err, ecolor=MUTED, capsize=3)
-ax.axhline(0.5, color=GRAY, lw=1, ls='--')
-for i, value in enumerate(tiers['mean']):
-    ax.text(i, value + err.iloc[i] + 0.004, f'{value:.1%}', ha='center', color=INK)
-ax.set_ylim(0.45, 0.62)
-ax.set_ylabel('Pick hit rate')
-ax.set_title('Past lines, by how confident the model was (out-of-sample)')
+walk['under_hit'] = 1 - walk['y']
+walk['week_id'] = walk['season'] * 100 + walk['week']
+tier_names = list(walk['tier'].cat.categories)
+week_groups = [g for _, g in walk.groupby('week_id')]
+
+
+def tier_rates(frame):
+    rates = frame.groupby('tier', observed=False)[['hit', 'under_hit']].mean()
+    return rates.reindex(tier_names)
+
+
+# Lines in one week move together, so error bars resample whole weeks (2,000 draws), not single lines.
+boot_rng = np.random.default_rng(11)
+draws = np.stack([tier_rates(pd.concat([week_groups[i] for i in boot_rng.integers(0, len(week_groups), len(week_groups))])).to_numpy()
+                  for _ in range(2000)])
+rates = tier_rates(walk)
+low, high = np.nanpercentile(draws, 2.5, axis=0), np.nanpercentile(draws, 97.5, axis=0)
+fig, ax = plt.subplots(figsize=(8, 4))
+x = np.arange(len(tier_names))
+width = 0.38
+model, under = rates['hit'].to_numpy(), rates['under_hit'].to_numpy()
+ax.bar(x - width / 2, model, width, color=BLUE, label='model pick',
+       yerr=[model - low[:, 0], high[:, 0] - model], ecolor=MUTED, capsize=3)
+ax.bar(x + width / 2, under, width, color=GRAY, label='always take the under (same lines)',
+       yerr=[under - low[:, 1], high[:, 1] - under], ecolor=MUTED, capsize=3)
+for i in range(len(x)):
+    ax.text(x[i] - width / 2, high[i, 0] + 0.004, f'{model[i]:.1%}', ha='center', color=INK, fontsize=9)
+ax.axhline(0.5, color=INK, lw=0.8, ls='--')
+ax.set_xticks(x, tier_names)
+ax.set_ylim(0.44, 0.64)
+ax.set_ylabel('Hit rate')
+ax.set_xlabel('Model confidence tier (error bars: 95%, resampling whole weeks)')
+ax.set_title('Past lines by model confidence: model vs. always-under')
+ax.legend(loc='upper left')
 save(fig, '06_hit_rate_by_confidence.png')
 
 
@@ -239,7 +263,7 @@ ax.scatter(skill['auc'], y, color=np.where(used, BLUE, GRAY), s=40, zorder=3, ed
 ax.axvline(0.5, color=INK, lw=0.8, ls='--')
 ax.set_yticks(y, [f"{m} ({n:,})" for m, n in zip(skill['market'], skill['lines'])])
 ax.set_xlabel('AUC (dot) and its 5th-percentile week bootstrap (line end); 0.5 = coin flip')
-ax.set_title(f'Markets the entry builder uses (blue: {used.sum()} of {len(skill)})')
+ax.set_title(f'Model skill by market (blue: reliably above a coin flip, {used.sum()} of {len(skill)})')
 save(fig, '07_market_skill.png')
 
 
