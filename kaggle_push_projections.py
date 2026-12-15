@@ -5,10 +5,14 @@ Usage:
   py kaggle_push_projections.py --json FILE   # a specific board JSON
   py kaggle_push_projections.py --dry-run     # build projections.csv locally, do not upload
 
-A dataset version is a full replacement. Each version holds exactly three files:
+A dataset version is a full replacement. Each version holds these files:
   projections.csv          built from the board JSON
   league_projections.json  the board JSON itself, always under this name (snapshot names are not kept)
   feature_importance.csv   the local copy, or the dataset's current copy when there is no local one
+  projections_history.csv  graded past picks (data/projections_history.csv), used by the notebook to
+                           calibrate p_over; skipped with a warning when there is no local copy
+  mirror_lines_graded.csv  graded past PrizePicks lines (labeled rows of data/mirror_labels.csv, from
+                           load_mirror_history.py) for the notebook's walk-forward backfill; skipped when absent
 Anything else in the dataset is dropped from the new version.
 """
 import argparse
@@ -18,8 +22,11 @@ import tempfile
 from datetime import datetime, timezone
 from pathlib import Path
 
+import pandas as pd
+
 from kaggle_pull_predictions import kaggle_api
-from project_paths import BOARD_JSON, FEATURE_IMPORTANCE_CSV, PLAYERS_CSV, PROJECTIONS_CSV, SNAPSHOT_DIR
+from project_paths import (BOARD_JSON, FEATURE_IMPORTANCE_CSV, HISTORY_CSV, MIRROR_LABELS_CSV, PLAYERS_CSV, PROJECTIONS_CSV,
+                           SNAPSHOT_DIR)
 from projections import build_projection_tables
 
 DATASET = 'adl212/nfl-prizepicks'
@@ -27,6 +34,8 @@ REQUIRED_COLUMNS = {'player_name', 'stat_type', 'line_score', 'team_abbreviation
 # Keys of the downloaded metadata that a new version accepts; "resources" is dropped so the
 # upload is not validated against per-file descriptions of the old file list.
 METADATA_KEYS = ('id', 'id_no', 'title', 'subtitle', 'description', 'keywords', 'licenses')
+MIRROR_COLUMNS = ['projection_id', 'pp_game_id', 'nfl_player_id', 'nfl_season', 'nfl_week', 'nfl_game_id', 'player_name',
+                  'team_abbreviation', 'stat_type', 'line_score', 'last_line', 'first_seen', 'actual_stat', 'actual_side']
 
 
 def newest_board_json():
@@ -80,6 +89,20 @@ def main():
             if not (folder / 'feature_importance.csv').is_file():
                 raise SystemExit('No feature_importance.csv locally or in the dataset. Nothing uploaded.')
             importance_source = "dataset's current copy"
+        if HISTORY_CSV.is_file():
+            shutil.copyfile(HISTORY_CSV, folder / 'projections_history.csv')
+        else:
+            print(f'Warning: {HISTORY_CSV} not found; the notebook will use uncalibrated p_over.')
+        if MIRROR_LABELS_CSV.is_file():
+            mirror = pd.read_csv(MIRROR_LABELS_CSV, low_memory=False)
+            if 'nfl_player_id' not in mirror.columns:
+                raise SystemExit(f'{MIRROR_LABELS_CSV.name} predates nfl_player_id; re-run load_mirror_history.py first.')
+            mirror = mirror[(mirror['label_status'] == 'labeled') & mirror['nfl_player_id'].notna()]
+            mirror[[column for column in MIRROR_COLUMNS if column in mirror.columns]].to_csv(
+                folder / 'mirror_lines_graded.csv', index=False)
+            print(f'Staged {len(mirror):,} graded mirror lines for the walk-forward backfill')
+        else:
+            print(f'Note: {MIRROR_LABELS_CSV.name} not found (run load_mirror_history.py); no walk-forward backfill.')
         uploaded = sorted(path.name for path in folder.iterdir())
 
         metadata_dir = folder / '_metadata'

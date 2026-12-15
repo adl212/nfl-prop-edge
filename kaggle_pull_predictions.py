@@ -2,6 +2,10 @@
 
 Usage:  py kaggle_pull_predictions.py [--dest data/projection_predictions.csv]
 
+Also downloads p_over_calibration.json (the calibration the notebook applied to p_over) to data/,
+which calculate_projection_error.py uses to recalibrate past picks, and the walk-forward backfill
+(walk_forward_predictions.csv, walk_forward_summary.json) when the run produced it.
+
 Kaggle only exposes outputs of a *saved version* ("Save Version" -> "Save & Run All"),
 not of an interactive editor session.
 """
@@ -10,7 +14,7 @@ import shutil
 import tempfile
 from pathlib import Path
 
-from project_paths import PREDICTIONS_CSV
+from project_paths import CALIBRATION_JSON, PREDICTIONS_CSV, WALK_FORWARD_CSV, WALK_FORWARD_SUMMARY_JSON
 
 KERNEL = 'adl212/nfl-prizepicks-line-edge'
 OUTPUT_NAME = PREDICTIONS_CSV.name
@@ -49,21 +53,11 @@ def download_predictions(api, dest=PREDICTIONS_CSV):
     except Exception as error:  # status is informational only
         print(f'Could not read notebook status ({error}); continuing.')
 
-    pattern = rf'(^|/){OUTPUT_NAME.replace(".", r"\.")}$'
-    with tempfile.TemporaryDirectory() as tmp:
-        token, files = None, []
-        while True:  # output listings are paged; stop once the file is found
-            files, token = api.kernels_output(KERNEL, tmp, file_pattern=pattern, force=True, page_token=token, page_size=100)
-            if files or not token:
-                break
-        if not files:
-            raise SystemExit(
-                f'{OUTPUT_NAME} is not among the outputs of the latest saved version of {KERNEL}. '
-                'Run "Save Version -> Save & Run All" on Kaggle and wait for it to finish.'
-            )
-        downloaded = Path(files[0])
-        dest.parent.mkdir(parents=True, exist_ok=True)
-        shutil.copyfile(downloaded, dest)
+    if not download_output(api, OUTPUT_NAME, dest):
+        raise SystemExit(
+            f'{OUTPUT_NAME} is not among the outputs of the latest saved version of {KERNEL}. '
+            'Run "Save Version -> Save & Run All" on Kaggle and wait for it to finish.'
+        )
 
     with open(dest, encoding='utf-8') as f:
         header = f.readline().strip().split(',')
@@ -71,6 +65,30 @@ def download_predictions(api, dest=PREDICTIONS_CSV):
     print(f'Saved {dest} ({rows:,} rows, {len(header)} columns)')
     if 'p_over' not in header:
         print('Warning: no p_over column; this output may come from an older notebook version.')
+    if download_output(api, CALIBRATION_JSON.name, CALIBRATION_JSON):
+        print(f'Saved {CALIBRATION_JSON}')
+    else:
+        print(f'No {CALIBRATION_JSON.name} in this run (older notebook version); kept any existing local copy.')
+    for path in (WALK_FORWARD_CSV, WALK_FORWARD_SUMMARY_JSON):  # only when the run did the walk-forward backfill
+        if download_output(api, path.name, path):
+            print(f'Saved {path}')
+
+
+def download_output(api, name, dest):
+    """Copy one output file of the latest saved version to dest; False when the run has no such file."""
+    pattern = rf'(^|/){name.replace(".", r"\.")}$'
+    with tempfile.TemporaryDirectory() as tmp:
+        token, files = None, []
+        while True:  # output listings are paged; stop once the file is found
+            files, token = api.kernels_output(KERNEL, tmp, file_pattern=pattern, force=True, page_token=token, page_size=100)
+            if files or not token:
+                break
+        if not files:
+            return False
+        dest = Path(dest)
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copyfile(Path(files[0]), dest)
+    return True
 
 
 if __name__ == '__main__':
