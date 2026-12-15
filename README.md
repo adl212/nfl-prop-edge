@@ -14,6 +14,7 @@ kaggle_pull_predictions.py    download projection_predictions.csv from the lates
 run_pipeline.py               all of the above in order
 label_projections.py          grade finished lines against nflverse box scores
 calculate_projection_error.py track model hit rates in data/projections_history.csv
+load_mirror_history.py        rebuild + grade past PrizePicks NFL lines from a public daily mirror (data/mirror_*.csv)
 project_paths.py              every shared file location
 
 data/                         inputs and results (snapshots/ = one archived board per scrape, git-ignored)
@@ -32,6 +33,10 @@ py run_pipeline.py --skip-scrape   # same, using a board pasted into data/league
 Then open `notebooks/prizepicks_probabilities.ipynb` and run it to archive the board and rate the picks.
 Bet the earliest lines: re-scraping replaces `data/league_projections.json`, so run the notebook's archive
 cell (section 1) before scraping again.
+
+`notebooks/historical_lines.ipynb` analyses the past lines from `load_mirror_history.py` and the walk-forward
+predictions: base rates, line movement, game context, same-game correlations and an entry backtest
+(figures in `outputs/historical_figures/`).
 
 ### One-time setup
 

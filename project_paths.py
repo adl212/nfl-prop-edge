@@ -11,11 +11,20 @@ PROJECTIONS_CSV = DATA_DIR / 'projections.csv'      # standard lines, uploaded t
 PLAYERS_CSV = DATA_DIR / 'players.csv'
 FEATURE_IMPORTANCE_CSV = DATA_DIR / 'feature_importance.csv'
 PREDICTIONS_CSV = DATA_DIR / 'projection_predictions.csv'  # downloaded from the Kaggle notebook
+CALIBRATION_JSON = DATA_DIR / 'p_over_calibration.json'  # the notebook's P(over) calibration, downloaded with it
+MIRROR_REPO_DIR = DATA_DIR / 'mirror_repo'          # clone of the public PrizePicks mirror (not committed)
+MIRROR_LINES_CSV = DATA_DIR / 'mirror_lines.csv'     # past standard lines rebuilt from the mirror's history
+MIRROR_LABELS_CSV = DATA_DIR / 'mirror_labels.csv'   # the same lines graded against nflverse box scores
+WALK_FORWARD_CSV = DATA_DIR / 'walk_forward_predictions.csv'  # out-of-sample P(over) for past lines (Kaggle notebook)
+WALK_FORWARD_SUMMARY_JSON = DATA_DIR / 'walk_forward_summary.json'
 LABELS_CSV = DATA_DIR / 'projections_with_labels.csv'
 HISTORY_CSV = DATA_DIR / 'projections_history.csv'
+PP_PROBABILITIES_CSV = DATA_DIR / 'pp_standard_probabilities.csv'  # PrizePicks ladder P(over) per standard line
 
 NOTEBOOK_DIR = ROOT / 'notebooks'
 EDGE_NOTEBOOK = NOTEBOOK_DIR / 'nfl-prizepicks-line-edge.ipynb'
 
 OUTPUT_DIR = ROOT / 'outputs'
 PROBABILITY_FIGURE_DIR = OUTPUT_DIR / 'probability_figures'
+PROJECTION_ERROR_DIR = OUTPUT_DIR / 'projection_error'
+PAIR_RESULTS_CSV = PROJECTION_ERROR_DIR / 'position_market_side.csv'  # graded hit rate per position/market/side

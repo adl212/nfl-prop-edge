@@ -244,6 +244,7 @@ def label_projections(projections, schedules, player_stats):
 
     result = projections.copy()
     result["nfl_game_id"] = pd.NA
+    result["nfl_player_id"] = pd.NA
     result["nfl_season"] = pd.NA
     result["nfl_week"] = pd.NA
     result["game_status"] = "unknown"
@@ -312,6 +313,7 @@ def label_projections(projections, schedules, player_stats):
             result.at[index, "label_status"] = "player_match_ambiguous"
             continue
 
+        result.at[index, "nfl_player_id"] = next(iter(candidates_by_id))
         actual, status = actual_stat_for_market(next(iter(candidates_by_id.values())), market)
         if status != "labeled":
             result.at[index, "label_status"] = status

@@ -10,3 +10,4 @@ cookies.txt
 # Large or regenerable data
 data/snapshots/
 outputs/feature_engineering/historical_prop_features.csv
+data/mirror_repo/
