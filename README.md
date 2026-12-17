@@ -51,6 +51,21 @@ only P(over) changes, using the residual distributions and calibration the run e
 `data/p_over_calibration.json`). A moved line also gets the line-move term, fitted on Kaggle from past lines priced at
 their last pre-game line. Lines the Kaggle run never saw are listed, not priced. After big injury news, re-run the pipeline.
 
+### Predict-only runs
+
+For new lines, new games or injury news, a predict-only run re-scores the whole board without training:
+
+```
+py run_pipeline.py --predict-only
+```
+
+Every full run saves its fitted models, residual distributions and calibration as `model_bundle.pkl`, which the pull
+copies to `data/` (not committed). `--predict-only` uploads that file with the dataset and runs the notebook with
+`PREDICT_ONLY = True`. The notebook rebuilds the features from the latest nflverse data and the current board, then
+loads the saved models. It does not run the walk-forward or the hold-out check. The models only learn from new games in
+a full run, so run one weekly (`py run_pipeline.py --local-code`). If the feature code has changed since the bundle was
+saved, the run stops and asks for a full run.
+
 `notebooks/historical_lines.ipynb` analyses the past lines from `load_mirror_history.py` and the walk-forward
 predictions: base rates, line movement, game context, same-game correlations and an entry backtest
 (figures in `outputs/historical_figures/`).

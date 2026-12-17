@@ -4,6 +4,8 @@ Usage:
   py kaggle_run_notebook.py                 # re-run the code currently saved on Kaggle
   py kaggle_run_notebook.py --wait          # ...then wait for it to finish and download projection_predictions.csv
   py kaggle_run_notebook.py --local-code    # run the local notebooks/nfl-prizepicks-line-edge.ipynb instead (overwrites Kaggle's code)
+  py kaggle_run_notebook.py --predict-only  # local code with PREDICT_ONLY = True: score the board with the saved models,
+                                            # no training (needs model_bundle.pkl in the dataset; see run_pipeline.py)
 
 The notebook's settings (GPU, internet, attached datasets) are pulled from Kaggle and sent back
 unchanged, so the run matches "Save Version -> Save & Run All" in the web editor.
@@ -23,6 +25,7 @@ LOCAL_NOTEBOOK = EDGE_NOTEBOOK
 POLL_SECONDS = 60
 QUEUE_REMINDER_MINUTES = 10
 KERNEL_URL = f'https://www.kaggle.com/code/{KERNEL}'
+PREDICT_ONLY_LINE = 'PREDICT_ONLY = False'
 
 
 def status_text(status):
@@ -44,9 +47,29 @@ def wait_for_dataset(api, timeout=900):
         time.sleep(15)
 
 
+def predict_only_notebook():
+    """The local notebook with its PREDICT_ONLY switch turned on (the local file is not changed)."""
+    notebook = json.loads(LOCAL_NOTEBOOK.read_text(encoding='utf-8'))
+    switched = 0
+    for cell in notebook['cells']:
+        lines = cell.get('source', [])
+        if isinstance(lines, str):
+            lines = lines.splitlines(keepends=True)
+        for index, line in enumerate(lines):
+            if line.rstrip('\n') == PREDICT_ONLY_LINE:
+                lines[index] = line.replace('False', 'True')
+                switched += 1
+        cell['source'] = lines
+    if switched != 1:
+        raise SystemExit(f'Expected one line {PREDICT_ONLY_LINE!r} in {LOCAL_NOTEBOOK.name}, found {switched}.')
+    return json.dumps(notebook, indent=1, ensure_ascii=False) + '\n'
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument('--local-code', action='store_true', help=f'push {LOCAL_NOTEBOOK.name} instead of the code on Kaggle')
+    parser.add_argument('--predict-only', action='store_true',
+                        help='push the local notebook with PREDICT_ONLY = True (no training; implies --local-code)')
     parser.add_argument('--acc', help='accelerator override, e.g. NvidiaTeslaT4 (default: the notebook\'s saved setting)')
     parser.add_argument('--wait', action='store_true', help='wait for the run to finish, then download the predictions')
     parser.add_argument('--max-wait-hours', type=float, default=6.0)
@@ -55,6 +78,7 @@ def main():
     parser.add_argument('--force', action='store_true',
                         help='start a new version even if one is still queued/running (the API then tracks only the new one)')
     args = parser.parse_args()
+    args.local_code = args.local_code or args.predict_only
 
     api = kaggle_api()
     wait_for_dataset(api)
@@ -72,13 +96,16 @@ def main():
         api.kernels_pull(KERNEL, path=str(folder), metadata=True)
         metadata_path = folder / 'kernel-metadata.json'
         metadata = json.loads(metadata_path.read_text(encoding='utf-8'))
-        if args.local_code:
+        if args.predict_only:
+            (folder / metadata['code_file']).write_text(predict_only_notebook(), encoding='utf-8')
+        elif args.local_code:
             shutil.copyfile(LOCAL_NOTEBOOK, folder / metadata['code_file'])
         if DATASET not in metadata.get('dataset_sources', []):
             print(f'Warning: {DATASET} is not attached to the notebook; it will run on whatever input it has.')
         if not (metadata.get('enable_gpu') or metadata.get('machine_shape') or args.acc):
             raise SystemExit('The saved notebook settings have no GPU; pass --acc NvidiaTeslaT4 (or enable a GPU on Kaggle).')
-        print(f"Pushing {'local' if args.local_code else 'Kaggle'} code with GPU={metadata.get('enable_gpu')} "
+        mode = 'local predict-only' if args.predict_only else 'local' if args.local_code else 'Kaggle'
+        print(f"Pushing {mode} code with GPU={metadata.get('enable_gpu')} "
               f"shape={args.acc or metadata.get('machine_shape')} internet={metadata.get('enable_internet')} "
               f"datasets={metadata.get('dataset_sources')}")
         response = api.kernels_push(str(folder), acc=args.acc)
@@ -110,7 +137,7 @@ def main():
             minutes = (time.time() - started) / 60
             print(f'STUCK IN QUEUE for {minutes:.0f} min. Cancel this version at {KERNEL_URL} '
                   '(this script then stops), and re-run: py run_pipeline.py --skip-scrape'
-                  + (' --local-code' if args.local_code else ''), flush=True)
+                  + (' --predict-only' if args.predict_only else ' --local-code' if args.local_code else ''), flush=True)
             next_queue_alert = time.time() + QUEUE_REMINDER_MINUTES * 60
         if state == 'complete':
             break

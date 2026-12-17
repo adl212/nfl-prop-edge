@@ -4,6 +4,7 @@ Usage:
   py kaggle_push_projections.py               # newest of data/league_projections.json and data/snapshots/*.json
   py kaggle_push_projections.py --json FILE   # a specific board JSON
   py kaggle_push_projections.py --dry-run     # build projections.csv locally, do not upload
+  py kaggle_push_projections.py --with-model-bundle   # also attach data/model_bundle.pkl (for a predict-only run)
 
 A dataset version is a full replacement. Each version holds these files:
   projections.csv          built from the board JSON
@@ -13,6 +14,8 @@ A dataset version is a full replacement. Each version holds these files:
                            calibrate p_over; skipped with a warning when there is no local copy
   mirror_lines_graded.csv  graded past PrizePicks lines (labeled rows of data/mirror_labels.csv, from
                            load_mirror_history.py) for the notebook's walk-forward backfill; skipped when absent
+  model_bundle.pkl         only with --with-model-bundle: the fitted models of the last full run, which a
+                           PREDICT_ONLY notebook run loads instead of training
 Anything else in the dataset is dropped from the new version.
 """
 import argparse
@@ -26,7 +29,7 @@ import pandas as pd
 
 from kaggle_pull_predictions import kaggle_api
 from project_paths import (BOARD_JSON, FEATURE_IMPORTANCE_CSV, HISTORY_CSV, MIRROR_LABELS_CSV, PLAYERS_CSV, PROJECTIONS_CSV,
-                           SNAPSHOT_DIR)
+                           MODEL_BUNDLE, SNAPSHOT_DIR)
 from projections import build_projection_tables
 
 DATASET = 'adl212/nfl-prizepicks'
@@ -57,8 +60,13 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument('--json', type=Path, help='board JSON to convert (default: the newest one)')
     parser.add_argument('--dry-run', action='store_true', help='write projections.csv locally but do not upload')
+    parser.add_argument('--with-model-bundle', action='store_true',
+                        help=f'also upload {MODEL_BUNDLE.name} (the last full run\'s fitted models) for a predict-only run')
     args = parser.parse_args()
 
+    if args.with_model_bundle and not MODEL_BUNDLE.is_file():
+        raise SystemExit(f'No {MODEL_BUNDLE}: run a full Kaggle version and pull it first (kaggle_pull_predictions.py). '
+                         'Nothing uploaded.')
     source = args.json or newest_board_json()
     updated_at = board_updated_at(source)
     projections, players = build_projection_tables(source)
@@ -103,6 +111,9 @@ def main():
             print(f'Staged {len(mirror):,} graded mirror lines for the walk-forward backfill')
         else:
             print(f'Note: {MIRROR_LABELS_CSV.name} not found (run load_mirror_history.py); no walk-forward backfill.')
+        if args.with_model_bundle:
+            shutil.copyfile(MODEL_BUNDLE, folder / MODEL_BUNDLE.name)
+            print(f'Staged {MODEL_BUNDLE.name} ({MODEL_BUNDLE.stat().st_size / 1e6:.0f} MB) for a predict-only run')
         uploaded = sorted(path.name for path in folder.iterdir())
 
         metadata_dir = folder / '_metadata'

@@ -4,7 +4,8 @@ Usage:  py kaggle_pull_predictions.py [--dest data/projection_predictions.csv]
 
 Also downloads p_over_calibration.json (the calibration the notebook applied to p_over) to data/,
 which calculate_projection_error.py uses to recalibrate past picks, and the walk-forward backfill
-(walk_forward_predictions.csv, walk_forward_summary.json) when the run produced it.
+(walk_forward_predictions.csv, walk_forward_summary.json) when the run produced it, and the fitted
+models (model_bundle.pkl) after a full run.
 
 Kaggle only exposes outputs of a *saved version* ("Save Version" -> "Save & Run All"),
 not of an interactive editor session.
@@ -14,7 +15,8 @@ import shutil
 import tempfile
 from pathlib import Path
 
-from project_paths import CALIBRATION_JSON, LINE_MODELS_JSON, PREDICTIONS_CSV, WALK_FORWARD_CSV, WALK_FORWARD_SUMMARY_JSON
+from project_paths import (CALIBRATION_JSON, LINE_MODELS_JSON, MODEL_BUNDLE, PREDICTIONS_CSV, WALK_FORWARD_CSV,
+                           WALK_FORWARD_SUMMARY_JSON)
 
 KERNEL = 'adl212/nfl-prizepicks-line-edge'
 OUTPUT_NAME = PREDICTIONS_CSV.name
@@ -71,6 +73,9 @@ def download_predictions(api, dest=PREDICTIONS_CSV):
         print(f'No {CALIBRATION_JSON.name} in this run (older notebook version); kept any existing local copy.')
     if download_output(api, LINE_MODELS_JSON.name, LINE_MODELS_JSON):
         print(f'Saved {LINE_MODELS_JSON} (rescore_lines.py can now reprice moved lines)')
+    if download_output(api, MODEL_BUNDLE.name, MODEL_BUNDLE):  # full runs only; predict-only runs keep the local copy
+        print(f'Saved {MODEL_BUNDLE} ({MODEL_BUNDLE.stat().st_size / 1e6:.0f} MB; run_pipeline.py --predict-only can now '
+              'score new boards without retraining)')
     for path in (WALK_FORWARD_CSV, WALK_FORWARD_SUMMARY_JSON):  # only when the run did the walk-forward backfill
         if download_output(api, path.name, path):
             print(f'Saved {path}')

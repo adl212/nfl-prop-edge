@@ -13,3 +13,4 @@ outputs/feature_engineering/historical_prop_features.csv
 data/mirror_repo/
 data/mirror_lines.csv
 data/mirror_labels.csv
+data/model_bundle.pkl
