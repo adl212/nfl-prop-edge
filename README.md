@@ -51,6 +51,13 @@ only P(over) changes, using the residual distributions and calibration the run e
 `data/p_over_calibration.json`). A moved line also gets the line-move term, fitted on Kaggle from past lines priced at
 their last pre-game line. Lines the Kaggle run never saw are listed, not priced. After big injury news, re-run the pipeline.
 
+### Tacos and suspicious lines
+
+- **Tacos** (promo lines) are priced at the discounted number, over only, and marked `is_taco` in
+  `data/projection_predictions.csv` (`tacos.py`). They stay out of the automatic entries, the ladders and the graded history.
+- Lines more than 1.5 residual standard deviations from the projection are marked `model_suspect` (`line_outliers.py`): the
+  model is probably missing something. The entry builder leaves them out (`EXCLUDE_SUSPECT_LINES`).
+
 ### Predict-only runs
 
 For new lines, new games or injury news, a predict-only run re-scores the whole board without training:

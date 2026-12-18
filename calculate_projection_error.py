@@ -103,6 +103,8 @@ def update_history(predictions, labels):
         history.loc[missing_probability, 'chosen_side'] = np.where(
             history.loc[missing_probability, 'edge_vs_line'] > 0, 'over', 'under')
 
+    if 'is_taco' in predictions.columns:  # discounted promo lines are not market lines: keep them out of the calibration data
+        predictions = predictions[~predictions['is_taco'].fillna(False).astype(bool)]
     merged = predictions[predictions['position'] != 'K'].merge(labels, on='projection_id', how='inner')
     labeled = merged[merged['label_status'] == 'labeled'].copy()
     if 'p_over' in labeled.columns:

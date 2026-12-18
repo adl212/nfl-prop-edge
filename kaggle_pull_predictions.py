@@ -11,12 +11,17 @@ Kaggle only exposes outputs of a *saved version* ("Save Version" -> "Save & Run 
 not of an interactive editor session.
 """
 import argparse
+import json
 import shutil
 import tempfile
 from pathlib import Path
 
-from project_paths import (CALIBRATION_JSON, LINE_MODELS_JSON, MODEL_BUNDLE, PREDICTIONS_CSV, WALK_FORWARD_CSV,
-                           WALK_FORWARD_SUMMARY_JSON)
+import pandas as pd
+
+from line_outliers import add_outlier_flags, print_suspects
+from project_paths import (BOARD_JSON, CALIBRATION_JSON, KAGGLE_PREDICTIONS_CSV, LINE_MODELS_JSON, MODEL_BUNDLE, PREDICTIONS_CSV,
+                           WALK_FORWARD_CSV, WALK_FORWARD_SUMMARY_JSON)
+from tacos import apply_tacos, board_tacos, print_tacos
 
 KERNEL = 'adl212/nfl-prizepicks-line-edge'
 OUTPUT_NAME = PREDICTIONS_CSV.name
@@ -61,10 +66,16 @@ def download_predictions(api, dest=PREDICTIONS_CSV):
             'Run "Save Version -> Save & Run All" on Kaggle and wait for it to finish.'
         )
 
-    with open(dest, encoding='utf-8') as f:
-        header = f.readline().strip().split(',')
-        rows = sum(1 for _ in f)
-    print(f'Saved {dest} ({rows:,} rows, {len(header)} columns)')
+    predictions = pd.read_csv(dest, low_memory=False)
+    if {'predicted_stat', 'line_score', 'validation_residual_std'} <= set(predictions.columns):
+        if dest == PREDICTIONS_CSV:
+            shutil.copyfile(dest, KAGGLE_PREDICTIONS_CSV)  # the untouched Kaggle output: every rescore starts from it
+        predictions = add_outlier_flags(predictions)
+        predictions.to_csv(dest, index=False)
+    header = list(predictions.columns)
+    print(f'Saved {dest} ({len(predictions):,} rows, {len(header)} columns)')
+    if 'model_suspect' in predictions.columns:
+        print_suspects(predictions)
     if 'p_over' not in header:
         print('Warning: no p_over column; this output may come from an older notebook version.')
     if download_output(api, CALIBRATION_JSON.name, CALIBRATION_JSON):
@@ -73,6 +84,10 @@ def download_predictions(api, dest=PREDICTIONS_CSV):
         print(f'No {CALIBRATION_JSON.name} in this run (older notebook version); kept any existing local copy.')
     if download_output(api, LINE_MODELS_JSON.name, LINE_MODELS_JSON):
         print(f'Saved {LINE_MODELS_JSON} (rescore_lines.py can now reprice moved lines)')
+        if BOARD_JSON.is_file() and 'line_model' in predictions.columns:  # promo lines: price the discounted number
+            predictions = apply_tacos(predictions, board_tacos(BOARD_JSON), json.loads(LINE_MODELS_JSON.read_text(encoding='utf-8')))
+            predictions.to_csv(dest, index=False)
+            print_tacos(predictions)
     if download_output(api, MODEL_BUNDLE.name, MODEL_BUNDLE):  # full runs only; predict-only runs keep the local copy
         print(f'Saved {MODEL_BUNDLE} ({MODEL_BUNDLE.stat().st_size / 1e6:.0f} MB; run_pipeline.py --predict-only can now '
               'score new boards without retraining)')

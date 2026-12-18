@@ -28,7 +28,9 @@ from scipy.special import ndtr, ndtri
 from scipy.stats import nbinom, poisson
 
 from project_paths import BOARD_JSON, CALIBRATION_JSON, KAGGLE_PREDICTIONS_CSV, LINE_MODELS_JSON, PREDICTIONS_CSV
+from line_outliers import add_outlier_flags, print_suspects
 from projections import build_projection_tables
+from tacos import TACO_COLUMNS, apply_tacos, board_tacos, print_tacos
 
 CONTEXT_TERMS = ['line_raised_catch', 'line_raised_other', 'line_size', 'division_game', 'big_spread']
 MATCH_KEYS = ['player_id', 'stat_type', 'game_id']
@@ -153,9 +155,10 @@ def price(frame, export, calibration):
 
 
 def kaggle_predictions():
-    """The Kaggle run's predictions: a fresh pull (no rescored_at column) is saved as the base first."""
+    """The Kaggle run's predictions. The pull saves them as the base; a fresh file from an older pull (neither
+    rescored nor taco-priced yet) is saved as the base here."""
     current = pd.read_csv(PREDICTIONS_CSV, low_memory=False) if PREDICTIONS_CSV.is_file() else None
-    if current is not None and 'rescored_at' not in current.columns:
+    if current is not None and not {'rescored_at', 'is_taco'} & set(current.columns):
         shutil.copyfile(PREDICTIONS_CSV, KAGGLE_PREDICTIONS_CSV)
         return current
     if not KAGGLE_PREDICTIONS_CSV.is_file():
@@ -191,7 +194,11 @@ def main():
     for frame in (base, board):
         for column in MATCH_KEYS + ['projection_id']:
             frame[column] = as_key(frame[column])
-    board = board.drop_duplicates(MATCH_KEYS)
+    # A taco can sit next to a regular line for the same player and market: keep both, and compare with the regular one.
+    tacos = board_tacos(args.json)
+    board['_taco'] = board['projection_id'].isin(tacos)
+    board = board.drop_duplicates(MATCH_KEYS + ['_taco'])
+    base = base.iloc[np.argsort(base['projection_id'].isin(tacos).to_numpy(), kind='stable')]
     base_keyed = base.drop_duplicates(MATCH_KEYS).set_index(MATCH_KEYS).copy()
 
     keys = pd.MultiIndex.from_frame(board[MATCH_KEYS])
@@ -201,15 +208,17 @@ def main():
     for column in BOARD_COLUMNS:
         new[column] = board.loc[known, column].to_numpy() if column in board.columns else new.get(f'kaggle_{column}')
     new['line_score'] = pd.to_numeric(new['line_score'], errors='coerce')
-    new = price(new, export, calibration)
+    new = add_outlier_flags(price(new, export, calibration))  # the gap is recomputed at the new line
+    new = apply_tacos(new, tacos, export)
     new['rescored_at'] = datetime.now(timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
     new = new[[column for column in base.columns if column in new.columns]
-              + [column for column in ['kaggle_line_score', 'kaggle_projection_id', 'line_moved', 'rescored_at'] if column in new.columns]]
+              + [column for column in ['line_gap_z', 'model_suspect', *TACO_COLUMNS, 'kaggle_line_score', 'kaggle_projection_id', 'line_moved', 'rescored_at']
+                 if column in new.columns and column not in base.columns]]
     new.to_csv(PREDICTIONS_CSV, index=False)
 
-    moved = new[(new['line_score'] != new['kaggle_line_score']) & new['p_over'].notna()]
+    moved = new[(new['line_score'] != new['kaggle_line_score']) & new['p_over'].notna() & ~new['is_taco']]
     unknown = board.loc[~known]
-    dropped = len(base_keyed) - int(known.sum())
+    dropped = int((~base_keyed.index.isin(keys)).sum())
     print(f'Repriced {len(new):,} lines from {args.json.name} with the Kaggle model -> {PREDICTIONS_CSV}')
     move = calibration.get('line_move') or {}
     if move.get('used'):
@@ -229,6 +238,9 @@ def main():
     if len(unknown):
         counts = unknown['stat_type'].value_counts()
         print('\nNot priced (needs a Kaggle run):', ', '.join(f'{market} {n}' for market, n in counts.items()))
+    print()
+    print_tacos(new)
+    print_suspects(new)
 
 
 if __name__ == '__main__':
