@@ -462,8 +462,8 @@ def plot_market_side(picks, path, min_picks=MIN_CELL_PICKS):
     shown = table[table['n'] >= min_picks]
     if shown.empty:
         return None, table
-    # Markets with the most graded picks at the top, so the most reliable rows are read first.
-    markets = shown.groupby('market')['n'].sum().sort_values().index.tolist()
+    # Markets with the best-hitting side at the top (same order as the position figure).
+    markets = shown.groupby('market')['hit_rate'].max().sort_values().index.tolist()
     fig = plot_split_by_side(shown, 'market', markets, 'Hit rate by market and side',
                              side_subtitle(picks, min_picks, 'sides'), path)
     return fig, table
