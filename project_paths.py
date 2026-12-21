@@ -22,6 +22,7 @@ WALK_FORWARD_CSV = DATA_DIR / 'walk_forward_predictions.csv'  # out-of-sample P(
 WALK_FORWARD_SUMMARY_JSON = DATA_DIR / 'walk_forward_summary.json'
 LABELS_CSV = DATA_DIR / 'projections_with_labels.csv'
 HISTORY_CSV = DATA_DIR / 'projections_history.csv'
+PREDICTION_ARCHIVE_DIR = DATA_DIR / 'prediction_archive'  # every pulled Kaggle prediction file, kept for grading
 PP_PROBABILITIES_CSV = DATA_DIR / 'pp_standard_probabilities.csv'  # PrizePicks ladder P(over) per standard line
 
 NOTEBOOK_DIR = ROOT / 'notebooks'

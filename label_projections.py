@@ -87,11 +87,15 @@ def _text(value):
     return str(value).strip()
 
 
+TEAM_ALIASES = {"JAC": "JAX", "LAR": "LA", "WSH": "WAS"}  # PrizePicks codes -> nflverse codes
+
+
 def _team_abbreviation(value):
     team = _text(value)
     if not team:
         return ""
-    return TEAM_NAME_TO_ABBR.get(team, team.upper())
+    code = TEAM_NAME_TO_ABBR.get(team, team.upper())
+    return TEAM_ALIASES.get(code, code)
 
 
 def normalize_player_name(name):
@@ -352,6 +356,40 @@ def _seasons_for_projections(projections):
     return sorted(season for season in seasons if season > 1900)
 
 
+def load_nfl_tables(projections):
+    """nflverse schedules for the projections' seasons, and weekly player stats for the games that are final."""
+    try:  # Norton's SSL scanning re-signs HTTPS; the Windows certificate store trusts it, Python's bundle does not
+        import truststore
+        truststore.inject_into_ssl()
+    except ImportError:
+        pass
+    import nflreadpy as nfl
+
+    schedule_seasons = _seasons_for_projections(projections)
+    if not schedule_seasons:
+        raise ValueError("No usable game_start_time values found in the projections.")
+    schedules = pd.DataFrame(nfl.load_schedules(seasons=schedule_seasons).to_dicts())
+    matched_games = set()
+    schedule_lookup = _schedule_lookup(schedules)
+    for projection in projections.to_dict("records"):
+        key = (
+            _date_key(projection.get("game_start_time")),
+            _team_abbreviation(projection.get("away_team")),
+            _team_abbreviation(projection.get("home_team")),
+        )
+        for game in schedule_lookup.get(key, []):
+            if _number(game, "home_score") is not None and _number(game, "away_score") is not None:
+                matched_games.add((_text(game.get("game_id")), int(game["season"])))
+    if matched_games:
+        player_seasons = sorted({season for _, season in matched_games})
+        player_stats = pd.DataFrame(
+            nfl.load_player_stats(seasons=player_seasons, summary_level="week").to_dicts()
+        )
+    else:
+        player_stats = pd.DataFrame()
+    return schedules, player_stats
+
+
 def main():
     parser = argparse.ArgumentParser(
         description="Label PrizePicks projections with completed nflreadpy player stats."
@@ -368,33 +406,7 @@ def main():
         raise FileNotFoundError(f"Projection input file not found: {input_path}")
 
     projections = pd.read_csv(input_path)
-    schedule_seasons = _seasons_for_projections(projections)
-    if not schedule_seasons:
-        raise ValueError("No usable game_start_time values found in projections.csv.")
-
-    import nflreadpy as nfl
-
-    schedules = pd.DataFrame(nfl.load_schedules(seasons=schedule_seasons).to_dicts())
-    matched_games = set()
-    schedule_lookup = _schedule_lookup(schedules)
-    for projection in projections.to_dict("records"):
-        key = (
-            _date_key(projection.get("game_start_time")),
-            _team_abbreviation(projection.get("away_team")),
-            _team_abbreviation(projection.get("home_team")),
-        )
-        for game in schedule_lookup.get(key, []):
-            if _number(game, "home_score") is not None and _number(game, "away_score") is not None:
-                matched_games.add((_text(game.get("game_id")), int(game["season"])))
-
-    if matched_games:
-        player_seasons = sorted({season for _, season in matched_games})
-        player_stats = pd.DataFrame(
-            nfl.load_player_stats(seasons=player_seasons, summary_level="week").to_dicts()
-        )
-    else:
-        player_stats = pd.DataFrame()
-
+    schedules, player_stats = load_nfl_tables(projections)
     labeled = label_projections(projections, schedules, player_stats)
     output_path.parent.mkdir(parents=True, exist_ok=True)
     labeled.to_csv(output_path, index=False)

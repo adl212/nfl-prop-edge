@@ -1,10 +1,16 @@
-"""Append graded model picks to data/projections_history.csv, then show where the model wins and loses.
+"""Grade every model pick whose game is final, add it to data/projections_history.csv, then show where the model wins and loses.
 
 Usage:
-  py calculate_projection_error.py                                  # grade with data/projection_predictions.csv
-  py calculate_projection_error.py --predictions old_predictions.csv # grade a past game with the predictions made before it
+  py calculate_projection_error.py                                  # grade every archived prediction file
+  py calculate_projection_error.py --predictions old_predictions.csv # also grade this file
   py calculate_projection_error.py --no-show                         # save the figures without opening windows
   py calculate_projection_error.py --raw                             # grade the model's uncalibrated P(over)
+
+Sources: every file in data/prediction_archive/ (kaggle_pull_predictions.py saves each pull there), plus the current
+data/projection_predictions.csv. Each run labels all of their lines against nflverse box scores (label_projections.py),
+so a game is graded whenever its stats are posted, whichever board it was on. A pick is one line per player, market and
+game: the earliest prediction is kept (bets use the earliest lines), and picks already in the history are never
+replaced. Tacos (promo lines) are left out.
 
 Every past pick is regraded with the newest P(over) calibration (data/p_over_calibration.json, fitted by the
 Kaggle notebook): p_over and the chosen side are recomputed from p_over_raw, which is never changed.
@@ -15,6 +21,7 @@ removes a pushed leg from the entry.
 import argparse
 import json
 import warnings
+from pathlib import Path
 
 import matplotlib.pyplot as plt
 import numpy as np
@@ -22,8 +29,10 @@ import pandas as pd
 from matplotlib.ticker import PercentFormatter
 from scipy.stats import norm
 
-from project_paths import (CALIBRATION_JSON, HISTORY_CSV, LABELS_CSV, PAIR_RESULTS_CSV, PP_PROBABILITIES_CSV, PREDICTIONS_CSV,
-                           PROJECTION_ERROR_DIR)
+from label_projections import label_projections, load_nfl_tables
+from project_paths import (CALIBRATION_JSON, HISTORY_CSV, LABELS_CSV, PAIR_RESULTS_CSV, PP_PROBABILITIES_CSV,
+                           PREDICTION_ARCHIVE_DIR, PREDICTIONS_CSV, PROJECTION_ERROR_DIR, SNAPSHOT_DIR)
+from tacos import as_id, board_tacos
 
 FIGURE_DIR = PROJECTION_ERROR_DIR
 BREAK_EVEN = 0.542       # best per-leg break-even (6-pick Flex); see notebooks/prizepicks_probabilities.ipynb
@@ -46,9 +55,8 @@ HISTORY_COLUMNS += CONTEXT_COLUMNS
 
 def parse_args():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    parser.add_argument('--predictions', default=PREDICTIONS_CSV,
-                        help='predictions made before the game (default: the current data/projection_predictions.csv)')
-    parser.add_argument('--labels', default=LABELS_CSV)
+    parser.add_argument('--predictions', action='append', default=[],
+                        help='also grade this predictions file (made before its games); may be repeated')
     parser.add_argument('--no-show', action='store_true', help='save figures without displaying them')
     parser.add_argument('--raw', action='store_true', help="use the model's uncalibrated P(over) for every pick")
     return parser.parse_args()
@@ -88,6 +96,74 @@ def recalibrate_history(history, raw=False):
     return history
 
 
+# Columns of a board row (projections.csv); labels are built from these so they merge with the predictions as before.
+BOARD_COLUMNS = ['projection_id', 'player_id', 'allowed_wager_types', 'line_score', 'stat_type', 'odds_type', 'game_id',
+                 'player_name', 'team_id', 'team_name', 'position', 'team_abbreviation', 'away_team', 'home_team',
+                 'game_start_time', 'opponent_team', 'opponent_team_name']
+PICK_KEY = ['player_id', 'stat_type', 'game_id']
+
+
+def prediction_sources(extra=()):
+    """Archived prediction files, oldest first, then any extra files, then the current predictions."""
+    sources = sorted(PREDICTION_ARCHIVE_DIR.glob('projection_predictions_*.csv')) if PREDICTION_ARCHIVE_DIR.is_dir() else []
+    for path in [*map(Path, extra), PREDICTIONS_CSV]:
+        if path.is_file() and path.resolve() not in {source.resolve() for source in sources}:
+            sources.append(path)
+    return sources
+
+
+def known_tacos():
+    """Projection ids of every taco seen in the archived boards."""
+    ids = set()
+    for path in sorted(SNAPSHOT_DIR.glob('league_projections_*.json')) if SNAPSHOT_DIR.is_dir() else []:
+        try:
+            ids |= set(board_tacos(path))
+        except (OSError, ValueError, KeyError):
+            continue
+    return ids
+
+
+def collect_predictions(sources):
+    """One row per pick from every source: the earliest prediction per projection, then per player/market/game."""
+    frames = []
+    for order, path in enumerate(sources):
+        frame = pd.read_csv(path, low_memory=False)
+        if not {'projection_id', 'predicted_stat', 'line_score', 'stat_type'} <= set(frame.columns):
+            print(f'Skipped {path.name}: not a predictions file')
+            continue
+        frames.append(frame.assign(_order=order, _source=path.name))
+    if not frames:
+        return pd.DataFrame()
+    predictions = pd.concat(frames, ignore_index=True)
+    for column in ['projection_id', *PICK_KEY]:
+        predictions[column] = as_id(predictions[column]).to_numpy()
+    tacos = known_tacos()
+    is_taco = predictions['projection_id'].isin(tacos)
+    if 'is_taco' in predictions.columns:
+        is_taco |= predictions['is_taco'].fillna(False).astype(bool)
+    predictions = predictions[~is_taco & predictions['predicted_stat'].notna()]
+    predictions = predictions.sort_values('_order', kind='stable')
+    predictions = predictions.drop_duplicates('projection_id').drop_duplicates(PICK_KEY)
+    return predictions.drop(columns='_order').reset_index(drop=True)
+
+
+def label_predictions(predictions, history):
+    """Label the picks not yet in the history whose games have kicked off."""
+    known = set(history.index.astype(str)) if len(history) else set()
+    kicked_off = pd.to_datetime(predictions['game_start_time'], utc=True, errors='coerce') < pd.Timestamp.now(tz='UTC')
+    todo = predictions[kicked_off & ~predictions['projection_id'].isin(known)]
+    if todo.empty:
+        return pd.DataFrame(columns=BOARD_COLUMNS + ['label_status'])
+    board = todo[[column for column in BOARD_COLUMNS if column in todo.columns]]
+    schedules, player_stats = load_nfl_tables(board)
+    labels = label_projections(board, schedules, player_stats)
+    labels.to_csv(LABELS_CSV, index=False)
+    counts = labels['label_status'].value_counts()
+    print(f"Labeled {len(labels):,} lines from {predictions['_source'].nunique()} prediction file(s): "
+          + ', '.join(f'{status} {n:,}' for status, n in counts.items()))
+    return labels
+
+
 def label_context(labels):
     """projection_id -> position and matchup, used to fill those columns for every history row."""
     context = labels.drop_duplicates('projection_id').set_index('projection_id')
@@ -98,6 +174,7 @@ def label_context(labels):
 def update_history(predictions, labels):
     history = pd.read_csv(HISTORY_CSV, index_col='projection_id') if HISTORY_CSV.is_file() else pd.DataFrame()
     if len(history):
+        history.index = as_id(history.index).to_numpy()
         # Repair rows recorded under the old NaN-probability bug: no p_over means the side comes from the edge's sign.
         missing_probability = history['p_over'].isna() & history['edge_vs_line'].notna()
         history.loc[missing_probability, 'chosen_side'] = np.where(
@@ -124,6 +201,9 @@ def update_history(predictions, labels):
     new = labeled.set_index('projection_id')
     new = new[[column for column in HISTORY_COLUMNS if column in new.columns]]
     added = new.loc[new.index.difference(history.index)]
+    if len(history) and len(added):  # one pick per player, market and game: an earlier line already graded wins
+        key = lambda frame: as_id(frame['player_id_x']) + '|' + frame['stat_type_x'].astype(str) + '|' + as_id(frame['game_id_x'])
+        added = added[~key(added.reset_index()).isin(set(key(history.reset_index()))).to_numpy()]
     combined = pd.concat([history, added])
 
     # Rows recorded before calibration existed hold the raw probability in p_over.
@@ -218,10 +298,10 @@ def plot_ranked(table, label_column, title, subtitle, path, show, margin=None):
 
 
 def consistency_margin(row):
-    """hits/picks, games won-lost and first/second-half hit rates, with ▲/▼ when both halves agree."""
+    """hits/picks, games won-lost-tied (+ one-pick games) and first/second-half hit rates, ▲/▼ when both halves agree."""
     halves = '/'.join('–' if np.isnan(value) else f'{value:.0%}' for value in (row.first_half, row.second_half))
     mark = {'wins both halves': '  ▲', 'loses both halves': '  ▼'}.get(row.verdict, '')
-    return f'{int(row.hits)}/{int(row.n)}  games {int(row.games_won)}-{int(row.games_lost)}  halves {halves}{mark}'
+    return f'{int(row.hits)}/{int(row.n)}  games {int(row.games_won)}-{int(row.games_lost)}-{int(row.games_tied)} +{int(row.games_single)} one-pick  halves {halves}{mark}'
 
 
 def plot_sides(picks, path):
@@ -318,6 +398,7 @@ def consistency_table(picks, keys, names):
     rows = []
     for key, group in picks.groupby(keys):
         per_game = group.groupby('matchup')['hit'].agg(['mean', 'count'])
+        single = int((per_game['count'] == 1).sum())  # one pick can't show a game-level edge: counted apart
         per_game = per_game[per_game['count'] >= 2]
         halves = group.groupby('half')['hit'].agg(['mean', 'count'])
         first = halves['mean'].get('first', np.nan) if halves['count'].get('first', 0) >= 5 else np.nan
@@ -330,6 +411,7 @@ def consistency_table(picks, keys, names):
             verdict = ''
         rows.append({**dict(zip(names, key)), 'hits': int(group['hit'].sum()), 'n': len(group),
                      'games_won': int((per_game['mean'] > 0.5).sum()), 'games_lost': int((per_game['mean'] < 0.5).sum()),
+                     'games_tied': int((per_game['mean'] == 0.5).sum()), 'games_single': single,
                      'first_half': first, 'second_half': second, 'verdict': verdict})
     table = pd.DataFrame(rows)
     table['hit_rate'] = table['hits'] / table['n']
@@ -371,7 +453,7 @@ def plot_split_by_side(shown, row_column, rows, title, subtitle, path):
 def side_subtitle(picks, min_picks, what):
     games = picks['matchup'].nunique()
     return (f'{len(picks)} graded picks over {games} games; {what} with {min_picks}+ picks. Margin: hits/picks, games '
-            f'won-lost (2+ picks), first/second-half hit rate; ▲/▼ = above/below 50% in both halves')
+            f'won-lost-tied (2+ picks) + games with one pick, first/second-half hit rate; ▲/▼ = above/below 50% in both halves')
 
 
 def plot_market_side(picks, path, min_picks=MIN_CELL_PICKS):
@@ -404,7 +486,7 @@ def print_market_position(table, min_picks=MIN_CELL_PICKS):
     shown = table[table['n'] >= min_picks].sort_values('hit_rate', ascending=False)
     percent = '{:.0%}'.format
     print(f'\nPosition x market x side ({min_picks}+ picks, best first):')
-    print(shown[['position', 'market', 'side', 'hits', 'n', 'hit_rate', 'low', 'high', 'games_won', 'games_lost',
+    print(shown[['position', 'market', 'side', 'hits', 'n', 'hit_rate', 'low', 'high', 'games_won', 'games_lost', 'games_tied', 'games_single',
                  'first_half', 'second_half', 'verdict']].to_string(index=False, na_rep='-', formatters={
         'hit_rate': '{:.1%}'.format, 'low': percent, 'high': percent, 'first_half': percent, 'second_half': percent}))
 
@@ -413,7 +495,7 @@ def print_market_side(table, min_picks=MIN_CELL_PICKS):
     shown = table[table['n'] >= min_picks].sort_values('hit_rate')
     percent = '{:.0%}'.format
     print(f'\nMarket x side ({min_picks}+ picks, worst first):')
-    print(shown[['market', 'side', 'hits', 'n', 'hit_rate', 'low', 'high', 'games_won', 'games_lost', 'first_half',
+    print(shown[['market', 'side', 'hits', 'n', 'hit_rate', 'low', 'high', 'games_won', 'games_lost', 'games_tied', 'games_single', 'first_half',
                  'second_half', 'verdict']].to_string(index=False, na_rep='-', formatters={
         'hit_rate': '{:.1%}'.format, 'low': percent, 'high': percent, 'first_half': percent, 'second_half': percent}))
 
@@ -526,7 +608,15 @@ def main():
     args = parse_args()
     warnings.filterwarnings('ignore')
     pd.set_option('display.width', 160)
-    history = update_history(pd.read_csv(args.predictions), pd.read_csv(args.labels))
+    sources = prediction_sources(args.predictions)
+    predictions = collect_predictions(sources)
+    existing = pd.read_csv(HISTORY_CSV, index_col='projection_id') if HISTORY_CSV.is_file() else pd.DataFrame()
+    labels = label_predictions(predictions, existing) if len(predictions) else pd.DataFrame()
+    if len(labels):
+        history = update_history(predictions.drop(columns='_source'), labels)
+    else:
+        print('No new picks to grade.')
+        history = existing
     history = recalibrate_history(history, raw=args.raw)
     history[HISTORY_COLUMNS].to_csv(HISTORY_CSV)
 

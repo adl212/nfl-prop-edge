@@ -16,7 +16,7 @@ kaggle_pull_predictions.py    download projection_predictions.csv from the lates
 run_pipeline.py               all of the above in order
 rescore_lines.py              reprice a newer board with the week's Kaggle model (no retraining)
 label_projections.py          grade finished lines against nflverse box scores
-calculate_projection_error.py track model hit rates in data/projections_history.csv
+calculate_projection_error.py label every archived prediction (data/prediction_archive/) and track hit rates
 load_mirror_history.py        rebuild + grade past PrizePicks NFL lines from a public daily mirror (data/mirror_*.csv)
 project_paths.py              every shared file location
 

@@ -20,7 +20,7 @@ import pandas as pd
 
 from line_outliers import add_outlier_flags, print_suspects
 from project_paths import (BOARD_JSON, CALIBRATION_JSON, KAGGLE_PREDICTIONS_CSV, LINE_MODELS_JSON, MODEL_BUNDLE, PREDICTIONS_CSV,
-                           WALK_FORWARD_CSV, WALK_FORWARD_SUMMARY_JSON)
+                           PREDICTION_ARCHIVE_DIR, WALK_FORWARD_CSV, WALK_FORWARD_SUMMARY_JSON)
 from tacos import apply_tacos, board_tacos, print_tacos
 
 KERNEL = 'adl212/nfl-prizepicks-line-edge'
@@ -88,6 +88,11 @@ def download_predictions(api, dest=PREDICTIONS_CSV):
             predictions = apply_tacos(predictions, board_tacos(BOARD_JSON), json.loads(LINE_MODELS_JSON.read_text(encoding='utf-8')))
             predictions.to_csv(dest, index=False)
             print_tacos(predictions)
+    if dest == PREDICTIONS_CSV:  # calculate_projection_error.py grades every archived file once its games are final
+        PREDICTION_ARCHIVE_DIR.mkdir(parents=True, exist_ok=True)
+        archived = PREDICTION_ARCHIVE_DIR / f"projection_predictions_{pd.Timestamp.now(tz='UTC'):%Y%m%dT%H%MZ}.csv"
+        shutil.copyfile(dest, archived)
+        print(f'Archived {archived.name}')
     if download_output(api, MODEL_BUNDLE.name, MODEL_BUNDLE):  # full runs only; predict-only runs keep the local copy
         print(f'Saved {MODEL_BUNDLE} ({MODEL_BUNDLE.stat().st_size / 1e6:.0f} MB; run_pipeline.py --predict-only can now '
               'score new boards without retraining)')
