@@ -3,12 +3,13 @@
 import argparse
 import math
 import re
+import sys
 from pathlib import Path
 
 import pandas as pd
 
-
-from project_paths import LABELS_CSV, PROJECTIONS_CSV
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))  # project root, for the imports below
+from shared.project_paths import LABELS_CSV, PROJECTIONS_CSV  # noqa: E402
 
 DEFAULT_INPUT = PROJECTIONS_CSV
 DEFAULT_OUTPUT = LABELS_CSV
@@ -240,7 +241,7 @@ def label_projections(projections, schedules, player_stats):
     if not required.issubset(projections.columns):
         missing = sorted(required - set(projections.columns))
         raise ValueError(
-            f"projections.csv is missing {missing}; regenerate it with projections.py "
+            f"projections.csv is missing {missing}; regenerate it with kaggle_pipeline/step2_push_projections.py --dry-run "
             "to include game matchup and kickoff fields."
         )
     if "team_abbreviation" not in projections.columns and "team" not in projections.columns:

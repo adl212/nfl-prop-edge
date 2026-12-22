@@ -1,7 +1,7 @@
 """Every file location the scripts and notebooks share, relative to the project root."""
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parents[1]
 
 DATA_DIR = ROOT / 'data'
 SNAPSHOT_DIR = DATA_DIR / 'snapshots'              # one archived board JSON per distinct scrape
@@ -12,7 +12,7 @@ PLAYERS_CSV = DATA_DIR / 'players.csv'
 FEATURE_IMPORTANCE_CSV = DATA_DIR / 'feature_importance.csv'
 PREDICTIONS_CSV = DATA_DIR / 'projection_predictions.csv'  # downloaded from the Kaggle notebook
 CALIBRATION_JSON = DATA_DIR / 'p_over_calibration.json'  # the notebook's P(over) calibration, downloaded with it
-LINE_MODELS_JSON = DATA_DIR / 'line_models.json'  # residual distributions + line sizes, for rescore_lines.py
+LINE_MODELS_JSON = DATA_DIR / 'line_models.json'  # residual distributions + line sizes, for predictions/rescore_lines.py
 KAGGLE_PREDICTIONS_CSV = DATA_DIR / 'projection_predictions_kaggle.csv'  # the Kaggle run's predictions, kept when rescoring
 MODEL_BUNDLE = DATA_DIR / 'model_bundle.pkl'  # fitted models from the last full Kaggle run, for predict-only runs (not committed)
 MIRROR_REPO_DIR = DATA_DIR / 'mirror_repo'          # clone of the public PrizePicks mirror (not committed)
@@ -25,8 +25,7 @@ HISTORY_CSV = DATA_DIR / 'projections_history.csv'
 PREDICTION_ARCHIVE_DIR = DATA_DIR / 'prediction_archive'  # every pulled Kaggle prediction file, kept for grading
 PP_PROBABILITIES_CSV = DATA_DIR / 'pp_standard_probabilities.csv'  # PrizePicks ladder P(over) per standard line
 
-NOTEBOOK_DIR = ROOT / 'notebooks'
-EDGE_NOTEBOOK = NOTEBOOK_DIR / 'nfl-prizepicks-line-edge.ipynb'
+EDGE_NOTEBOOK = ROOT / 'kaggle_pipeline' / 'nfl-prizepicks-line-edge.ipynb'  # the notebook that runs on Kaggle
 
 OUTPUT_DIR = ROOT / 'outputs'
 PROBABILITY_FIGURE_DIR = OUTPUT_DIR / 'probability_figures'

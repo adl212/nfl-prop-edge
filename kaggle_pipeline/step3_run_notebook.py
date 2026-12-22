@@ -1,11 +1,11 @@
 """Start a new Save & Run All version of the Kaggle notebook (it trains on Kaggle's GPU, not locally).
 
 Usage:
-  py kaggle_run_notebook.py                 # re-run the code currently saved on Kaggle
-  py kaggle_run_notebook.py --wait          # ...then wait for it to finish and download projection_predictions.csv
-  py kaggle_run_notebook.py --local-code    # run the local notebooks/nfl-prizepicks-line-edge.ipynb instead (overwrites Kaggle's code)
-  py kaggle_run_notebook.py --predict-only  # local code with PREDICT_ONLY = True: score the board with the saved models,
-                                            # no training (needs model_bundle.pkl in the dataset; see run_pipeline.py)
+  py kaggle_pipeline/step3_run_notebook.py                 # re-run the code currently saved on Kaggle
+  py kaggle_pipeline/step3_run_notebook.py --wait          # ...then wait for it to finish and download projection_predictions.csv
+  py kaggle_pipeline/step3_run_notebook.py --local-code    # run the local kaggle_pipeline/nfl-prizepicks-line-edge.ipynb instead (overwrites Kaggle's code)
+  py kaggle_pipeline/step3_run_notebook.py --predict-only  # local code with PREDICT_ONLY = True: score the board with the saved models,
+                                                           # no training (needs model_bundle.pkl in the dataset; see kaggle_pipeline/run_pipeline.py)
 
 The notebook's settings (GPU, internet, attached datasets) are pulled from Kaggle and sent back
 unchanged, so the run matches "Save Version -> Save & Run All" in the web editor.
@@ -13,13 +13,15 @@ unchanged, so the run matches "Save Version -> Save & Run All" in the web editor
 import argparse
 import json
 import shutil
+import sys
 import tempfile
 import time
 from pathlib import Path
 
-from kaggle_pull_predictions import KERNEL, download_predictions, kaggle_api
-from kaggle_push_projections import DATASET
-from project_paths import EDGE_NOTEBOOK, PREDICTIONS_CSV
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))  # project root, for the imports below
+from kaggle_pipeline.step2_push_projections import DATASET  # noqa: E402
+from kaggle_pipeline.step4_pull_predictions import KERNEL, download_predictions, kaggle_api  # noqa: E402
+from shared.project_paths import EDGE_NOTEBOOK, PREDICTIONS_CSV  # noqa: E402
 
 LOCAL_NOTEBOOK = EDGE_NOTEBOOK
 POLL_SECONDS = 60
@@ -114,7 +116,7 @@ def main():
         raise SystemExit(f'Kaggle rejected the push: {response.error}')
     print(f'Started version {getattr(response, "version_number", "?")}: {getattr(response, "url", "")}')
     if not args.wait:
-        print('When it finishes, run: py kaggle_pull_predictions.py')
+        print('When it finishes, run: py kaggle_pipeline/step4_pull_predictions.py')
         return
 
     started = time.time()
@@ -127,7 +129,7 @@ def main():
         except Exception as error:  # a network blip here must not abandon a run that is still going on Kaggle
             print(f'{time.strftime("%H:%M:%S")} status check failed ({type(error).__name__}); retrying', flush=True)
             if time.time() > deadline:
-                raise SystemExit(f'Kaggle unreachable after {args.max_wait_hours}h; run kaggle_pull_predictions.py later.')
+                raise SystemExit(f'Kaggle unreachable after {args.max_wait_hours}h; run kaggle_pipeline/step4_pull_predictions.py later.')
             time.sleep(POLL_SECONDS)
             continue
         state = status_text(status)
@@ -136,7 +138,7 @@ def main():
         if state == 'queued' and time.time() >= next_queue_alert:
             minutes = (time.time() - started) / 60
             print(f'STUCK IN QUEUE for {minutes:.0f} min. Cancel this version at {KERNEL_URL} '
-                  '(this script then stops), and re-run: py run_pipeline.py --skip-scrape'
+                  '(this script then stops), and re-run: py kaggle_pipeline/run_pipeline.py --skip-scrape'
                   + (' --predict-only' if args.predict_only else ' --local-code' if args.local_code else ''), flush=True)
             next_queue_alert = time.time() + QUEUE_REMINDER_MINUTES * 60
         if state == 'complete':
@@ -144,7 +146,7 @@ def main():
         if state in {'error', 'cancel_requested', 'cancel_acknowledged', 'cancelled'}:
             raise SystemExit(f'Run ended as {state}: {getattr(status, "failure_message", "")}')
         if time.time() > deadline:
-            raise SystemExit(f'Still {state} after {args.max_wait_hours}h; check Kaggle, then run kaggle_pull_predictions.py.')
+            raise SystemExit(f'Still {state} after {args.max_wait_hours}h; check Kaggle, then run kaggle_pipeline/step4_pull_predictions.py.')
         time.sleep(POLL_SECONDS)
     for attempt in range(5):
         try:
@@ -152,7 +154,7 @@ def main():
             return
         except Exception as error:
             if attempt == 4:
-                raise SystemExit(f'Run finished but the download failed ({error}); run kaggle_pull_predictions.py.')
+                raise SystemExit(f'Run finished but the download failed ({error}); run kaggle_pipeline/step4_pull_predictions.py.')
             print(f'Download failed ({type(error).__name__}); retrying in {POLL_SECONDS}s', flush=True)
             time.sleep(POLL_SECONDS)
 

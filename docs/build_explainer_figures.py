@@ -21,7 +21,7 @@ from scipy.stats import nbinom, norm, poisson, rankdata  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
-from project_paths import (CALIBRATION_JSON, LINE_MODELS_JSON, MIRROR_LABELS_CSV, PREDICTIONS_CSV,  # noqa: E402
+from shared.project_paths import (CALIBRATION_JSON, LINE_MODELS_JSON, MIRROR_LABELS_CSV, PREDICTIONS_CSV,  # noqa: E402
                            WALK_FORWARD_CSV)
 
 OUT = ROOT / 'docs' / 'figures'

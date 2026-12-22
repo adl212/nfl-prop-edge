@@ -2,7 +2,7 @@ import unittest
 
 import pandas as pd
 
-from label_projections import label_projections
+from evaluation.label_projections import label_projections
 
 
 class LabelProjectionsTests(unittest.TestCase):

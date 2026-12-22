@@ -6,9 +6,9 @@ moved line is repriced here with the same projection, distribution and calibrati
 applies numbers fitted on Kaggle; nothing is trained locally.
 
 Usage:
-  py main.py                    # scrape a fresh board (data/league_projections.json)
-  py rescore_lines.py           # reprice it -> data/projection_predictions.csv
-  py rescore_lines.py --json FILE
+  py kaggle_pipeline/step1_scrape_board.py     # scrape a fresh board (data/league_projections.json)
+  py predictions/rescore_lines.py              # reprice it -> data/projection_predictions.csv
+  py predictions/rescore_lines.py --json FILE
 
 The Kaggle predictions are kept as data/projection_predictions_kaggle.csv and every rescore starts from them, so
 rescoring twice is safe. Lines that are new since the Kaggle run (a player or market it did not see) cannot be
@@ -19,18 +19,20 @@ projections stay as of the Kaggle run, so re-run the pipeline after a big status
 import argparse
 import json
 import shutil
+import sys
 from datetime import datetime, timezone
 from pathlib import Path
 
 import numpy as np
 import pandas as pd
-from scipy.special import ndtr, ndtri
-from scipy.stats import nbinom, poisson
+from scipy.special import ndtri
 
-from project_paths import BOARD_JSON, CALIBRATION_JSON, KAGGLE_PREDICTIONS_CSV, LINE_MODELS_JSON, PREDICTIONS_CSV
-from line_outliers import add_outlier_flags, print_suspects
-from projections import build_projection_tables
-from tacos import TACO_COLUMNS, apply_tacos, board_tacos, print_tacos
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))  # project root, for the imports below
+from shared.line_outliers import add_outlier_flags, print_suspects  # noqa: E402
+from shared.line_pricing import raw_p_over  # noqa: E402
+from shared.project_paths import BOARD_JSON, CALIBRATION_JSON, KAGGLE_PREDICTIONS_CSV, LINE_MODELS_JSON, PREDICTIONS_CSV  # noqa: E402
+from shared.projections import build_projection_tables  # noqa: E402
+from shared.tacos import TACO_COLUMNS, apply_tacos, board_tacos, print_tacos  # noqa: E402
 
 CONTEXT_TERMS = ['line_raised_catch', 'line_raised_other', 'line_size', 'division_game', 'big_spread']
 MATCH_KEYS = ['player_id', 'stat_type', 'game_id']
@@ -41,49 +43,6 @@ def as_key(series):
     """IDs as strings ('123', not '123.0'), so CSV and JSON sources compare equal."""
     text = series.astype(str).str.strip()
     return text.str.replace(r'\.0$', '', regex=True).where(series.notna())
-
-
-# ---- P(over) for a line, as in the notebook's line_probabilities ---------------------------------------------
-def count_over_probability(mu, line, alpha):
-    """Whole-number lines can push, so P(over) = P(Y > line) / P(Y != line)."""
-    def cdf(k):
-        if alpha > 0:
-            size = 1.0 / alpha
-            return nbinom.cdf(k, size, size / (size + mu))
-        return poisson.cdf(k, mu)
-    above, below = 1.0 - cdf(np.floor(line)), cdf(np.ceil(line) - 1)
-    total = above + below
-    return np.where(total > 0, above / np.where(total > 0, total, 1.0), np.nan)
-
-
-def raw_p_over(frame, models):
-    """Uncalibrated P(over) of frame['line_score'] from each row's projection and residual distribution."""
-    p_over = np.full(len(frame), np.nan)
-    predicted = frame['predicted_stat'].to_numpy(float)
-    mean = frame['validation_residual_mean'].to_numpy(float)
-    sigma = frame['validation_residual_std'].to_numpy(float)
-    line = frame['line_score'].to_numpy(float)
-    bins = frame['residual_bin'].to_numpy(float)
-    keys = frame['line_model'].to_numpy(object)
-    with np.errstate(invalid='ignore', divide='ignore'):
-        threshold = (line - predicted - mean) / sigma
-    for key in pd.unique(keys[pd.notna(keys)]):
-        model = models.get(key)
-        rows = (keys == key) & np.isfinite(predicted) & np.isfinite(line)
-        if model is None or not rows.any():
-            continue
-        if model['kind'] == 'count':
-            mu = np.maximum(predicted[rows] * model['factor'], 1e-6)
-            p_over[rows] = count_over_probability(mu, line[rows], model['alpha'])
-        elif model['kind'] == 'normal':
-            usable = rows & np.isfinite(threshold)
-            p_over[usable] = ndtr(-threshold[usable])
-        else:
-            for number, values in enumerate(model['bins']):
-                selection = rows & np.isfinite(threshold) & (bins == number)
-                z = np.asarray(values, dtype=float)
-                p_over[selection] = 1.0 - np.searchsorted(z, threshold[selection], side='right') / len(z)
-    return p_over
 
 
 # ---- Calibration, as in the notebook's line_context_matrix / _recalibrated ----------------------------------

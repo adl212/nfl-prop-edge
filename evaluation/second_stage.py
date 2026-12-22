@@ -1,7 +1,7 @@
 """Logistic second stage for P(over), tested on the hold-out weeks against the current calibration.
 
-  py second_stage.py              # hold out the last 5 walk-forward weeks
-  py second_stage.py --weeks 4
+  py evaluation/second_stage.py            # hold out the last 5 walk-forward weeks
+  py evaluation/second_stage.py --weeks 4
 
 The current calibration is  P(over) = σ(a + b·logit(p_raw) + u[market] + Σ c·context).
 The second stage adds inputs known before kickoff, each with its own penalized weight:
@@ -27,15 +27,18 @@ Writes outputs/second_stage_holdout.json.
 import argparse
 import itertools
 import json
+import sys
 import time
+from pathlib import Path
 
 import numpy as np
 import pandas as pd
 import polars as pl
 
-from holdout_check import load_inputs
-from label_projections import COMBINED_TARGETS, DIRECT_TARGETS
-from project_paths import OUTPUT_DIR
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))  # project root, for the imports below
+from evaluation.holdout_check import load_inputs  # noqa: E402
+from evaluation.label_projections import COMBINED_TARGETS, DIRECT_TARGETS  # noqa: E402
+from shared.project_paths import OUTPUT_DIR  # noqa: E402
 
 SUMMARY_JSON = OUTPUT_DIR / 'second_stage_holdout.json'
 FORM_MIN_GAMES = 2

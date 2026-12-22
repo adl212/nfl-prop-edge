@@ -17,6 +17,8 @@ import json
 import numpy as np
 import pandas as pd
 
+from shared.line_pricing import raw_p_over
+
 TACO_COLUMNS = ['is_taco', 'taco_original_line']
 
 
@@ -44,7 +46,6 @@ def _logit(p, clip):
 
 def apply_tacos(frame, tacos, export):
     """Move taco rows, already priced at their original line, to the discounted line. Other rows are unchanged."""
-    from rescore_lines import raw_p_over
     frame = frame.copy()
     discounted = as_id(frame['projection_id']).map(tacos).to_numpy(float)
     is_taco = np.isfinite(discounted)

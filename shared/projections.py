@@ -106,9 +106,13 @@ def build_projection_tables(json_file):
 
 
 if __name__ == '__main__':
+    import sys
+    from pathlib import Path
+
     import matplotlib.pyplot as plt
 
-    from project_paths import BOARD_JSON, PLAYERS_CSV, PROJECTIONS_CSV
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+    from shared.project_paths import BOARD_JSON, PLAYERS_CSV, PROJECTIONS_CSV
 
     final_df, players_df = build_projection_tables(BOARD_JSON)
     players_df.to_csv(PLAYERS_CSV, index=True)

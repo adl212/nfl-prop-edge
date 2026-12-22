@@ -3,11 +3,13 @@ import collections
 import importlib.util
 import json
 import sys
+from pathlib import Path
 
 import cloudscraper
 import pandas as pd
 
-from project_paths import BOARD_JSON, LEAGUE_IDS_CSV
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))  # project root, for the imports below
+from shared.project_paths import BOARD_JSON, LEAGUE_IDS_CSV  # noqa: E402
 
 OUTPUT_PATH = BOARD_JSON
 PARTNER_URL = 'https://partner-api.prizepicks.com/projections'

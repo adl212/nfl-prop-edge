@@ -1,9 +1,9 @@
 """Download projection_predictions.csv from the latest saved run of the Kaggle notebook.
 
-Usage:  py kaggle_pull_predictions.py [--dest data/projection_predictions.csv]
+Usage:  py kaggle_pipeline/step4_pull_predictions.py [--dest data/projection_predictions.csv]
 
 Also downloads p_over_calibration.json (the calibration the notebook applied to p_over) to data/,
-which calculate_projection_error.py uses to recalibrate past picks, and the walk-forward backfill
+which evaluation/calculate_projection_error.py uses to recalibrate past picks, and the walk-forward backfill
 (walk_forward_predictions.csv, walk_forward_summary.json) when the run produced it, and the fitted
 models (model_bundle.pkl) after a full run.
 
@@ -13,15 +13,17 @@ not of an interactive editor session.
 import argparse
 import json
 import shutil
+import sys
 import tempfile
 from pathlib import Path
 
 import pandas as pd
 
-from line_outliers import add_outlier_flags, print_suspects
-from project_paths import (BOARD_JSON, CALIBRATION_JSON, KAGGLE_PREDICTIONS_CSV, LINE_MODELS_JSON, MODEL_BUNDLE, PREDICTIONS_CSV,
-                           PREDICTION_ARCHIVE_DIR, WALK_FORWARD_CSV, WALK_FORWARD_SUMMARY_JSON)
-from tacos import apply_tacos, board_tacos, print_tacos
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))  # project root, for the imports below
+from shared.line_outliers import add_outlier_flags, print_suspects  # noqa: E402
+from shared.project_paths import (BOARD_JSON, CALIBRATION_JSON, KAGGLE_PREDICTIONS_CSV, LINE_MODELS_JSON, MODEL_BUNDLE, PREDICTIONS_CSV,  # noqa: E402
+                                  PREDICTION_ARCHIVE_DIR, WALK_FORWARD_CSV, WALK_FORWARD_SUMMARY_JSON)
+from shared.tacos import apply_tacos, board_tacos, print_tacos  # noqa: E402
 
 KERNEL = 'adl212/nfl-prizepicks-line-edge'
 OUTPUT_NAME = PREDICTIONS_CSV.name
@@ -83,18 +85,18 @@ def download_predictions(api, dest=PREDICTIONS_CSV):
     else:
         print(f'No {CALIBRATION_JSON.name} in this run (older notebook version); kept any existing local copy.')
     if download_output(api, LINE_MODELS_JSON.name, LINE_MODELS_JSON):
-        print(f'Saved {LINE_MODELS_JSON} (rescore_lines.py can now reprice moved lines)')
+        print(f'Saved {LINE_MODELS_JSON} (predictions/rescore_lines.py can now reprice moved lines)')
         if BOARD_JSON.is_file() and 'line_model' in predictions.columns:  # promo lines: price the discounted number
             predictions = apply_tacos(predictions, board_tacos(BOARD_JSON), json.loads(LINE_MODELS_JSON.read_text(encoding='utf-8')))
             predictions.to_csv(dest, index=False)
             print_tacos(predictions)
-    if dest == PREDICTIONS_CSV:  # calculate_projection_error.py grades every archived file once its games are final
+    if dest == PREDICTIONS_CSV:  # evaluation/calculate_projection_error.py grades every archived file once its games are final
         PREDICTION_ARCHIVE_DIR.mkdir(parents=True, exist_ok=True)
         archived = PREDICTION_ARCHIVE_DIR / f"projection_predictions_{pd.Timestamp.now(tz='UTC'):%Y%m%dT%H%MZ}.csv"
         shutil.copyfile(dest, archived)
         print(f'Archived {archived.name}')
     if download_output(api, MODEL_BUNDLE.name, MODEL_BUNDLE):  # full runs only; predict-only runs keep the local copy
-        print(f'Saved {MODEL_BUNDLE} ({MODEL_BUNDLE.stat().st_size / 1e6:.0f} MB; run_pipeline.py --predict-only can now '
+        print(f'Saved {MODEL_BUNDLE} ({MODEL_BUNDLE.stat().st_size / 1e6:.0f} MB; kaggle_pipeline/run_pipeline.py --predict-only can now '
               'score new boards without retraining)')
     for path in (WALK_FORWARD_CSV, WALK_FORWARD_SUMMARY_JSON):  # only when the run did the walk-forward backfill
         if download_output(api, path.name, path):
