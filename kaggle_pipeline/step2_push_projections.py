@@ -40,7 +40,8 @@ REQUIRED_COLUMNS = {'player_name', 'stat_type', 'line_score', 'team_abbreviation
 # upload is not validated against per-file descriptions of the old file list.
 METADATA_KEYS = ('id', 'id_no', 'title', 'subtitle', 'description', 'keywords', 'licenses')
 MIRROR_COLUMNS = ['projection_id', 'pp_game_id', 'nfl_player_id', 'nfl_season', 'nfl_week', 'nfl_game_id', 'player_name',
-                  'team_abbreviation', 'stat_type', 'line_score', 'last_line', 'first_seen', 'actual_stat', 'actual_side']
+                  'team_abbreviation', 'stat_type', 'line_score', 'last_line', 'game_start_time', 'first_seen', 'last_seen',
+                  'actual_stat', 'actual_side']
 
 
 def newest_board_json():

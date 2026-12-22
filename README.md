@@ -20,7 +20,8 @@ Each part has its own folder. Run the commands from the project folder.
 ```
 kaggle_pipeline/                    PART 1
   run_pipeline.py                     RUN THIS: steps 1-4 in order
-  step1_scrape_board.py               scrape the NFL board -> data/league_projections.json
+  step1_scrape_board.py               scrape the NFL board -> data/league_projections.json, and save the injury report
+                                      and spreads as they stand -> data/pregame_info/
   step2_push_projections.py           board -> data/projections.csv, uploaded to the Kaggle dataset
   step3_run_notebook.py               start the notebook on Kaggle (optionally wait + download)
   step4_pull_predictions.py           download projection_predictions.csv from the latest notebook run
@@ -40,7 +41,8 @@ evaluation/                         PART 3
 
 shared/                             code the parts import: file locations (project_paths.py), board parsing,
                                     line pricing, tacos, suspicious-line flags
-data/                               inputs and results (snapshots/ = one archived board per scrape, git-ignored)
+data/                               inputs and results (snapshots/ = one archived board per scrape, git-ignored;
+                                    pregame_info/ = injury report + spreads per scrape, worth committing)
 outputs/                            generated figures and tables
 docs/                               the how-it-works guide and its figures
 tests/                              py -m unittest discover tests
@@ -60,6 +62,13 @@ which Part 3 grades. A full run also saves its fitted models, residual distribut
 `model_bundle.pkl`, which the pull copies to `data/` (not committed); Part 2 uses it.
 
 * Models are trained only on Kaggle's GPU, never locally.
+* Past lines are scored with what was public when they were posted: the injury report only counts once it is out. The run
+  prints a table of hit rates at the first line, at the last line before kickoff, and without spreads and totals
+  (also in `data/walk_forward_summary.json`, under `timing`).
+* Scoring without spreads and totals about doubles the walk-forward part of the run. Once you have that answer, set
+  `WALK_FORWARD_WITHOUT_SPREADS = False` in the notebook.
+* nflverse keeps only the final injury report and spread of each game. The copies in `data/pregame_info/` cannot be
+  rebuilt later, so commit them.
 * If the Kaggle run sits in "queued", the pipeline prints a link; cancel there and re-run with `--skip-scrape`
   (Kaggle's API cannot cancel runs).
 
@@ -75,7 +84,8 @@ For new lines, new games or injury news. This uploads `data/model_bundle.pkl` wi
 with `PREDICT_ONLY = True`: it rebuilds the features from the latest nflverse data and the current board, then loads
 the saved models. It does not run the walk-forward or the hold-out check. The models only learn from new games in a
 full run, so do one weekly. If the feature code has changed since the bundle was saved, the run stops and asks for a
-full run.
+full run. Until a game's final injury report is out, its lines are scored as "report not published yet"
+(`injury_report_public` is False in the predictions); run this again once the report is out.
 
 ### Reprice moved lines: rescore
 

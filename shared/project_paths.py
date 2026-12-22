@@ -6,6 +6,7 @@ ROOT = Path(__file__).resolve().parents[1]
 DATA_DIR = ROOT / 'data'
 SNAPSHOT_DIR = DATA_DIR / 'snapshots'              # one archived board JSON per distinct scrape
 BOARD_JSON = DATA_DIR / 'league_projections.json'  # latest scraped/pasted PrizePicks board
+PREGAME_INFO_DIR = DATA_DIR / 'pregame_info'       # injury report + spreads/totals as they stood at each scrape
 LEAGUE_IDS_CSV = DATA_DIR / 'league_ids.csv'
 PROJECTIONS_CSV = DATA_DIR / 'projections.csv'      # standard lines, uploaded to Kaggle
 PLAYERS_CSV = DATA_DIR / 'players.csv'
