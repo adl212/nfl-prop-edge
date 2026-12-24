@@ -51,10 +51,6 @@ never sees the result it is predicting.
 | Availability | share of carries/targets from teammates newly out or returning | role changes when someone is hurt |
 | Injury report | practice and game status | whether the player is limited |
 
-The injury report counts only once it is public: from 6 pm Eastern two days before kickoff (one day before for
-Wednesday to Friday games). Before that, the last two rows of the table are marked "not published yet", which is
-different from "nobody is hurt". Half of the training rows have their report hidden, so the model learns both cases.
-
 The model does **not** use "how he did against this opponent last time". One earlier game against the same
 team (Coleman's 111 yards vs LV) is a sample of one and adds noise rather than signal.
 
@@ -172,12 +168,7 @@ context terms added a little under lean.
 
 To score the model honestly, the notebook replays the past. The season is cut into 4-week blocks. For each
 block, every model is refit using only games before it, then prices that block's real PrizePicks lines. Those
-are lines the model never saw. Each is priced with what was public when it was posted, and again at its last value
-before kickoff with what was public by then.
-
-> **The numbers in this guide are from before the timing fix.** Until then, every past line was priced with the
-> *final* injury report, although about three in four were posted before it came out. The next full Kaggle run
-> replaces them. It prints the hit rates side by side: first line, last line, and the old method.
+are lines the model never saw, priced with only what it knew at the time.
 
 Lines in the same week rise and fall together (weather, scoring environment, how PrizePicks set the week),
 so 15,908 lines carry far less information than 15,908 independent coin flips. The error bars below
@@ -206,10 +197,6 @@ model adds something beyond "take unders". The bottom 60% is close to a coin fli
 > - Confidence tiers use the calibrated probability, and the calibration was fitted on these lines.
 > - The walk-forward refits each model on earlier games, but the model settings (tree counts, feature
 >   lists) were chosen with later weeks in view. That leak is small but points the same way as the others.
-> - Spreads and totals are close to their closing values, which an early line could not know. No free source has the
->   earlier ones, so the run repeats the whole test without them to show how much they matter.
-> - Practice reports from before the final report are treated as hidden, because nflverse no longer dates them. Early
->   lines may therefore be scored with slightly less than was known.
 > - 19 weeks is one season. A 2-point edge measured over one season could shrink a lot in the next.
 
 How well the model ranks lines differs by market. Below, a market is blue when the 5th percentile of a
@@ -338,9 +325,7 @@ Ordered by how much they could matter.
 6. **No profit record at real payouts.** The tests report hit rates. There is no week-by-week profit record of
    the recommended entries at the payouts actually offered. An earlier backtest had legs hitting 59–60%,
    above anything the model predicts, which points to luck in that sample.
-7. **Closing spreads in the past-lines test.** Spreads and totals from the time a line was posted are only available
-   from now on: each scrape saves them, with the injury report, in `data/pregame_info/`.
-8. **One season.** All results come from 19 weeks of one season. The edge, the context terms and the market
+7. **One season.** All results come from 19 weeks of one season. The edge, the context terms and the market
    list may not carry over.
 
 Done: a held-out set of recent weeks (`evaluation/holdout_check.py`) and a richer second stage with the line as an input

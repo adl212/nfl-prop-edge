@@ -62,11 +62,6 @@ which Part 3 grades. A full run also saves its fitted models, residual distribut
 `model_bundle.pkl`, which the pull copies to `data/` (not committed); Part 2 uses it.
 
 * Models are trained only on Kaggle's GPU, never locally.
-* Past lines are scored with what was public when they were posted: the injury report only counts once it is out. The run
-  prints a table of hit rates at the first line, at the last line before kickoff, and without spreads and totals
-  (also in `data/walk_forward_summary.json`, under `timing`).
-* Scoring without spreads and totals about doubles the walk-forward part of the run. Once you have that answer, set
-  `WALK_FORWARD_WITHOUT_SPREADS = False` in the notebook.
 * nflverse keeps only the final injury report and spread of each game. The copies in `data/pregame_info/` cannot be
   rebuilt later, so commit them.
 * If the Kaggle run sits in "queued", the pipeline prints a link; cancel there and re-run with `--skip-scrape`
@@ -84,8 +79,7 @@ For new lines, new games or injury news. This uploads `data/model_bundle.pkl` wi
 with `PREDICT_ONLY = True`: it rebuilds the features from the latest nflverse data and the current board, then loads
 the saved models. It does not run the walk-forward or the hold-out check. The models only learn from new games in a
 full run, so do one weekly. If the feature code has changed since the bundle was saved, the run stops and asks for a
-full run. Until a game's final injury report is out, its lines are scored as "report not published yet"
-(`injury_report_public` is False in the predictions); run this again once the report is out.
+full run.
 
 ### Reprice moved lines: rescore
 
