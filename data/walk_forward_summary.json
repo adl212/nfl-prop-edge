@@ -1,160 +1,253 @@
 {
-  "lines": 15908,
-  "weeks": 19,
-  "over_rate": 0.48679909479507166,
-  "auc": 0.5395546228706152,
-  "lean_hit_rate": 0.5292305758109127,
-  "log_loss": 0.7081815839213019,
-  "log_loss_base_rate": 0.692798612261651,
-  "brier": 0.2553126662190539,
-  "brier_base_rate": 0.24982573610177053,
+  "lines": 16928,
+  "weeks": 20,
+  "over_rate": 0.488953213610586,
+  "auc": 0.5392249549388265,
+  "lean_hit_rate": 0.5304229678638941,
+  "log_loss": 0.7090929498488255,
+  "log_loss_base_rate": 0.6929030977214217,
+  "brier": 0.2556074045366552,
+  "brier_base_rate": 0.24987796851046662,
   "by_market": [
     {
       "stat_type": "Receiving Yards",
-      "lines": 3591,
-      "lean_hit_rate": 0.5196324143692564,
-      "over_rate": 0.49456975772765244,
-      "mean_p_over": 0.49045265929677617
+      "lines": 3825,
+      "lean_hit_rate": 0.523921568627451,
+      "over_rate": 0.4962091503267974,
+      "mean_p_over": 0.49351790166044734
     },
     {
       "stat_type": "Rec Targets",
-      "lines": 2428,
-      "lean_hit_rate": 0.5341845140032949,
-      "over_rate": 0.4802306425041186,
-      "mean_p_over": 0.4597059541496394
+      "lines": 2606,
+      "lean_hit_rate": 0.5318495778971604,
+      "over_rate": 0.48465080583269377,
+      "mean_p_over": 0.4633734757196485
     },
     {
       "stat_type": "Receptions",
-      "lines": 2052,
-      "lean_hit_rate": 0.5287524366471735,
-      "over_rate": 0.47953216374269003,
-      "mean_p_over": 0.44388663139741324
+      "lines": 2184,
+      "lean_hit_rate": 0.5361721611721612,
+      "over_rate": 0.48534798534798534,
+      "mean_p_over": 0.4458972620989818
     },
     {
       "stat_type": "Rush Yards",
-      "lines": 1689,
-      "lean_hit_rate": 0.5263469508584961,
-      "over_rate": 0.46773238602723505,
-      "mean_p_over": 0.46195665502624816
+      "lines": 1799,
+      "lean_hit_rate": 0.5336297943301834,
+      "over_rate": 0.4680377987770984,
+      "mean_p_over": 0.4631515801090571
     },
     {
       "stat_type": "Rush Attempts",
-      "lines": 1230,
-      "lean_hit_rate": 0.5520325203252032,
-      "over_rate": 0.4609756097560976,
-      "mean_p_over": 0.45366796493809153
+      "lines": 1289,
+      "lean_hit_rate": 0.5422808378588053,
+      "over_rate": 0.46237393328161364,
+      "mean_p_over": 0.4505938175327251
     },
     {
       "stat_type": "Pass Yards",
-      "lines": 569,
-      "lean_hit_rate": 0.5131810193321616,
-      "over_rate": 0.5342706502636204,
-      "mean_p_over": 0.4639843028221837
+      "lines": 603,
+      "lean_hit_rate": 0.5124378109452736,
+      "over_rate": 0.5323383084577115,
+      "mean_p_over": 0.4635919704414553
     },
     {
       "stat_type": "Pass Completions",
-      "lines": 562,
-      "lean_hit_rate": 0.505338078291815,
-      "over_rate": 0.501779359430605,
-      "mean_p_over": 0.4215244927026781
+      "lines": 596,
+      "lean_hit_rate": 0.49328859060402686,
+      "over_rate": 0.5016778523489933,
+      "mean_p_over": 0.420005993274715
     },
     {
       "stat_type": "Pass Attempts",
-      "lines": 561,
-      "lean_hit_rate": 0.5294117647058824,
-      "over_rate": 0.45098039215686275,
-      "mean_p_over": 0.42449969004468385
+      "lines": 595,
+      "lean_hit_rate": 0.5042016806722689,
+      "over_rate": 0.45210084033613446,
+      "mean_p_over": 0.42174109362647916
     },
     {
       "stat_type": "Completion Percentage",
-      "lines": 541,
-      "lean_hit_rate": 0.5471349353049908,
-      "over_rate": 0.5212569316081331,
-      "mean_p_over": 0.48478549065434284
+      "lines": 575,
+      "lean_hit_rate": 0.542608695652174,
+      "over_rate": 0.5269565217391304,
+      "mean_p_over": 0.48094849334397566
     },
     {
       "stat_type": "Kicking Points",
-      "lines": 526,
-      "lean_hit_rate": 0.532319391634981,
-      "over_rate": 0.5380228136882129,
-      "mean_p_over": 0.5103486844656179
+      "lines": 556,
+      "lean_hit_rate": 0.5359712230215827,
+      "over_rate": 0.5359712230215827,
+      "mean_p_over": 0.5106816182466224
     },
     {
       "stat_type": "Rush Yards Per Carry",
-      "lines": 390,
-      "lean_hit_rate": 0.5512820512820513,
-      "over_rate": 0.48205128205128206,
-      "mean_p_over": 0.4685010018728436
+      "lines": 423,
+      "lean_hit_rate": 0.5200945626477541,
+      "over_rate": 0.48226950354609927,
+      "mean_p_over": 0.4679706006404393
     },
     {
       "stat_type": "Passer Rating",
-      "lines": 298,
-      "lean_hit_rate": 0.5100671140939598,
-      "over_rate": 0.5201342281879194,
-      "mean_p_over": 0.4941482275263103
+      "lines": 332,
+      "lean_hit_rate": 0.5481927710843374,
+      "over_rate": 0.5271084337349398,
+      "mean_p_over": 0.4967239105405352
     },
     {
       "stat_type": "INT",
-      "lines": 296,
-      "lean_hit_rate": 0.46959459459459457,
-      "over_rate": 0.5337837837837838,
-      "mean_p_over": 0.4761903606749596
-    },
-    {
-      "stat_type": "FG Made",
-      "lines": 270,
-      "lean_hit_rate": 0.4925925925925926,
-      "over_rate": 0.5222222222222223,
-      "mean_p_over": 0.5125175105093013
+      "lines": 311,
+      "lean_hit_rate": 0.47266881028938906,
+      "over_rate": 0.5337620578778135,
+      "mean_p_over": 0.47927739965401966
     },
     {
       "stat_type": "Sacks Taken",
-      "lines": 265,
-      "lean_hit_rate": 0.6377358490566037,
-      "over_rate": 0.4075471698113208,
-      "mean_p_over": 0.3832917877938691
+      "lines": 286,
+      "lean_hit_rate": 0.6503496503496503,
+      "over_rate": 0.4125874125874126,
+      "mean_p_over": 0.3842406143315981
+    },
+    {
+      "stat_type": "FG Made",
+      "lines": 282,
+      "lean_hit_rate": 0.5177304964539007,
+      "over_rate": 0.5212765957446809,
+      "mean_p_over": 0.5151881160834001
     },
     {
       "stat_type": "Pass TDs",
-      "lines": 186,
-      "lean_hit_rate": 0.478494623655914,
-      "over_rate": 0.5053763440860215,
-      "mean_p_over": 0.45199195060232567
+      "lines": 200,
+      "lean_hit_rate": 0.515,
+      "over_rate": 0.505,
+      "mean_p_over": 0.4530035536451468
     },
     {
       "stat_type": "Anytime TDs",
-      "lines": 169,
-      "lean_hit_rate": 0.5739644970414202,
-      "over_rate": 0.46153846153846156,
-      "mean_p_over": 0.4222331724566256
+      "lines": 175,
+      "lean_hit_rate": 0.5428571428571428,
+      "over_rate": 0.4685714285714286,
+      "mean_p_over": 0.42562842376025756
     },
     {
       "stat_type": "Fantasy Score",
       "lines": 151,
-      "lean_hit_rate": 0.5496688741721855,
+      "lean_hit_rate": 0.5629139072847682,
       "over_rate": 0.47019867549668876,
-      "mean_p_over": 0.4631846428965535
+      "mean_p_over": 0.45714283056448424
     },
     {
       "stat_type": "Rush TDs",
-      "lines": 72,
-      "lean_hit_rate": 0.5694444444444444,
-      "over_rate": 0.4444444444444444,
-      "mean_p_over": 0.4097218725671017
+      "lines": 78,
+      "lean_hit_rate": 0.5769230769230769,
+      "over_rate": 0.41025641025641024,
+      "mean_p_over": 0.41610442348217075
     },
     {
       "stat_type": "Rush+Rec Yds",
       "lines": 36,
       "lean_hit_rate": 0.5277777777777778,
       "over_rate": 0.5833333333333334,
-      "mean_p_over": 0.5496860640403313
+      "mean_p_over": 0.547612205405644
     },
     {
       "stat_type": "Pass+Rush Yds",
       "lines": 26,
-      "lean_hit_rate": 0.6538461538461539,
+      "lean_hit_rate": 0.6923076923076923,
       "over_rate": 0.4230769230769231,
-      "mean_p_over": 0.4489107189962646
+      "mean_p_over": 0.45198210146986023
     }
-  ]
+  ],
+  "timing": {
+    "first line": {
+      "lines": 16928,
+      "hit_rate": 0.5304229678638941,
+      "always_under_hit_rate": 0.5110467863894139,
+      "top_lines": 3386,
+      "top_hit_rate": 0.5575900767867691,
+      "top_hit_ci": [
+        0.5343506524215065,
+        0.5806982077879493
+      ],
+      "auc": 0.5392249549388265,
+      "log_loss": 0.7090929498488255
+    },
+    "  posted before the injury report": {
+      "lines": 12841,
+      "hit_rate": 0.5246476131142435,
+      "always_under_hit_rate": 0.5050229732886846,
+      "top_lines": 2603,
+      "top_hit_rate": 0.5555128697656551,
+      "top_hit_ci": [
+        0.5253944725967082,
+        0.5871649242430789
+      ],
+      "auc": 0.5355671193580771,
+      "log_loss": 0.7104500395151596
+    },
+    "  posted after the injury report": {
+      "lines": 4087,
+      "hit_rate": 0.5485686322485931,
+      "always_under_hit_rate": 0.5299730853927086,
+      "top_lines": 818,
+      "top_hit_rate": 0.5647921760391198,
+      "top_hit_ci": [
+        0.531642981781616,
+        0.6052674133587526
+      ],
+      "auc": 0.5516254230469184,
+      "log_loss": 0.7048290916630181
+    },
+    "first line, old method (final report for every line)": {
+      "lines": 16928,
+      "hit_rate": 0.5300094517958412,
+      "always_under_hit_rate": 0.5110467863894139,
+      "top_lines": 3388,
+      "top_hit_rate": 0.5584415584415584,
+      "top_hit_ci": [
+        0.5346865687623893,
+        0.5827434078979268
+      ],
+      "auc": 0.5400120791582889,
+      "log_loss": 0.7081987439870595
+    },
+    "last line before kickoff": {
+      "lines": 16831,
+      "hit_rate": 0.5249836611015388,
+      "always_under_hit_rate": 0.5117342998039331,
+      "top_lines": 3367,
+      "top_hit_rate": 0.5461835461835461,
+      "top_hit_ci": [
+        0.5213642063747729,
+        0.5690459699049358
+      ],
+      "auc": 0.5324666424061361,
+      "log_loss": 0.7113553730686439
+    },
+    "first line, no spreads or totals": {
+      "lines": 16928,
+      "hit_rate": 0.5265831758034026,
+      "always_under_hit_rate": 0.5110467863894139,
+      "top_lines": 3391,
+      "top_hit_rate": 0.5514597463874963,
+      "top_hit_ci": [
+        0.5263444517151122,
+        0.5742365752554425
+      ],
+      "auc": 0.5362360852857397,
+      "log_loss": 0.7121204029563687
+    },
+    "last line, no spreads or totals": {
+      "lines": 16831,
+      "hit_rate": 0.5217158814093042,
+      "always_under_hit_rate": 0.5117342998039331,
+      "top_lines": 3367,
+      "top_hit_rate": 0.5408375408375409,
+      "top_hit_ci": [
+        0.5169994215249725,
+        0.5626483089451406
+      ],
+      "auc": 0.5296567044496316,
+      "log_loss": 0.7138909780854784
+    }
+  }
 }
