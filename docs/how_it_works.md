@@ -11,7 +11,7 @@ weaknesses a statistician would raise. Read it before sizing bets.
 ```mermaid
 flowchart LR
     A[nflverse box scores<br/>+ schedules, injuries,<br/>NextGen, PFR] --> B[Features per<br/>player-game]
-    P[PrizePicks board<br/>main.py] --> C
+    P[PrizePicks board<br/>step1_scrape_board.py] --> C
     B --> C[Models on Kaggle<br/>projection, e.g. 58.7 yds]
     C --> D[Outcome distribution<br/>past errors of similar projections]
     D --> E[Raw P over<br/>28.8%]
@@ -23,14 +23,14 @@ flowchart LR
 
 | Step | Where it runs | What it produces |
 |---|---|---|
-| 1. Scrape the board | `main.py` (local) | every line on the board |
+| 1. Scrape the board | `kaggle_pipeline/step1_scrape_board.py` (local) | every line on the board |
 | 2. Build features | Kaggle notebook, sections 3–7 | one row per player-game-market |
 | 3. Project the stat | Kaggle, `build_projection_predictions` | `predicted_stat` (e.g. 58.7 rush yards) |
 | 4. Turn it into P(over) | Kaggle, `line_probabilities` | `p_over_raw` |
 | 5. Calibrate | Kaggle, `fit_p_over_calibration` | `p_over` (the number you bet on) |
 | 6. Test on past lines | Kaggle, walk-forward | `walk_forward_predictions.csv` |
-| 7. Build entries | `prizepicks_probabilities.ipynb` (local) | `outputs/best_entries.csv` |
-| 8. Reprice moved lines | `rescore_lines.py` (local) | same projections, new P(over) |
+| 7. Build entries | `predictions/prizepicks_probabilities.ipynb` (local) | `outputs/best_entries.csv` |
+| 8. Reprice moved lines | `predictions/rescore_lines.py` (local) | same projections, new P(over) |
 
 All model fitting happens on Kaggle. The local steps only apply numbers Kaggle already fitted, or simulate.
 
@@ -145,7 +145,7 @@ The stat model never sees the PrizePicks line. These terms add what past lines s
 - **Division games and 7+ point spreads:** slightly more unders.
 
 > **Caveat: these terms were found on the same data they are scored on.** They came from exploring the
-> past lines in `notebooks/historical_lines.ipynb`, then were fitted and checked on those same lines.
+> past lines in `evaluation/historical_lines.ipynb`, then were fitted and checked on those same lines.
 > Leaving one week out guards against overfitting a term's size, not against having picked which terms to
 > test after looking. Together they improve held-out log loss only from 0.6911 to 0.6906.
 
@@ -216,7 +216,7 @@ market the model prices.
 
 ### The hold-out check
 
-Everything above was chosen and scored on the same 19 weeks. `holdout_check.py` repeats the choices on the
+Everything above was chosen and scored on the same 19 weeks. `evaluation/holdout_check.py` repeats the choices on the
 first 14 weeks only (calibration, context terms, the market list), then scores once on weeks 10–14 of 2026
 (4,331 lines) that those choices never saw:
 
@@ -231,7 +231,7 @@ first 14 weeks only (calibration, context terms, the market list), then scores o
 The edge and the calibration hold up on new weeks. The market filter does not, and the top picks shrink from
 57.1% (in-sample) to about 55–56%, just above Flex 5's 54.3% break-even.
 
-`second_stage.py` also tested a richer calibration on the same weeks: one weight per market, plus the
+`evaluation/second_stage.py` also tested a richer calibration on the same weeks: one weight per market, plus the
 player's season and last-3 averages against the line, plus the size of the line move. It did not beat the
 current calibration (log loss 0.6913 vs 0.6907). The form inputs got weights of about zero: once the line and
 the model's opinion are known, a player's recent averages add nothing, because PrizePicks already prices them.
@@ -280,7 +280,7 @@ probabilities are right, and limits the damage if they are optimistic.
 
 ## 7. When lines move: rescoring without retraining
 
-The projection does not depend on the line. When PrizePicks moves a line mid-week, `rescore_lines.py` keeps
+The projection does not depend on the line. When PrizePicks moves a line mid-week, `predictions/rescore_lines.py` keeps
 the Kaggle projection and reads P(over) off at the new line, using the same error shape and calibration:
 
 ![Rescoring](figures/10_rescoring.png)
@@ -328,5 +328,5 @@ Ordered by how much they could matter.
 7. **One season.** All results come from 19 weeks of one season. The edge, the context terms and the market
    list may not carry over.
 
-Done: a held-out set of recent weeks (`holdout_check.py`) and a richer second stage with the line as an input
-(`second_stage.py`, no improvement yet). Still planned: a sensitivity column in the entry builder.
+Done: a held-out set of recent weeks (`evaluation/holdout_check.py`) and a richer second stage with the line as an input
+(`evaluation/second_stage.py`, no improvement yet). Still planned: a sensitivity column in the entry builder.

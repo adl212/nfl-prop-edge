@@ -11,9 +11,9 @@ plus the latest pre-game snapshot (last_line) so line movement can be studied. L
 label_projections.label_projections, exactly like your own projections.
 
 Usage:
-  py load_mirror_history.py                    # all history in the mirror
-  py load_mirror_history.py --since 2026-08-01 # this season only
-  py load_mirror_history.py --no-grade         # rebuild the lines only, skip nflverse grading
+  py evaluation/load_mirror_history.py                                        # all history in the mirror
+  py evaluation/load_mirror_history.py --since 2026-08-01 # this season only
+  py evaluation/load_mirror_history.py --no-grade                             # rebuild the lines only, skip nflverse grading
 
 Writes data/mirror_lines.csv (one row per line) and data/mirror_labels.csv (the same rows, graded).
 Standard lines only; the mirror has no goblin/demon lines. It is someone else's scrape: use it for personal
@@ -22,12 +22,15 @@ research, do not republish it.
 import argparse
 import json
 import subprocess
+import sys
 from datetime import datetime, timezone
+from pathlib import Path
 
 import pandas as pd
 
-from label_projections import TEAM_NAME_TO_ABBR, label_projections
-from project_paths import MIRROR_LABELS_CSV, MIRROR_LINES_CSV, MIRROR_REPO_DIR
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))  # project root, for the imports below
+from evaluation.label_projections import TEAM_NAME_TO_ABBR, label_projections  # noqa: E402
+from shared.project_paths import MIRROR_LABELS_CSV, MIRROR_LINES_CSV, MIRROR_REPO_DIR  # noqa: E402
 
 MIRROR_URL = 'https://github.com/enkday/prizepicks-data-mirror.git'
 MIRROR_FILES = ('data/prizepicks-nfl.json', 'data/prizepicks-nfl-next-7-days.json')

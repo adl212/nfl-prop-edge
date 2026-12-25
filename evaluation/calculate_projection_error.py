@@ -1,13 +1,13 @@
 """Grade every model pick whose game is final, add it to data/projections_history.csv, then show where the model wins and loses.
 
 Usage:
-  py calculate_projection_error.py                                  # grade every archived prediction file
-  py calculate_projection_error.py --predictions old_predictions.csv # also grade this file
-  py calculate_projection_error.py --no-show                         # save the figures without opening windows
-  py calculate_projection_error.py --raw                             # grade the model's uncalibrated P(over)
+  py evaluation/calculate_projection_error.py                                                           # grade every archived prediction file
+  py evaluation/calculate_projection_error.py --predictions old_predictions.csv # also grade this file
+  py evaluation/calculate_projection_error.py --no-show                                                 # save the figures without opening windows
+  py evaluation/calculate_projection_error.py --raw                                                     # grade the model's uncalibrated P(over)
 
-Sources: every file in data/prediction_archive/ (kaggle_pull_predictions.py saves each pull there), plus the current
-data/projection_predictions.csv. Each run labels all of their lines against nflverse box scores (label_projections.py),
+Sources: every file in data/prediction_archive/ (kaggle_pipeline/step4_pull_predictions.py saves each pull there), plus the current
+data/projection_predictions.csv. Each run labels all of their lines against nflverse box scores (evaluation/label_projections.py),
 so a game is graded whenever its stats are posted, whichever board it was on. A pick is one line per player, market and
 game: the earliest prediction is kept (bets use the earliest lines), and picks already in the history are never
 replaced. Tacos (promo lines) are left out.
@@ -20,6 +20,7 @@ removes a pushed leg from the entry.
 """
 import argparse
 import json
+import sys
 import warnings
 from pathlib import Path
 
@@ -29,13 +30,14 @@ import pandas as pd
 from matplotlib.ticker import PercentFormatter
 from scipy.stats import norm
 
-from label_projections import label_projections, load_nfl_tables
-from project_paths import (CALIBRATION_JSON, HISTORY_CSV, LABELS_CSV, PAIR_RESULTS_CSV, PP_PROBABILITIES_CSV,
-                           PREDICTION_ARCHIVE_DIR, PREDICTIONS_CSV, PROJECTION_ERROR_DIR, SNAPSHOT_DIR)
-from tacos import as_id, board_tacos
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))  # project root, for the imports below
+from evaluation.label_projections import label_projections, load_nfl_tables  # noqa: E402
+from shared.project_paths import (CALIBRATION_JSON, HISTORY_CSV, LABELS_CSV, PAIR_RESULTS_CSV, PP_PROBABILITIES_CSV,  # noqa: E402
+                                  PREDICTION_ARCHIVE_DIR, PREDICTIONS_CSV, PROJECTION_ERROR_DIR, SNAPSHOT_DIR)
+from shared.tacos import as_id, board_tacos  # noqa: E402
 
 FIGURE_DIR = PROJECTION_ERROR_DIR
-BREAK_EVEN = 0.542       # best per-leg break-even (6-pick Flex); see notebooks/prizepicks_probabilities.ipynb
+BREAK_EVEN = 0.542       # best per-leg break-even (6-pick Flex); see predictions/prizepicks_probabilities.ipynb
 MIN_PLAYER_PICKS = 6     # players with fewer graded picks are too noisy to rank
 MAX_PLAYERS = 25         # the player chart shows only the most-picked players (most data, most often on the board)
 MIN_CELL_PICKS = 8       # market x side (and position x market x side) cells with fewer picks are left off
@@ -510,7 +512,7 @@ def attach_prizepicks(picks):
     picks['model_side_p'] = np.where(picks['chosen_side'] == 'over', picks['p_over'], picks['p_under'])
     picks['pp_side_p'] = np.nan
     if not PP_PROBABILITIES_CSV.is_file():
-        print(f'\n{PP_PROBABILITIES_CSV.name} not found: run notebooks/prizepicks_probabilities.ipynb to compare with PrizePicks.')
+        print(f'\n{PP_PROBABILITIES_CSV.name} not found: run predictions/prizepicks_probabilities.ipynb to compare with PrizePicks.')
         return picks
     ladder = (pd.read_csv(PP_PROBABILITIES_CSV).drop_duplicates('standard_projection_id')
               .set_index('standard_projection_id')['p_over_standard'])
@@ -646,7 +648,7 @@ def main():
     print_market_side(market_side)
     pair_results = plot_market_position(picks, FIGURE_DIR / 'hit_rate_by_position_and_market.png')
     print_market_position(pair_results)
-    # Read by notebooks/prizepicks_probabilities.ipynb to keep only agreed picks in winning position/market/side pairs.
+    # Read by predictions/prizepicks_probabilities.ipynb to keep only agreed picks in winning position/market/side pairs.
     pair_results.drop(columns='pair').assign(break_even=BREAK_EVEN, games=picks['matchup'].nunique()).to_csv(
         PAIR_RESULTS_CSV, index=False)
     plot_confidence(picks, FIGURE_DIR / 'confidence_and_edge.png')

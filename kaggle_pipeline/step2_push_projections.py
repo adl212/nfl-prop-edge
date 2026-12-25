@@ -1,10 +1,10 @@
 """Convert the newest PrizePicks board JSON to projections.csv and publish it as a new dataset version.
 
 Usage:
-  py kaggle_push_projections.py               # newest of data/league_projections.json and data/snapshots/*.json
-  py kaggle_push_projections.py --json FILE   # a specific board JSON
-  py kaggle_push_projections.py --dry-run     # build projections.csv locally, do not upload
-  py kaggle_push_projections.py --with-model-bundle   # also attach data/model_bundle.pkl (for a predict-only run)
+  py kaggle_pipeline/step2_push_projections.py                      # newest of data/league_projections.json and data/snapshots/*.json
+  py kaggle_pipeline/step2_push_projections.py --json FILE          # a specific board JSON
+  py kaggle_pipeline/step2_push_projections.py --dry-run            # build projections.csv locally, do not upload
+  py kaggle_pipeline/step2_push_projections.py --with-model-bundle  # also attach data/model_bundle.pkl (for a predict-only run)
 
 A dataset version is a full replacement. Each version holds these files:
   projections.csv          built from the board JSON
@@ -13,7 +13,7 @@ A dataset version is a full replacement. Each version holds these files:
   projections_history.csv  graded past picks (data/projections_history.csv), used by the notebook to
                            calibrate p_over; skipped with a warning when there is no local copy
   mirror_lines_graded.csv  graded past PrizePicks lines (labeled rows of data/mirror_labels.csv, from
-                           load_mirror_history.py) for the notebook's walk-forward backfill; skipped when absent
+                           evaluation/load_mirror_history.py) for the notebook's walk-forward backfill; skipped when absent
   model_bundle.pkl         only with --with-model-bundle: the fitted models of the last full run, which a
                            PREDICT_ONLY notebook run loads instead of training
 Anything else in the dataset is dropped from the new version.
@@ -21,16 +21,18 @@ Anything else in the dataset is dropped from the new version.
 import argparse
 import json
 import shutil
+import sys
 import tempfile
 from datetime import datetime, timezone
 from pathlib import Path
 
 import pandas as pd
 
-from kaggle_pull_predictions import kaggle_api
-from project_paths import (BOARD_JSON, FEATURE_IMPORTANCE_CSV, HISTORY_CSV, MIRROR_LABELS_CSV, PLAYERS_CSV, PROJECTIONS_CSV,
-                           MODEL_BUNDLE, SNAPSHOT_DIR)
-from projections import build_projection_tables
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))  # project root, for the imports below
+from kaggle_pipeline.step4_pull_predictions import kaggle_api  # noqa: E402
+from shared.project_paths import (BOARD_JSON, FEATURE_IMPORTANCE_CSV, HISTORY_CSV, MIRROR_LABELS_CSV, PLAYERS_CSV, PROJECTIONS_CSV,  # noqa: E402
+                                  MODEL_BUNDLE, SNAPSHOT_DIR)
+from shared.projections import build_projection_tables  # noqa: E402
 
 DATASET = 'adl212/nfl-prizepicks'
 REQUIRED_COLUMNS = {'player_name', 'stat_type', 'line_score', 'team_abbreviation', 'opponent_team', 'game_start_time'}
@@ -38,14 +40,15 @@ REQUIRED_COLUMNS = {'player_name', 'stat_type', 'line_score', 'team_abbreviation
 # upload is not validated against per-file descriptions of the old file list.
 METADATA_KEYS = ('id', 'id_no', 'title', 'subtitle', 'description', 'keywords', 'licenses')
 MIRROR_COLUMNS = ['projection_id', 'pp_game_id', 'nfl_player_id', 'nfl_season', 'nfl_week', 'nfl_game_id', 'player_name',
-                  'team_abbreviation', 'stat_type', 'line_score', 'last_line', 'first_seen', 'actual_stat', 'actual_side']
+                  'team_abbreviation', 'stat_type', 'line_score', 'last_line', 'game_start_time', 'first_seen', 'last_seen',
+                  'actual_stat', 'actual_side']
 
 
 def newest_board_json():
     candidates = [BOARD_JSON, *SNAPSHOT_DIR.glob('*.json')]
     candidates = [path for path in candidates if path.is_file()]
     if not candidates:
-        raise SystemExit('No board JSON found; run main.py or paste league_projections.json first.')
+        raise SystemExit('No board JSON found; run kaggle_pipeline/step1_scrape_board.py or paste league_projections.json first.')
     return max(candidates, key=lambda path: path.stat().st_mtime)
 
 
@@ -65,7 +68,7 @@ def main():
     args = parser.parse_args()
 
     if args.with_model_bundle and not MODEL_BUNDLE.is_file():
-        raise SystemExit(f'No {MODEL_BUNDLE}: run a full Kaggle version and pull it first (kaggle_pull_predictions.py). '
+        raise SystemExit(f'No {MODEL_BUNDLE}: run a full Kaggle version and pull it first (kaggle_pipeline/step4_pull_predictions.py). '
                          'Nothing uploaded.')
     source = args.json or newest_board_json()
     updated_at = board_updated_at(source)
@@ -104,13 +107,13 @@ def main():
         if MIRROR_LABELS_CSV.is_file():
             mirror = pd.read_csv(MIRROR_LABELS_CSV, low_memory=False)
             if 'nfl_player_id' not in mirror.columns:
-                raise SystemExit(f'{MIRROR_LABELS_CSV.name} predates nfl_player_id; re-run load_mirror_history.py first.')
+                raise SystemExit(f'{MIRROR_LABELS_CSV.name} predates nfl_player_id; re-run evaluation/load_mirror_history.py first.')
             mirror = mirror[(mirror['label_status'] == 'labeled') & mirror['nfl_player_id'].notna()]
             mirror[[column for column in MIRROR_COLUMNS if column in mirror.columns]].to_csv(
                 folder / 'mirror_lines_graded.csv', index=False)
             print(f'Staged {len(mirror):,} graded mirror lines for the walk-forward backfill')
         else:
-            print(f'Note: {MIRROR_LABELS_CSV.name} not found (run load_mirror_history.py); no walk-forward backfill.')
+            print(f'Note: {MIRROR_LABELS_CSV.name} not found (run evaluation/load_mirror_history.py); no walk-forward backfill.')
         if args.with_model_bundle:
             shutil.copyfile(MODEL_BUNDLE, folder / MODEL_BUNDLE.name)
             print(f'Staged {MODEL_BUNDLE.name} ({MODEL_BUNDLE.stat().st_size / 1e6:.0f} MB) for a predict-only run')

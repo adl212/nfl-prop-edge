@@ -1,16 +1,17 @@
 """Run the whole weekly loop: scrape -> push dataset -> run Kaggle notebook -> pull predictions.
 
 Usage:
-  py run_pipeline.py                  # all four steps
-  py run_pipeline.py --skip-scrape    # use the data/league_projections.json already on disk (e.g. pasted by hand)
-  py run_pipeline.py --local-code     # run the local notebook code instead of the code saved on Kaggle
-  py run_pipeline.py --predict-only   # no training: score the new board with the models of the last full run
-                                      # (uploads data/model_bundle.pkl with the dataset; run a full version weekly)
-  py run_pipeline.py --max-wait-hours 4
-  py run_pipeline.py --force          # start a new Kaggle version even if one is still running
+  py kaggle_pipeline/run_pipeline.py                     # all four steps
+  py kaggle_pipeline/run_pipeline.py --skip-scrape       # use the data/league_projections.json already on disk (e.g. pasted by hand)
+  py kaggle_pipeline/run_pipeline.py --local-code        # run the local notebook code instead of the code saved on Kaggle
+  py kaggle_pipeline/run_pipeline.py --predict-only      # no training: score the new board with the models of the last full run
+                                                         # (uploads data/model_bundle.pkl with the dataset; run a full version weekly)
+  py kaggle_pipeline/run_pipeline.py --max-wait-hours 4
+  py kaggle_pipeline/run_pipeline.py --force             # start a new Kaggle version even if one is still running
 
-Each step is the standalone script of the same name; the pipeline stops at the first step that fails,
-so a blocked scrape never uploads stale data and a failed run never overwrites your predictions.
+Each step is also a standalone script in this folder (step1_ to step4_); step 3 pulls the predictions itself when it
+waits for the run. The pipeline stops at the first step that fails, so a blocked scrape never uploads stale data and a
+failed run never overwrites your predictions.
 """
 import argparse
 import subprocess
@@ -18,15 +19,16 @@ import sys
 import time
 from pathlib import Path
 
-from project_paths import BOARD_JSON, MODEL_BUNDLE
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))  # project root, for the imports below
+from shared.project_paths import BOARD_JSON, MODEL_BUNDLE, ROOT  # noqa: E402
 
-PROJECT_DIR = Path(__file__).resolve().parent
+STEP_DIR = Path(__file__).resolve().parent
 
 
-def run_step(title, *command):
+def run_step(title, script, *options):
     print(f'\n=== {title} ===', flush=True)
     started = time.time()
-    result = subprocess.run([sys.executable, *command], cwd=PROJECT_DIR)
+    result = subprocess.run([sys.executable, str(STEP_DIR / script), *options], cwd=ROOT)
     if result.returncode != 0:
         raise SystemExit(f'\nStopped: "{title}" failed (exit code {result.returncode}). Later steps were not run.')
     print(f'--- {title} done in {time.time() - started:.0f}s', flush=True)
@@ -45,20 +47,20 @@ def main():
                         help='warn when the Kaggle run is still queued after this long')
     args = parser.parse_args()
     if args.predict_only and not MODEL_BUNDLE.is_file():  # checked before the scrape, so nothing runs for nothing
-        raise SystemExit(f'--predict-only needs {MODEL_BUNDLE}: run a full version (py run_pipeline.py --local-code) first.')
+        raise SystemExit(f'--predict-only needs {MODEL_BUNDLE}: run a full version (py kaggle_pipeline/run_pipeline.py --local-code) first.')
 
     if args.skip_scrape:
         print(f'Skipping scrape; using the existing {BOARD_JSON.name}')
     else:
-        run_step('1/3 Scrape PrizePicks board', 'main.py')
+        run_step('Step 1: scrape the PrizePicks board', 'step1_scrape_board.py')
 
     # Name the file explicitly so the push uses this board, not whichever JSON was modified last.
-    push_command = ['kaggle_push_projections.py', '--json', str(BOARD_JSON)]
+    push_command = ['step2_push_projections.py', '--json', str(BOARD_JSON)]
     if args.predict_only:
         push_command.append('--with-model-bundle')
-    run_step('2/3 Push projections to the Kaggle dataset', *push_command)
+    run_step('Step 2: push projections to the Kaggle dataset', *push_command)
 
-    run_command = ['kaggle_run_notebook.py', '--wait', '--max-wait-hours', str(args.max_wait_hours),
+    run_command = ['step3_run_notebook.py', '--wait', '--max-wait-hours', str(args.max_wait_hours),
                    '--queue-alert-minutes', str(args.queue_alert_minutes)]
     if args.predict_only:
         run_command.append('--predict-only')
@@ -68,7 +70,7 @@ def main():
         run_command += ['--acc', args.acc]
     if args.force:
         run_command.append('--force')
-    run_step('3/3 Run the notebook on Kaggle and pull predictions', *run_command)
+    run_step('Steps 3-4: run the notebook on Kaggle and pull predictions', *run_command)
 
     print('\nPipeline finished: projection_predictions.csv is up to date.')
 

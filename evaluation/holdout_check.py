@@ -1,7 +1,7 @@
 """Hold-out check on the latest walk-forward predictions, run locally (no projection-model training).
 
-  py holdout_check.py              # hold out the last 5 walk-forward weeks
-  py holdout_check.py --weeks 4
+  py evaluation/holdout_check.py            # hold out the last 5 walk-forward weeks
+  py evaluation/holdout_check.py --weeks 4
 
 Everything chosen on graded lines (calibration and its penalties, line-context and line-move terms, the markets the
 entry builder trusts) is chosen on the earlier weeks only, then scored once on the held-out weeks. The walk-forward
@@ -15,6 +15,7 @@ import argparse
 import ast
 import gc
 import json
+import sys
 import tempfile
 import time
 from pathlib import Path
@@ -25,7 +26,8 @@ import polars as pl
 from scipy.special import ndtr, ndtri
 from scipy.stats import nbinom, poisson
 
-from project_paths import EDGE_NOTEBOOK, MIRROR_LABELS_CSV, OUTPUT_DIR, WALK_FORWARD_CSV
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))  # project root, for the imports below
+from shared.project_paths import EDGE_NOTEBOOK, MIRROR_LABELS_CSV, OUTPUT_DIR, WALK_FORWARD_CSV  # noqa: E402
 
 NOTEBOOK_CELL = '61a54bf5'  # the notebook cell holding the prediction, calibration, walk-forward and hold-out code
 SUMMARY_JSON = OUTPUT_DIR / 'holdout_summary.json'
